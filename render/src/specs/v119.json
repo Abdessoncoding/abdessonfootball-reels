@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.161,
+   "end": 4.23,
    "en": "Ninety minutes of video. The coach wants eight clips. Which eight?"
   },
   {
    "id": "S2",
-   "start": 6.061,
-   "end": 9.111,
+   "start": 6.595,
+   "end": 9.715,
    "en": "Start with the game plan. What did we want to do?"
   },
   {
    "id": "S3",
-   "start": 11.011,
-   "end": 14.766,
+   "start": 12.081,
+   "end": 15.896,
    "en": "Tag every moment linked to that plan: success and failure."
   },
   {
    "id": "S4",
-   "start": 16.666,
-   "end": 20.591,
+   "start": 18.262,
+   "end": 22.246,
    "en": "Then pick the clearest examples, never the most famous moments."
   },
   {
    "id": "S5",
-   "start": 22.491,
-   "end": 26.801,
+   "start": 24.611,
+   "end": 28.979,
    "en": "Each clip: five seconds before the key action, three seconds after."
   },
   {
    "id": "S6",
-   "start": 28.701,
-   "end": 32.157,
+   "start": 31.344,
+   "end": 34.848,
    "en": "Coaches watch short playlists. Long ones get skipped."
   },
   {
    "id": "S7",
-   "start": 34.057,
-   "end": 38.046,
+   "start": 37.214,
+   "end": 41.27,
    "en": "Add one drawing per clip. A circle or an arrow, not ten."
   },
   {
    "id": "S8",
-   "start": 39.946,
-   "end": 43.167,
+   "start": 43.635,
+   "end": 46.923,
    "en": "Plan, tag, pick the clearest, keep it short, draw once."
   },
   {
    "id": "S9",
-   "start": 45.067,
-   "end": 51.318,
+   "start": 49.288,
+   "end": 55.6,
    "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
   }
  ],
@@ -79,7 +79,7 @@
    "rank": 1,
    "big": "START WITH *THE PLAN*.",
    "kicker": "METHOD",
-   "from": 149,
+   "from": 162,
    "seg": "S2"
   },
   {
@@ -87,7 +87,7 @@
    "rank": 2,
    "big": "TAG *SUCCESS* + FAILURE.",
    "kicker": "METHOD",
-   "from": 272,
+   "from": 299,
    "seg": "S3"
   },
   {
@@ -95,40 +95,40 @@
    "rank": 3,
    "big": "CLEAREST, *NOT* FAMOUS.",
    "kicker": "METHOD",
-   "from": 414,
+   "from": 454,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "−5s · *ACTION* · +3s",
    "size": 136,
-   "from": 559,
+   "from": 612,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "SHORT PLAYLISTS *GET WATCHED*.",
    "size": 104,
-   "from": 715,
+   "from": 781,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "ONE *DRAWING* PER CLIP.",
    "size": 124,
-   "from": 848,
+   "from": 927,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Plan, tag, pick the clearest, keep it short, draw once.",
-   "from": 996,
+   "from": 1088,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "START MENTORING",
-   "from": 1124,
+   "from": 1229,
    "seg": "S9"
   }
  ]

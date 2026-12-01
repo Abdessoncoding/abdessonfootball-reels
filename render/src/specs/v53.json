@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 2.689,
+   "end": 2.742,
    "en": "What if your striker never stays up front?"
   },
   {
    "id": "S2",
-   "start": 4.589,
-   "end": 9.154,
+   "start": 4.987,
+   "end": 9.619,
    "en": "The false nine drops into midfield. Now the centre-backs have a problem."
   },
   {
    "id": "S3",
-   "start": 11.054,
-   "end": 15.449,
+   "start": 11.865,
+   "end": 16.329,
    "en": "Follow him, and a hole opens behind. Stay, and he turns free."
   },
   {
    "id": "S4",
-   "start": 17.349,
-   "end": 21.786,
+   "start": 18.574,
+   "end": 23.062,
    "en": "Watch: our nine drops, their centre-back follows, and the space appears."
   },
   {
    "id": "S5",
-   "start": 23.686,
-   "end": 27.483,
+   "start": 25.307,
+   "end": 29.171,
    "en": "The winger cuts into that space, and one pass puts him through."
   },
   {
    "id": "S6",
-   "start": 29.383,
-   "end": 33.479,
+   "start": 31.416,
+   "end": 35.568,
    "en": "With a false nine, the team gets one extra man in midfield."
   },
   {
    "id": "S7",
-   "start": 35.379,
-   "end": 38.729,
+   "start": 37.814,
+   "end": 41.222,
    "en": "It only works if the wingers attack the space he leaves."
   },
   {
    "id": "S8",
-   "start": 40.629,
-   "end": 44.063,
+   "start": 43.467,
+   "end": 46.971,
    "en": "Drop the nine, drag the centre-back, and send the winger through."
   },
   {
    "id": "S9",
-   "start": 45.963,
-   "end": 52.278,
+   "start": 49.216,
+   "end": 55.6,
    "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "THE CBs HAVE A *PROBLEM*.",
    "size": 116,
-   "from": 112,
+   "from": 122,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "FOLLOW = *HOLE*. STAY = *FREE*.",
    "size": 108,
-   "from": 273,
+   "from": 294,
    "seg": "S3"
   },
   {
@@ -228,7 +228,7 @@
      22
     ]
    ],
-   "from": 431,
+   "from": 461,
    "seg": "S4"
   },
   {
@@ -380,7 +380,7 @@
      ]
     }
    ],
-   "from": 589,
+   "from": 630,
    "seg": "S5"
   },
   {
@@ -401,26 +401,26 @@
      "hl": true
     }
    ],
-   "from": 732,
+   "from": 782,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "WINGERS *MUST* ATTACK THE SPACE.",
    "size": 100,
-   "from": 881,
+   "from": 942,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Drop the nine, drag the centre-back, send the winger through.",
-   "from": 1013,
+   "from": 1084,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "REQUEST AN ANALYSIS",
-   "from": 1146,
+   "from": 1227,
    "seg": "S9"
   }
  ]

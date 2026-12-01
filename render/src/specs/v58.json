@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.862,
+   "end": 3.918,
    "en": "The best chance in football isn't a cross. It's a cutback."
   },
   {
    "id": "S2",
-   "start": 5.762,
-   "end": 10.114,
+   "start": 6.043,
+   "end": 10.459,
    "en": "When the winger reaches the byline, defenders sprint back towards goal."
   },
   {
    "id": "S3",
-   "start": 12.014,
-   "end": 15.662,
+   "start": 12.585,
+   "end": 16.281,
    "en": "That leaves a gap at the penalty spot. The cutback zone."
   },
   {
    "id": "S4",
-   "start": 17.562,
-   "end": 22.981,
+   "start": 18.406,
+   "end": 23.878,
    "en": "Watch: byline, defenders drop, and the pass goes back to the arriving midfielder."
   },
   {
    "id": "S5",
-   "start": 24.881,
-   "end": 28.337,
+   "start": 26.003,
+   "end": 29.507,
    "en": "He shoots facing the goal, with nobody in front of him."
   },
   {
    "id": "S6",
-   "start": 30.237,
-   "end": 33.714,
+   "start": 31.632,
+   "end": 35.16,
    "en": "Cutbacks produce some of the highest quality chances in the game."
   },
   {
    "id": "S7",
-   "start": 35.614,
-   "end": 38.985,
+   "start": 37.286,
+   "end": 40.718,
    "en": "Your eight must arrive late. Early runners get marked."
   },
   {
    "id": "S8",
-   "start": 40.885,
-   "end": 45.066,
+   "start": 42.843,
+   "end": 47.091,
    "en": "Reach the byline, look back, and find the late runner at the spot."
   },
   {
    "id": "S9",
-   "start": 46.966,
-   "end": 53.281,
+   "start": 49.216,
+   "end": 55.6,
    "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "DEFENDERS *SPRINT BACK*.",
    "size": 124,
-   "from": 141,
+   "from": 148,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "GAP AT *THE SPOT*.",
    "size": 140,
-   "from": 297,
+   "from": 312,
    "seg": "S3"
   },
   {
@@ -302,7 +302,7 @@
      ]
     }
    ],
-   "from": 436,
+   "from": 457,
    "seg": "S4"
   },
   {
@@ -310,7 +310,7 @@
    "big": "SHOT *FACING* GOAL.",
    "size": 136,
    "sub": "Nobody in front of him",
-   "from": 619,
+   "from": 647,
    "seg": "S5"
   },
   {
@@ -331,7 +331,7 @@
      "hl": true
     }
    ],
-   "from": 753,
+   "from": 788,
    "seg": "S6"
   },
   {
@@ -339,19 +339,19 @@
    "big": "ARRIVE *LATE*.",
    "size": 160,
    "sub": "Early runners get marked",
-   "from": 887,
+   "from": 929,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Reach the byline, look back, find the late runner at the spot.",
-   "from": 1019,
+   "from": 1068,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "REQUEST AN ANALYSIS",
-   "from": 1171,
+   "from": 1227,
    "seg": "S9"
   }
  ]

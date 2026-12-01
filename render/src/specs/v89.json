@@ -13,54 +13,54 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.139,
+   "end": 4.206,
    "en": "xG measures shots. But what about the pass before the shot?"
   },
   {
    "id": "S2",
-   "start": 5.625,
-   "end": 9.167,
+   "start": 5.623,
+   "end": 9.223,
    "en": "Expected threat gives every area of the pitch a value."
   },
   {
    "id": "S3",
-   "start": 10.653,
-   "end": 15.303,
+   "start": 10.641,
+   "end": 15.345,
    "en": "Moving the ball from a low-value zone to a high-value zone adds threat."
   },
   {
    "id": "S4",
-   "start": 16.789,
-   "end": 23.616,
+   "start": 16.762,
+   "end": 23.65,
    "en": "A pass from midfield into the zone in front of the box adds a lot. A sideways pass adds almost nothing."
   },
   {
    "id": "S5",
-   "start": 25.102,
-   "end": 29.731,
+   "start": 25.067,
+   "end": 29.747,
    "en": "That's why a line-breaking pass can matter more than a shot from thirty metres."
   },
   {
    "id": "S6",
-   "start": 31.217,
-   "end": 36.358,
+   "start": 31.164,
+   "end": 36.372,
    "en": "With xT, you can rank players who never score but always move the ball forward."
   },
   {
    "id": "S7",
-   "start": 37.844,
-   "end": 41.791,
+   "start": 37.789,
+   "end": 41.797,
    "en": "Use it to find your best progressor, not just your top scorer."
   },
   {
    "id": "S8",
-   "start": 43.277,
-   "end": 47.863,
+   "start": 43.215,
+   "end": 47.871,
    "en": "xT shows who moves the ball into danger. Rank them, then pick them."
   },
   {
    "id": "S9",
-   "start": 49.349,
+   "start": 49.288,
    "end": 55.6,
    "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
   }
@@ -207,14 +207,14 @@
      "color": "#F5C518"
     }
    ],
-   "from": 417,
+   "from": 416,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "A PASS > *A LONG SHOT*.",
    "size": 128,
-   "from": 625,
+   "from": 624,
    "seg": "S5"
   },
   {
@@ -234,26 +234,26 @@
      "unit": ""
     }
    ],
-   "from": 777,
+   "from": 776,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "FIND YOUR *PROGRESSOR*.",
    "size": 120,
-   "from": 943,
+   "from": 942,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "xT shows who moves the ball into danger. Rank them, then pick them.",
-   "from": 1079,
+   "from": 1077,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "START MENTORING",
-   "from": 1231,
+   "from": 1229,
    "seg": "S9"
   }
  ]

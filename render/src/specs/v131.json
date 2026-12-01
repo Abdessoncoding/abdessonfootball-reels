@@ -1,0 +1,132 @@
+{
+ "id": "v131",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed2",
+ "title": "The Positional Game Drill",
+ "cover": "THE *4v4+3* DRILL",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 6.198,
+   "en": "One drill trains build-up, pressing and transitions at once. Four versus four, plus three."
+  },
+  {
+   "id": "S2",
+   "start": 8.203,
+   "end": 12.427,
+   "en": "Two teams of four keep the ball, helped by three neutral players."
+  },
+  {
+   "id": "S3",
+   "start": 14.433,
+   "end": 17.745,
+   "en": "The team with the ball always has seven against four."
+  },
+  {
+   "id": "S4",
+   "start": 19.75,
+   "end": 22.87,
+   "en": "Lose it, and you have five seconds to win it back."
+  },
+  {
+   "id": "S5",
+   "start": 24.875,
+   "end": 28.763,
+   "en": "Players learn to find the free man and to press as a unit."
+  },
+  {
+   "id": "S6",
+   "start": 30.768,
+   "end": 36.192,
+   "en": "Neutral players on the edges teach width. The one in the middle teaches the pivot role."
+  },
+  {
+   "id": "S7",
+   "start": 38.198,
+   "end": 41.966,
+   "en": "Progress it: two touches max, then add a target to score."
+  },
+  {
+   "id": "S8",
+   "start": 43.971,
+   "end": 48.099,
+   "en": "Four v four plus three. Find the free man, press as one."
+  },
+  {
+   "id": "S9",
+   "start": 50.104,
+   "end": 55.6,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "ONE DRILL. *3* PHASES.",
+   "kicker": "TRAINING",
+   "size": 130,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "4 v 4 *+ 3*",
+   "size": 190,
+   "from": 202,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "ALWAYS *7 v 4*.",
+   "size": 160,
+   "from": 358,
+   "seg": "S3"
+  },
+  {
+   "type": "kinetic",
+   "big": "LOSE IT: *5 SECONDS*.",
+   "size": 136,
+   "from": 491,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "FIND THE *FREE MAN*.",
+   "size": 134,
+   "from": 619,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "EDGES = WIDTH. MIDDLE = *PIVOT*.",
+   "size": 106,
+   "from": 766,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "2 TOUCHES → *ADD A TARGET*.",
+   "size": 112,
+   "from": 952,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Four v four plus three. Find the free man, press as one.",
+   "from": 1096,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1250,
+   "seg": "S9"
+  }
+ ]
+}

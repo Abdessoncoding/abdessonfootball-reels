@@ -1,0 +1,352 @@
+{
+ "id": "v139",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed6",
+ "title": "Defend the Overload",
+ "cover": "DEFEND THE *OVERLOAD*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.63,
+   "en": "Three attackers on your side. Two defenders. What now?"
+  },
+  {
+   "id": "S2",
+   "start": 5.746,
+   "end": 10.114,
+   "en": "Don't panic and don't chase. Squeeze the space towards the touchline."
+  },
+  {
+   "id": "S3",
+   "start": 12.23,
+   "end": 16.358,
+   "en": "The ball-side midfielder drops in. Now it's three against three."
+  },
+  {
+   "id": "S4",
+   "start": 18.475,
+   "end": 23.323,
+   "en": "Watch: their overload, our six slides across, the far winger tucks in."
+  },
+  {
+   "id": "S5",
+   "start": 25.439,
+   "end": 29.519,
+   "en": "Numbers equal. The switch is the only way out, and it's slow."
+  },
+  {
+   "id": "S6",
+   "start": 31.635,
+   "end": 35.115,
+   "en": "Defending overloads is about sliding, not running."
+  },
+  {
+   "id": "S7",
+   "start": 37.231,
+   "end": 41.887,
+   "en": "If the far side is too far, the switch kills you. Keep the block narrow."
+  },
+  {
+   "id": "S8",
+   "start": 44.004,
+   "end": 47.988,
+   "en": "Slide across, match the numbers, and keep the far side close."
+  },
+  {
+   "id": "S9",
+   "start": 50.104,
+   "end": 55.6,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "3 ATTACKERS. *2* DEFENDERS.",
+   "kicker": "DEFENDING",
+   "size": 124,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "SQUEEZE TO *THE TOUCHLINE*.",
+   "size": 118,
+   "from": 141,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONE *DROPS IN*. 3 v 3.",
+   "size": 134,
+   "from": 303,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "MATCH *THE NUMBERS*",
+   "view": [
+    26,
+    84
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "o11": [
+     [
+      0,
+      58,
+      60
+     ]
+    ],
+    "o7": [
+     [
+      0,
+      8,
+      61.199999999999996
+     ],
+     [
+      8,
+      8,
+      61.199999999999996
+     ],
+     [
+      30,
+      56,
+      66
+     ]
+    ],
+    "o2": [
+     [
+      0,
+      7,
+      36.0
+     ],
+     [
+      8,
+      7,
+      36.0
+     ],
+     [
+      30,
+      62,
+      70
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      63
+     ],
+     [
+      34,
+      46,
+      63
+     ],
+     [
+      56,
+      52,
+      70
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      34,
+      72
+     ],
+     [
+      34,
+      34,
+      72
+     ],
+     [
+      56,
+      46,
+      74
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      8,
+      47
+     ],
+     [
+      34,
+      8,
+      47
+     ],
+     [
+      56,
+      24,
+      66
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o11"
+    ],
+    [
+     274,
+     "o11"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      8,
+      61.199999999999996
+     ],
+     "to": [
+      56,
+      66
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      7,
+      36.0
+     ],
+     "to": [
+      62,
+      70
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      46,
+      63
+     ],
+     "to": [
+      52,
+      70
+     ],
+     "at": 34,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      72
+     ],
+     "to": [
+      46,
+      74
+     ],
+     "at": 34,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      8,
+      47
+     ],
+     "to": [
+      24,
+      66
+     ],
+     "at": 34,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    }
+   ],
+   "chips": [
+    {
+     "text": "OVERLOAD",
+     "at": 12,
+     "color": "#FF4D4F"
+    },
+    {
+     "text": "3 v 3",
+     "at": 38,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 459,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONLY THE *SLOW SWITCH* LEFT.",
+   "size": 112,
+   "from": 633,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "SLIDE. *DON'T RUN*.",
+   "size": 140,
+   "from": 788,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "KEEP IT *NARROW*.",
+   "size": 150,
+   "from": 928,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Slide across, match the numbers, keep the far side close.",
+   "from": 1097,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1250,
+   "seg": "S9"
+  }
+ ]
+}

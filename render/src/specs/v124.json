@@ -1,0 +1,298 @@
+{
+ "id": "v124",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed3",
+ "title": "Intercept, Don't Tackle",
+ "cover": "INTERCEPT. *DON'T* TACKLE.",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.726,
+   "en": "The best defenders win the ball without touching the attacker."
+  },
+  {
+   "id": "S2",
+   "start": 6.16,
+   "end": 10.624,
+   "en": "They read the pass, step into the lane, and the ball arrives at their feet."
+  },
+  {
+   "id": "S3",
+   "start": 13.059,
+   "end": 16.803,
+   "en": "Interceptions start before the pass: watch the passer's hips."
+  },
+  {
+   "id": "S4",
+   "start": 19.237,
+   "end": 23.581,
+   "en": "Watch: their eight opens his body, our six reads it and steps in."
+  },
+  {
+   "id": "S5",
+   "start": 26.015,
+   "end": 28.919,
+   "en": "Interception, and we're already facing forward."
+  },
+  {
+   "id": "S6",
+   "start": 31.353,
+   "end": 36.585,
+   "en": "Interceptions start counters faster than tackles, because you're already moving forward."
+  },
+  {
+   "id": "S7",
+   "start": 39.02,
+   "end": 42.499,
+   "en": "Stay half a metre off the receiver, and be ready to step."
+  },
+  {
+   "id": "S8",
+   "start": 44.934,
+   "end": 47.67,
+   "en": "Read the hips, step into the lane, and go."
+  },
+  {
+   "id": "S9",
+   "start": 50.104,
+   "end": 55.6,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "WIN IT *WITHOUT* CONTACT.",
+   "kicker": "DEFENDING",
+   "size": 118,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "READ. STEP. *ARRIVE*.",
+   "size": 136,
+   "from": 151,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "WATCH *THE HIPS*.",
+   "size": 150,
+   "from": 323,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "STEP *INTO THE LANE*",
+   "view": [
+    32,
+    84
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "o8": [
+     [
+      0,
+      40,
+      70
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      34,
+      72
+     ],
+     [
+      8,
+      34,
+      72
+     ],
+     [
+      30,
+      38,
+      60
+     ],
+     [
+      52,
+      38,
+      60
+     ],
+     [
+      76,
+      36,
+      50
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o8"
+    ],
+    [
+     34,
+     "o8"
+    ],
+    [
+     48,
+     "b6"
+    ],
+    [
+     52,
+     "b6"
+    ],
+    [
+     76,
+     "b6"
+    ],
+    [
+     80,
+     "b6"
+    ],
+    [
+     94,
+     "b9"
+    ],
+    [
+     298,
+     "b9"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      72
+     ],
+     "to": [
+      38,
+      60
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      40,
+      70
+     ],
+     "to": [
+      38.6,
+      60.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      36,
+      50
+     ],
+     "to": [
+      34.6,
+      43.6
+     ],
+     "at": 80,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "READ IT",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "FORWARD",
+     "at": 56,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 478,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "ALREADY *FACING FORWARD*.",
+   "size": 124,
+   "from": 647,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "TIME FROM REGAIN TO FIRST FORWARD PASS",
+   "bars": [
+    {
+     "label": "Tackle",
+     "a": 2.6,
+     "max": 3,
+     "unit": "s"
+    },
+    {
+     "label": "Interception",
+     "a": 1.1,
+     "max": 3,
+     "unit": "s",
+     "hl": true
+    }
+   ],
+   "from": 781,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "HALF A METRE. *READY*.",
+   "size": 130,
+   "from": 973,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Read the hips, step into the lane, and go.",
+   "from": 1120,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1250,
+   "seg": "S9"
+  }
+ ]
+}

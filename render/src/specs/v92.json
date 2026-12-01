@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.054,
+   "end": 4.11,
    "en": "Some players break lines without passing. They carry the ball."
   },
   {
    "id": "S2",
-   "start": 5.954,
-   "end": 10.199,
+   "start": 6.406,
+   "end": 10.702,
    "en": "A progressive carry moves the ball at least ten metres towards goal."
   },
   {
    "id": "S3",
-   "start": 12.099,
-   "end": 16.643,
+   "start": 12.999,
+   "end": 17.607,
    "en": "It drags defenders out of position, because someone must step to the carrier."
   },
   {
    "id": "S4",
-   "start": 18.543,
-   "end": 23.471,
+   "start": 19.903,
+   "end": 24.895,
    "en": "Watch: centre-back carries into midfield, their eight steps out, our ten is free."
   },
   {
    "id": "S5",
-   "start": 25.371,
-   "end": 28.657,
+   "start": 27.191,
+   "end": 30.527,
    "en": "One carry, one pass, and two lines are broken."
   },
   {
    "id": "S6",
-   "start": 30.557,
-   "end": 33.223,
+   "start": 32.823,
+   "end": 35.559,
    "en": "Carriers create space that passers then use."
   },
   {
    "id": "S7",
-   "start": 35.123,
-   "end": 38.899,
+   "start": 37.856,
+   "end": 41.696,
    "en": "Don't carry into traffic. Carry into the space in front of you."
   },
   {
    "id": "S8",
-   "start": 40.799,
-   "end": 43.743,
+   "start": 43.992,
+   "end": 46.992,
    "en": "Carry into space, make someone step, then release."
   },
   {
    "id": "S9",
-   "start": 45.643,
-   "end": 51.894,
+   "start": 49.288,
+   "end": 55.6,
    "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "10 METRES *TOWARDS GOAL*.",
    "size": 118,
-   "from": 146,
+   "from": 157,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "SOMEONE *MUST* STEP.",
    "size": 136,
-   "from": 299,
+   "from": 322,
    "seg": "S3"
   },
   {
@@ -233,14 +233,14 @@
      22
     ]
    ],
-   "from": 461,
+   "from": 495,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "1 CARRY + 1 PASS = *2 LINES*.",
    "size": 110,
-   "from": 631,
+   "from": 677,
    "seg": "S5"
   },
   {
@@ -261,7 +261,7 @@
      "hl": true
     }
    ],
-   "from": 761,
+   "from": 818,
    "seg": "S6"
   },
   {
@@ -269,19 +269,19 @@
    "big": "CARRY *INTO SPACE*.",
    "size": 140,
    "sub": "Never into traffic",
-   "from": 875,
+   "from": 943,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Carry into space, make someone step, then release.",
-   "from": 1017,
+   "from": 1097,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "START MENTORING",
-   "from": 1138,
+   "from": 1229,
    "seg": "S9"
   }
  ]

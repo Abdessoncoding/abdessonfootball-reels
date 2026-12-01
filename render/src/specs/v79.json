@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.331,
+   "end": 4.398,
    "en": "The long ball isn't lazy if you have a plan for the second touch."
   },
   {
    "id": "S2",
-   "start": 6.231,
-   "end": 9.069,
+   "start": 6.688,
+   "end": 9.592,
    "en": "The target man wins the header. That's step one."
   },
   {
    "id": "S3",
-   "start": 10.969,
-   "end": 14.723,
+   "start": 11.883,
+   "end": 15.698,
    "en": "Two runners must already be moving past him. That's step two."
   },
   {
    "id": "S4",
-   "start": 16.623,
-   "end": 20.911,
+   "start": 17.989,
+   "end": 22.333,
    "en": "Watch: long ball, flick-on, and the runner is behind the defence."
   },
   {
    "id": "S5",
-   "start": 22.811,
-   "end": 26.31,
+   "start": 24.623,
+   "end": 28.175,
    "en": "No midfield build-up needed. Three touches to goal."
   },
   {
    "id": "S6",
-   "start": 28.21,
-   "end": 32.157,
+   "start": 30.465,
+   "end": 34.473,
    "en": "Direct play works when runners arrive before the header, not after."
   },
   {
    "id": "S7",
-   "start": 34.057,
-   "end": 38.515,
+   "start": 36.764,
+   "end": 41.276,
    "en": "Without runners, the target man is alone, and the ball comes straight back."
   },
   {
    "id": "S8",
-   "start": 40.415,
-   "end": 43.722,
+   "start": 43.566,
+   "end": 46.926,
    "en": "Win the header, run before it lands, and attack the flick."
   },
   {
    "id": "S9",
-   "start": 45.622,
-   "end": 51.937,
+   "start": 49.216,
+   "end": 55.6,
    "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "STEP 1: *WIN* THE HEADER.",
    "size": 118,
-   "from": 153,
+   "from": 164,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "STEP 2: *RUNNERS* ALREADY GOING.",
    "size": 104,
-   "from": 271,
+   "from": 294,
    "seg": "S3"
   },
   {
@@ -297,40 +297,40 @@
      ]
     }
    ],
-   "from": 413,
+   "from": 447,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "3 TOUCHES *TO GOAL*.",
    "size": 136,
-   "from": 567,
+   "from": 613,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "RUN *BEFORE* THE HEADER.",
    "size": 118,
-   "from": 702,
+   "from": 759,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "NO RUNNERS = *BALL COMES BACK*.",
    "size": 104,
-   "from": 848,
+   "from": 916,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Win the header, run before it lands, attack the flick.",
-   "from": 1007,
+   "from": 1086,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "REQUEST AN ANALYSIS",
-   "from": 1138,
+   "from": 1227,
    "seg": "S9"
   }
  ]

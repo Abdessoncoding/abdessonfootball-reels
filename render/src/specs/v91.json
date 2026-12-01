@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.265,
+   "end": 3.318,
    "en": "Possession says sixty-forty. But where was the ball?"
   },
   {
    "id": "S2",
-   "start": 5.165,
-   "end": 8.407,
+   "start": 5.608,
+   "end": 8.92,
    "en": "Field tilt only counts passes in the final third."
   },
   {
    "id": "S3",
-   "start": 10.307,
-   "end": 15.278,
+   "start": 11.21,
+   "end": 16.25,
    "en": "If you have seventy percent of final-third passes, the game is played in their half."
   },
   {
    "id": "S4",
-   "start": 17.178,
-   "end": 20.591,
+   "start": 18.541,
+   "end": 22.021,
    "en": "A team can have less possession and still tilt the field."
   },
   {
    "id": "S5",
-   "start": 22.491,
-   "end": 26.203,
+   "start": 24.311,
+   "end": 28.079,
    "en": "Direct teams often win field tilt while losing possession."
   },
   {
    "id": "S6",
-   "start": 28.103,
-   "end": 32.007,
+   "start": 30.369,
+   "end": 34.329,
    "en": "It tracks territory, which is closer to danger than possession."
   },
   {
    "id": "S7",
-   "start": 33.907,
-   "end": 37.47,
+   "start": 36.62,
+   "end": 40.244,
    "en": "Use it with shots, and you see who really controlled the game."
   },
   {
    "id": "S8",
-   "start": 39.37,
-   "end": 43.786,
+   "start": 42.534,
+   "end": 46.998,
    "en": "Forget possession. Count final-third passes and see who pushed the game."
   },
   {
    "id": "S9",
-   "start": 45.686,
-   "end": 51.937,
+   "start": 49.288,
+   "end": 55.6,
    "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
   }
  ],
@@ -78,7 +78,7 @@
    "type": "kinetic",
    "big": "FINAL THIRD *ONLY*.",
    "size": 140,
-   "from": 126,
+   "from": 137,
    "seg": "S2"
   },
   {
@@ -106,7 +106,7 @@
      ]
     }
    ],
-   "from": 255,
+   "from": 277,
    "seg": "S3"
   },
   {
@@ -127,40 +127,40 @@
      "hl": true
     }
    ],
-   "from": 426,
+   "from": 461,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "LESS BALL. *MORE TERRITORY*.",
    "size": 112,
-   "from": 559,
+   "from": 605,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "TERRITORY *≈ DANGER*.",
    "size": 134,
-   "from": 700,
+   "from": 756,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "+ SHOTS = *REAL CONTROL*.",
    "size": 124,
-   "from": 845,
+   "from": 912,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Forget possession. Count final-third passes and see who pushed the game.",
-   "from": 981,
+   "from": 1060,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "START MENTORING",
-   "from": 1139,
+   "from": 1229,
    "seg": "S9"
   }
  ]

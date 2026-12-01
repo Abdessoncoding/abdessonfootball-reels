@@ -1,0 +1,196 @@
+{
+ "id": "v121",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed6",
+ "title": "Back Four or Back Three?",
+ "cover": "BACK FOUR OR *BACK THREE*?",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.014,
+   "en": "Four defenders or three? It depends on who you're facing."
+  },
+  {
+   "id": "S2",
+   "start": 6.502,
+   "end": 11.326,
+   "en": "Against one striker, a back four gives you a spare man and wide protection."
+  },
+  {
+   "id": "S3",
+   "start": 13.815,
+   "end": 18.159,
+   "en": "Against two strikers, a back three keeps a free defender in the middle."
+  },
+  {
+   "id": "S4",
+   "start": 20.647,
+   "end": 23.767,
+   "en": "A back three needs wing-backs who can run all day."
+  },
+  {
+   "id": "S5",
+   "start": 26.255,
+   "end": 28.727,
+   "en": "A back four needs wingers who defend."
+  },
+  {
+   "id": "S6",
+   "start": 31.215,
+   "end": 34.263,
+   "en": "The best teams switch between both during one match."
+  },
+  {
+   "id": "S7",
+   "start": 36.752,
+   "end": 40.16,
+   "en": "Choose your system from their attack, not from your habits."
+  },
+  {
+   "id": "S8",
+   "start": 42.648,
+   "end": 46.728,
+   "en": "One striker? Four. Two strikers? Three. Pick from their attack."
+  },
+  {
+   "id": "S9",
+   "start": 49.216,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "4 OR 3? *IT DEPENDS*.",
+   "kicker": "SYSTEMS",
+   "size": 136,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "v 1 STRIKER: *BACK 4*",
+   "view": [
+    26,
+    78
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "low",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-2-3-1",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {},
+   "ball": [
+    [
+     0,
+     "o6"
+    ],
+    [
+     242,
+     "o6"
+    ]
+   ],
+   "arrows": [],
+   "chips": [
+    {
+     "text": "SPARE MAN",
+     "at": 12,
+     "color": "#3BD16F"
+    }
+   ],
+   "from": 160,
+   "seg": "S2"
+  },
+  {
+   "type": "board",
+   "header": "v 2 STRIKERS: *BACK 3*",
+   "view": [
+    26,
+    78
+   ],
+   "blue": {
+    "f": "3-4-3",
+    "block": "low",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {},
+   "ball": [
+    [
+     0,
+     "o6"
+    ],
+    [
+     242,
+     "o6"
+    ]
+   ],
+   "arrows": [],
+   "chips": [
+    {
+     "text": "FREE DEFENDER",
+     "at": 12,
+     "color": "#3BD16F"
+    }
+   ],
+   "from": 342,
+   "seg": "S3"
+  },
+  {
+   "type": "kinetic",
+   "big": "BACK 3 = *WING-BACKS* WHO RUN.",
+   "size": 110,
+   "from": 513,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "BACK 4 = *WINGERS* WHO DEFEND.",
+   "size": 110,
+   "from": 653,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE BEST *SWITCH* MID-GAME.",
+   "size": 120,
+   "from": 777,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "FROM *THEIR* ATTACK. NOT HABIT.",
+   "size": 110,
+   "from": 916,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "One striker? Four. Two strikers? Three. Pick from their attack.",
+   "from": 1063,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1227,
+   "seg": "S9"
+  }
+ ]
+}

@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.03,
+   "end": 3.078,
    "en": "Seventy percent possession, and you lost. How?"
   },
   {
    "id": "S2",
-   "start": 4.93,
-   "end": 8.407,
+   "start": 5.632,
+   "end": 9.16,
    "en": "Possession in your own half is safe, but it hurts nobody."
   },
   {
    "id": "S3",
-   "start": 10.307,
-   "end": 13.401,
+   "start": 11.715,
+   "end": 14.859,
    "en": "The opponent let you have the ball where it doesn't matter."
   },
   {
    "id": "S4",
-   "start": 15.301,
-   "end": 18.991,
+   "start": 17.413,
+   "end": 21.157,
    "en": "Then they won it in midfield and countered into open space."
   },
   {
    "id": "S5",
-   "start": 20.891,
-   "end": 24.433,
+   "start": 23.711,
+   "end": 27.311,
    "en": "What matters is what you do with the ball, and where you lose it."
   },
   {
    "id": "S6",
-   "start": 26.333,
-   "end": 29.959,
+   "start": 29.865,
+   "end": 33.561,
    "en": "Count dangerous possessions: the ones that reach the box."
   },
   {
    "id": "S7",
-   "start": 31.859,
-   "end": 36.467,
+   "start": 36.116,
+   "end": 40.772,
    "en": "If most of your possession never reaches the final third, change the plan."
   },
   {
    "id": "S8",
-   "start": 38.367,
-   "end": 41.717,
+   "start": 43.326,
+   "end": 46.734,
    "en": "Don't count passes. Count entries into the box."
   },
   {
    "id": "S9",
-   "start": 43.617,
-   "end": 49.867,
+   "start": 49.288,
+   "end": 55.6,
    "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
   }
  ],
@@ -78,7 +78,7 @@
    "type": "kinetic",
    "big": "SAFE ≠ *DANGEROUS*.",
    "size": 136,
-   "from": 120,
+   "from": 138,
    "seg": "S2"
   },
   {
@@ -106,7 +106,7 @@
      ]
     }
    ],
-   "from": 255,
+   "from": 290,
    "seg": "S3"
   },
   {
@@ -254,14 +254,14 @@
      ]
     }
    ],
-   "from": 380,
+   "from": 432,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "WHERE DO YOU *LOSE* IT?",
    "size": 124,
-   "from": 519,
+   "from": 590,
    "seg": "S5"
   },
   {
@@ -288,7 +288,7 @@
      "hl": true
     }
    ],
-   "from": 655,
+   "from": 744,
    "seg": "S6"
   },
   {
@@ -296,19 +296,19 @@
    "big": "MOST BALL *NEVER* ARRIVES?",
    "size": 114,
    "sub": "Change the plan",
-   "from": 793,
+   "from": 900,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Don't count passes. Count entries into the box.",
-   "from": 956,
+   "from": 1080,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "START MENTORING",
-   "from": 1087,
+   "from": 1229,
    "seg": "S9"
   }
  ]

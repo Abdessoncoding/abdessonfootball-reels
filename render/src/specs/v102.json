@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.265,
+   "end": 3.318,
    "en": "Striker through on goal. What does the keeper do?"
   },
   {
    "id": "S2",
-   "start": 5.165,
-   "end": 8.877,
+   "start": 5.857,
+   "end": 9.625,
    "en": "Close the distance while the ball is away from the striker's foot."
   },
   {
    "id": "S3",
-   "start": 10.777,
-   "end": 14.147,
+   "start": 12.165,
+   "end": 15.597,
    "en": "Stop when he's about to shoot. Set your feet, stay big."
   },
   {
    "id": "S4",
-   "start": 16.047,
-   "end": 21.338,
+   "start": 18.136,
+   "end": 23.488,
    "en": "Watch: keeper rushes on the heavy touch, then sets, and the shot hits his body."
   },
   {
    "id": "S5",
-   "start": 23.238,
-   "end": 25.606,
+   "start": 26.027,
+   "end": 28.451,
    "en": "The angle got smaller with every step."
   },
   {
    "id": "S6",
-   "start": 27.506,
-   "end": 32.541,
+   "start": 30.99,
+   "end": 36.078,
    "en": "Keepers who set before the shot save far more one-on-ones than those still moving."
   },
   {
    "id": "S7",
-   "start": 34.441,
-   "end": 37.854,
+   "start": 38.618,
+   "end": 42.098,
    "en": "Don't go down early. The striker is waiting for it."
   },
   {
    "id": "S8",
-   "start": 39.754,
-   "end": 42.613,
+   "start": 44.637,
+   "end": 47.565,
    "en": "Rush on the touch, set on the shot, stay big."
   },
   {
    "id": "S9",
-   "start": 44.513,
-   "end": 49.953,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "MOVE WHEN *THE BALL* IS AWAY.",
    "size": 110,
-   "from": 126,
+   "from": 143,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "*SET* BEFORE THE SHOT.",
    "size": 134,
-   "from": 266,
+   "from": 301,
    "seg": "S3"
   },
   {
@@ -223,14 +223,14 @@
      ]
     }
    ],
-   "from": 398,
+   "from": 450,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "THE ANGLE *SHRINKS*.",
    "size": 140,
-   "from": 578,
+   "from": 648,
    "seg": "S5"
   },
   {
@@ -251,26 +251,26 @@
      "hl": true
     }
    ],
-   "from": 685,
+   "from": 772,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "DON'T *GO DOWN* EARLY.",
    "size": 126,
-   "from": 858,
+   "from": 962,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Rush on the touch, set on the shot, stay big.",
-   "from": 991,
+   "from": 1113,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1110,
+   "from": 1250,
    "seg": "S9"
   }
  ]

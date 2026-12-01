@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.627,
+   "end": 3.678,
    "en": "One goal down, fifteen minutes left. How do you attack?"
   },
   {
    "id": "S2",
-   "start": 5.527,
-   "end": 10.37,
+   "start": 5.536,
+   "end": 10.432,
    "en": "Push five players onto the last line. Two wingers, two eights and the nine."
   },
   {
    "id": "S3",
-   "start": 12.27,
-   "end": 16.238,
+   "start": 12.291,
+   "end": 16.323,
    "en": "Behind them, three midfielders. Only two defenders stay back."
   },
   {
    "id": "S4",
-   "start": 18.138,
-   "end": 23.13,
+   "start": 18.181,
+   "end": 23.221,
    "en": "Five attackers against four defenders. Someone is always free in the box."
   },
   {
    "id": "S5",
-   "start": 25.03,
-   "end": 29.147,
+   "start": 25.079,
+   "end": 29.255,
    "en": "Watch: the ball goes wide, five runners attack five zones."
   },
   {
    "id": "S6",
-   "start": 31.047,
-   "end": 35.506,
+   "start": 31.113,
+   "end": 35.625,
    "en": "Risky? Yes. But losing one-nil or two-nil is the same result."
   },
   {
    "id": "S7",
-   "start": 37.406,
-   "end": 41.353,
+   "start": 37.484,
+   "end": 41.492,
    "en": "Keep one quick defender for the counter, and commit everyone else."
   },
   {
    "id": "S8",
-   "start": 43.253,
-   "end": 47.199,
+   "start": 43.35,
+   "end": 47.358,
    "en": "Five on the last line. Two at the back. Attack every zone."
   },
   {
    "id": "S9",
-   "start": 49.099,
-   "end": 55.414,
+   "start": 49.216,
+   "end": 55.6,
    "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
   }
  ],
@@ -347,40 +347,40 @@
      22
     ]
    ],
-   "from": 450,
+   "from": 452,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "5 *RUNNERS*. 5 *ZONES*.",
    "size": 124,
-   "from": 623,
+   "from": 624,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "0–1 OR 0–2? *SAME RESULT*.",
    "size": 110,
-   "from": 773,
+   "from": 775,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "1 QUICK DEFENDER *STAYS*.",
    "size": 114,
-   "from": 932,
+   "from": 934,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Five on the last line. Two at the back. Attack every zone.",
-   "from": 1078,
+   "from": 1081,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "REQUEST AN ANALYSIS",
-   "from": 1224,
+   "from": 1227,
    "seg": "S9"
   }
  ]

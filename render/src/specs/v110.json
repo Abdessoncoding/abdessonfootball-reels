@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.822,
+   "end": 4.878,
    "en": "Most teams waste the kick-off. Play it back, then go long. Ball lost."
   },
   {
    "id": "S2",
-   "start": 6.722,
-   "end": 10.626,
+   "start": 7.0,
+   "end": 10.96,
    "en": "A kick-off is a set piece. You choose the starting positions."
   },
   {
    "id": "S3",
-   "start": 12.526,
-   "end": 15.683,
+   "start": 13.082,
+   "end": 16.299,
    "en": "Push five players onto their back line before the whistle."
   },
   {
    "id": "S4",
-   "start": 17.583,
-   "end": 22.746,
+   "start": 18.421,
+   "end": 23.653,
    "en": "Watch: back to the six, long diagonal to the winger, flick into the striker's run."
   },
   {
    "id": "S5",
-   "start": 24.646,
-   "end": 26.865,
+   "start": 25.775,
+   "end": 28.055,
    "en": "Seven seconds, and you're in their box."
   },
   {
    "id": "S6",
-   "start": 28.765,
-   "end": 33.074,
+   "start": 30.177,
+   "end": 34.545,
    "en": "The first attack sets the tone. Make them defend in the first minute."
   },
   {
    "id": "S7",
-   "start": 34.974,
-   "end": 38.942,
+   "start": 36.668,
+   "end": 40.7,
    "en": "If they press the kick-off, the diagonal is even more open."
   },
   {
    "id": "S8",
-   "start": 40.842,
-   "end": 45.045,
+   "start": 42.822,
+   "end": 47.094,
    "en": "Five on their line, one long diagonal, attack in seven seconds."
   },
   {
    "id": "S9",
-   "start": 46.945,
-   "end": 53.259,
+   "start": 49.216,
+   "end": 55.6,
    "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "A KICK-OFF IS *A SET PIECE*.",
    "size": 110,
-   "from": 165,
+   "from": 172,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "*5* ON THEIR LINE.",
    "size": 150,
-   "from": 310,
+   "from": 324,
    "seg": "S3"
   },
   {
@@ -296,40 +296,40 @@
      ]
     }
    ],
-   "from": 437,
+   "from": 458,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "DEFEND IN *MINUTE ONE*.",
    "size": 124,
-   "from": 613,
+   "from": 641,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "THEY PRESS? *MORE OPEN*.",
    "size": 124,
-   "from": 716,
+   "from": 751,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "5 · DIAGONAL · *7 SECONDS*",
    "size": 110,
-   "from": 871,
+   "from": 914,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Five on their line, one long diagonal, attack in seven seconds.",
-   "from": 1018,
+   "from": 1068,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "REQUEST AN ANALYSIS",
-   "from": 1171,
+   "from": 1227,
    "seg": "S9"
   }
  ]

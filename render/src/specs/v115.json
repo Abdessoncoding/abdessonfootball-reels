@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.246,
+   "end": 4.302,
    "en": "A defender who knows your strong foot already knows your next move."
   },
   {
    "id": "S2",
-   "start": 6.146,
-   "end": 10.541,
+   "start": 6.79,
+   "end": 11.254,
    "en": "One-footed players can be shown onto the weak side. Easy to defend."
   },
   {
    "id": "S3",
-   "start": 12.441,
-   "end": 15.193,
+   "start": 13.742,
+   "end": 16.55,
    "en": "Two-footed players keep both directions open."
   },
   {
    "id": "S4",
-   "start": 17.093,
-   "end": 22.959,
+   "start": 19.039,
+   "end": 24.967,
    "en": "Watch: winger shown outside, but he crosses with his weaker foot, and the defender is late."
   },
   {
    "id": "S5",
-   "start": 24.859,
-   "end": 26.822,
+   "start": 27.455,
+   "end": 29.471,
    "en": "The defender's plan is broken."
   },
   {
    "id": "S6",
-   "start": 28.722,
-   "end": 31.858,
+   "start": 31.959,
+   "end": 35.151,
    "en": "Two-footed players complete more actions under pressure."
   },
   {
    "id": "S7",
-   "start": 33.758,
-   "end": 37.918,
+   "start": 37.639,
+   "end": 41.864,
    "en": "Ten minutes a day with the weaker foot. Passing first, then shooting."
   },
   {
    "id": "S8",
-   "start": 39.818,
-   "end": 43.018,
+   "start": 44.352,
+   "end": 47.616,
    "en": "Train the weak foot, and the defender can't predict you."
   },
   {
    "id": "S9",
-   "start": 44.918,
-   "end": 50.358,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "ONE FOOT = *EASY* TO DEFEND.",
    "size": 118,
-   "from": 151,
+   "from": 167,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "TWO FEET = *TWO DIRECTIONS*.",
    "size": 118,
-   "from": 308,
+   "from": 341,
    "seg": "S3"
   },
   {
@@ -229,14 +229,14 @@
      ]
     }
    ],
-   "from": 424,
+   "from": 473,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "PLAN *BROKEN*.",
    "size": 160,
-   "from": 618,
+   "from": 683,
    "seg": "S5"
   },
   {
@@ -257,26 +257,26 @@
      "hl": true
     }
    ],
-   "from": 715,
+   "from": 796,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "10 MIN *A DAY*.",
    "size": 150,
-   "from": 841,
+   "from": 938,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Train the weak foot, and the defender can't predict you.",
-   "from": 992,
+   "from": 1106,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1120,
+   "from": 1250,
    "seg": "S9"
   }
  ]

@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.225,
+   "end": 4.278,
    "en": "A full-back who plays in midfield? That's the inverted full-back."
   },
   {
    "id": "S2",
-   "start": 6.125,
-   "end": 9.197,
+   "start": 6.535,
+   "end": 9.655,
    "en": "In possession, he steps inside next to the six."
   },
   {
    "id": "S3",
-   "start": 11.097,
-   "end": 14.489,
+   "start": 11.913,
+   "end": 15.369,
    "en": "Now you have two in the middle, and a back three behind them."
   },
   {
    "id": "S4",
-   "start": 16.389,
-   "end": 21.018,
+   "start": 17.626,
+   "end": 22.306,
    "en": "Watch: our left-back moves inside, their winger has nobody to press."
   },
   {
    "id": "S5",
-   "start": 22.918,
-   "end": 26.758,
+   "start": 24.563,
+   "end": 28.451,
    "en": "The ball goes through the middle, and our winger stays high and wide."
   },
   {
    "id": "S6",
-   "start": 28.658,
-   "end": 32.69,
+   "start": 30.708,
+   "end": 34.788,
    "en": "If we lose the ball, he's already in the centre to stop the counter."
   },
   {
    "id": "S7",
-   "start": 34.59,
-   "end": 38.665,
+   "start": 37.046,
+   "end": 41.174,
    "en": "He needs to be calm on the ball, and comfortable with his back to play."
   },
   {
    "id": "S8",
-   "start": 40.565,
-   "end": 44.917,
+   "start": 43.431,
+   "end": 47.847,
    "en": "Step inside, protect the middle, and let the winger own the touchline."
   },
   {
    "id": "S9",
-   "start": 46.817,
-   "end": 52.257,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "HE STEPS *INSIDE*.",
    "size": 140,
-   "from": 150,
+   "from": 160,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "2 IN THE MIDDLE. *3* BEHIND.",
    "size": 112,
-   "from": 274,
+   "from": 295,
    "seg": "S3"
   },
   {
@@ -220,7 +220,7 @@
      22
     ]
    ],
-   "from": 407,
+   "from": 438,
    "seg": "S4"
   },
   {
@@ -332,7 +332,7 @@
      "color": "#F5C518"
     }
    ],
-   "from": 570,
+   "from": 611,
    "seg": "S5"
   },
   {
@@ -340,26 +340,26 @@
    "big": "LOSE IT? HE'S *ALREADY* THERE.",
    "size": 104,
    "sub": "Counter stopped in the centre",
-   "from": 713,
+   "from": 765,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "CALM. *BACK* TO PLAY.",
    "size": 128,
-   "from": 862,
+   "from": 923,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Step inside, protect the middle, let the winger own the touchline.",
-   "from": 1011,
+   "from": 1083,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1167,
+   "from": 1250,
    "seg": "S9"
   }
  ]

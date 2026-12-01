@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.31,
+   "end": 4.374,
    "en": "The best pressers don't chase the ball. They hide a player behind them."
   },
   {
    "id": "S2",
-   "start": 6.21,
-   "end": 10.605,
+   "start": 6.484,
+   "end": 10.948,
    "en": "Run at the centre-back on an angle, and the six disappears in your shadow."
   },
   {
    "id": "S3",
-   "start": 12.505,
-   "end": 16.601,
+   "start": 13.059,
+   "end": 17.211,
    "en": "He can't pass to the man behind you. Your body blocks the lane."
   },
   {
    "id": "S4",
-   "start": 18.501,
-   "end": 23.727,
+   "start": 19.321,
+   "end": 24.601,
    "en": "Watch: our nine presses on a curve, their six is in his shadow, the pass goes wide."
   },
   {
    "id": "S5",
-   "start": 25.627,
-   "end": 30.193,
+   "start": 26.711,
+   "end": 31.343,
    "en": "Wide is where we want them. The touchline becomes our extra defender."
   },
   {
    "id": "S6",
-   "start": 32.093,
-   "end": 35.719,
+   "start": 33.453,
+   "end": 37.149,
    "en": "Teams that press with angles win the ball with far less running."
   },
   {
    "id": "S7",
-   "start": 37.619,
-   "end": 40.371,
+   "start": 39.26,
+   "end": 42.068,
    "en": "Never sprint straight. Always bend the run."
   },
   {
    "id": "S8",
-   "start": 42.271,
-   "end": 46.026,
+   "start": 44.178,
+   "end": 47.994,
    "en": "Bend your run, hide the six, and force them to the touchline."
   },
   {
    "id": "S9",
-   "start": 47.926,
-   "end": 53.366,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "THE 6 *DISAPPEARS*.",
    "size": 136,
-   "from": 152,
+   "from": 159,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "YOUR BODY *BLOCKS* THE LANE.",
    "size": 110,
-   "from": 310,
+   "from": 323,
    "seg": "S3"
   },
   {
@@ -232,14 +232,14 @@
      22
     ]
    ],
-   "from": 460,
+   "from": 480,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "TOUCHLINE = *EXTRA* DEFENDER.",
    "size": 104,
-   "from": 638,
+   "from": 665,
    "seg": "S5"
   },
   {
@@ -260,26 +260,26 @@
      "hl": true
     }
    ],
-   "from": 799,
+   "from": 833,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "NEVER STRAIGHT. *BEND* IT.",
    "size": 118,
-   "from": 937,
+   "from": 979,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Bend your run, hide the six, force them to the touchline.",
-   "from": 1054,
+   "from": 1101,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1195,
+   "from": 1250,
    "seg": "S9"
   }
  ]

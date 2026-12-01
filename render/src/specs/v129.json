@@ -1,0 +1,316 @@
+{
+ "id": "v129",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed4",
+ "title": "Finish First Time",
+ "cover": "FINISH *FIRST TIME*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 2.838,
+   "en": "In the box, the extra touch kills the chance."
+  },
+  {
+   "id": "S2",
+   "start": 5.738,
+   "end": 9.05,
+   "en": "Every touch gives a defender half a second to block."
+  },
+  {
+   "id": "S3",
+   "start": 11.95,
+   "end": 15.094,
+   "en": "First-time finishes catch the keeper before he sets."
+  },
+  {
+   "id": "S4",
+   "start": 17.994,
+   "end": 22.218,
+   "en": "Watch: cutback, our striker strikes first time, keeper still moving."
+  },
+  {
+   "id": "S5",
+   "start": 25.118,
+   "end": 26.726,
+   "en": "One touch, one goal."
+  },
+  {
+   "id": "S6",
+   "start": 29.626,
+   "end": 33.37,
+   "en": "Shots after a controlling touch are blocked far more often."
+  },
+  {
+   "id": "S7",
+   "start": 36.27,
+   "end": 40.518,
+   "en": "Open your body before the ball arrives, and pick the corner early."
+  },
+  {
+   "id": "S8",
+   "start": 43.418,
+   "end": 46.346,
+   "en": "Body open, corner picked, finish first time."
+  },
+  {
+   "id": "S9",
+   "start": 49.246,
+   "end": 54.742,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "THE EXTRA TOUCH *KILLS* IT.",
+   "kicker": "FINISHING",
+   "size": 118,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "+1 TOUCH = *BLOCKED*.",
+   "size": 134,
+   "from": 140,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "KEEPER *NOT SET*.",
+   "size": 150,
+   "from": 296,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "*FIRST TIME*",
+   "view": [
+    0,
+    53
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {
+    "b11": [
+     [
+      0,
+      10,
+      14
+     ],
+     [
+      8,
+      10,
+      14
+     ],
+     [
+      32,
+      10,
+      6
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      43
+     ],
+     [
+      36,
+      34,
+      43
+     ],
+     [
+      58,
+      32,
+      12
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b11"
+    ],
+    [
+     8,
+     "b11"
+    ],
+    [
+     32,
+     "b11"
+    ],
+    [
+     62,
+     "b11"
+    ],
+    [
+     76,
+     "b9"
+    ],
+    [
+     80,
+     "b9"
+    ],
+    [
+     92,
+     37,
+     0
+    ],
+    [
+     296,
+     37,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      32,
+      12
+     ],
+     "at": 36,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      10,
+      6
+     ],
+     "to": [
+      32.6,
+      12.6
+     ],
+     "at": 62,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      32,
+      12
+     ],
+     "to": [
+      37,
+      0
+     ],
+     "at": 80,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "NO TOUCH",
+     "at": 66,
+     "color": "#F5C518"
+    },
+    {
+     "text": "GOAL",
+     "at": 84,
+     "color": "#3BD16F"
+    }
+   ],
+   "ramp": [
+    [
+     0,
+     0
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     96,
+     60
+    ],
+    [
+     600,
+     564
+    ]
+   ],
+   "shake": [
+    92
+   ],
+   "bursts": [
+    {
+     "at": 92,
+     "pos": [
+      37,
+      0
+     ]
+    }
+   ],
+   "from": 447,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "1 TOUCH. *1 GOAL*.",
+   "size": 140,
+   "from": 625,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "SHOTS BLOCKED IN THE BOX",
+   "bars": [
+    {
+     "label": "After a touch",
+     "a": 31,
+     "max": 50,
+     "unit": "%"
+    },
+    {
+     "label": "First time",
+     "a": 14,
+     "max": 50,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 738,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "PICK THE CORNER *EARLY*.",
+   "size": 124,
+   "from": 904,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Body open, corner picked, finish first time.",
+   "from": 1082,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1228,
+   "seg": "S9"
+  }
+ ]
+}

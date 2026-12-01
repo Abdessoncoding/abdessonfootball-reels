@@ -1,0 +1,293 @@
+{
+ "id": "v127",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed6",
+ "title": "Score in Transition",
+ "cover": "WHERE GOALS *REALLY* COME FROM",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.806,
+   "en": "Teams spend most of their training on build-up. But where do goals come from?"
+  },
+  {
+   "id": "S2",
+   "start": 7.339,
+   "end": 10.531,
+   "en": "Many goals come within seconds of winning the ball back."
+  },
+  {
+   "id": "S3",
+   "start": 13.065,
+   "end": 15.153,
+   "en": "Set pieces add another big share."
+  },
+  {
+   "id": "S4",
+   "start": 17.686,
+   "end": 21.022,
+   "en": "Long, patient attacks produce fewer goals than you'd think."
+  },
+  {
+   "id": "S5",
+   "start": 23.555,
+   "end": 27.323,
+   "en": "That's why the moments after winning the ball are so valuable."
+  },
+  {
+   "id": "S6",
+   "start": 29.856,
+   "end": 32.592,
+   "en": "Train transitions as much as possession."
+  },
+  {
+   "id": "S7",
+   "start": 35.126,
+   "end": 40.454,
+   "en": "Every training game: reward a goal scored soon after a regain with double points."
+  },
+  {
+   "id": "S8",
+   "start": 42.987,
+   "end": 46.755,
+   "en": "Train the moment after winning the ball. That's where goals live."
+  },
+  {
+   "id": "S9",
+   "start": 49.288,
+   "end": 55.6,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "WHERE DO GOALS *COME FROM*?",
+   "kicker": "DATA",
+   "size": 118,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "stats",
+   "header": "GOALS BY ORIGIN · TYPICAL LEAGUE",
+   "bars": [
+    {
+     "label": "Transitions",
+     "a": 33,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    },
+    {
+     "label": "Set pieces",
+     "a": 30,
+     "max": 100,
+     "unit": "%"
+    },
+    {
+     "label": "Long attacks",
+     "a": 37,
+     "max": 100,
+     "unit": "%"
+    }
+   ],
+   "from": 180,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "SECONDS *AFTER* THE REGAIN.",
+   "size": 118,
+   "from": 324,
+   "seg": "S3"
+  },
+  {
+   "type": "kinetic",
+   "big": "SET PIECES: *A THIRD*.",
+   "size": 130,
+   "from": 439,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "WIN IT, *SCORE IT*",
+   "view": [
+    0,
+    54
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      34,
+      15.800000000000011
+     ],
+     [
+      44,
+      34,
+      15.800000000000011
+     ],
+     [
+      68,
+      34,
+      12
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o8"
+    ],
+    [
+     8,
+     "o8"
+    ],
+    [
+     22,
+     "b8"
+    ],
+    [
+     26,
+     "b8"
+    ],
+    [
+     40,
+     "b9"
+    ],
+    [
+     44,
+     "b9"
+    ],
+    [
+     68,
+     "b9"
+    ],
+    [
+     72,
+     "b9"
+    ],
+    [
+     84,
+     34,
+     0
+    ],
+    [
+     288,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      26,
+      38
+     ],
+     "to": [
+      46.6,
+      44.400000000000006
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      46,
+      43.800000000000004
+     ],
+     "to": [
+      34.6,
+      16.400000000000013
+     ],
+     "at": 26,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      12
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 72,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "REGAIN",
+     "at": 12,
+     "color": "#F5C518"
+    },
+    {
+     "text": "8 SECONDS",
+     "at": 76,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    84
+   ],
+   "bursts": [
+    {
+     "at": 84,
+     "pos": [
+      34,
+      0
+     ]
+    }
+   ],
+   "from": 586,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "TRAIN *TRANSITIONS*.",
+   "size": 140,
+   "from": 743,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "QUICK GOAL = *DOUBLE POINTS*.",
+   "size": 114,
+   "from": 875,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Train the moment after winning the ball. That's where goals live.",
+   "from": 1072,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1229,
+   "seg": "S9"
+  }
+ ]
+}

@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.329,
+   "end": 3.39,
    "en": "Want space in the middle? Put players on the edges."
   },
   {
    "id": "S2",
-   "start": 5.229,
-   "end": 8.855,
+   "start": 5.83,
+   "end": 9.526,
    "en": "Two wingers touching the touchlines stretch the back four wide."
   },
   {
    "id": "S3",
-   "start": 10.755,
-   "end": 14.041,
+   "start": 11.967,
+   "end": 15.303,
    "en": "A striker on the last line pushes the defence deep."
   },
   {
    "id": "S4",
-   "start": 15.941,
-   "end": 20.527,
+   "start": 17.743,
+   "end": 22.399,
    "en": "Watch: the defence spreads to cover the width, and gaps open in the centre."
   },
   {
    "id": "S5",
-   "start": 22.427,
-   "end": 25.414,
+   "start": 24.839,
+   "end": 27.887,
    "en": "Our ten receives in the gap with time to turn."
   },
   {
    "id": "S6",
-   "start": 27.314,
-   "end": 30.514,
+   "start": 30.327,
+   "end": 33.591,
    "en": "Teams with width create bigger gaps between defenders."
   },
   {
    "id": "S7",
-   "start": 32.414,
-   "end": 36.702,
+   "start": 36.032,
+   "end": 40.376,
    "en": "Wide players: chalk on your boots. Don't drift inside too early."
   },
   {
    "id": "S8",
-   "start": 38.602,
-   "end": 43.402,
+   "start": 42.816,
+   "end": 47.664,
    "en": "Width and depth outside, space inside. Stretch first, then play through."
   },
   {
    "id": "S9",
-   "start": 45.302,
-   "end": 50.742,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "WINGERS *ON* THE LINE.",
    "size": 128,
-   "from": 128,
+   "from": 143,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "THE 9 *PINS* THEM DEEP.",
    "size": 124,
-   "from": 266,
+   "from": 296,
    "seg": "S3"
   },
   {
@@ -333,14 +333,14 @@
      22
     ]
    ],
-   "from": 396,
+   "from": 441,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "TIME *TO TURN*.",
    "size": 150,
-   "from": 558,
+   "from": 618,
    "seg": "S5"
   },
   {
@@ -361,26 +361,26 @@
      "hl": true
     }
    ],
-   "from": 680,
+   "from": 755,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "CHALK *ON YOUR BOOTS*.",
    "size": 118,
-   "from": 807,
+   "from": 898,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Width and depth outside, space inside. Stretch first, then play through.",
-   "from": 962,
+   "from": 1067,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1130,
+   "from": 1250,
    "seg": "S9"
   }
  ]

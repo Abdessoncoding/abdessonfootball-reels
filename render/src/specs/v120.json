@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.67,
+   "end": 3.726,
    "en": "The graphic says four-three-three. The pitch says something else."
   },
   {
    "id": "S2",
-   "start": 5.57,
-   "end": 9.303,
+   "start": 6.004,
+   "end": 9.796,
    "en": "Count the back line first, when they're defending. Four or five?"
   },
   {
    "id": "S3",
-   "start": 11.203,
-   "end": 15.043,
+   "start": 12.075,
+   "end": 15.963,
    "en": "Then look at who stands in front of the defence. One six or two?"
   },
   {
    "id": "S4",
-   "start": 16.943,
-   "end": 21.53,
+   "start": 18.241,
+   "end": 22.897,
    "en": "Then watch the wide players when the opponent has the ball. Do they drop?"
   },
   {
    "id": "S5",
-   "start": 23.43,
-   "end": 27.334,
+   "start": 25.175,
+   "end": 29.135,
    "en": "Back line, pivot, wide players. Three looks, ten seconds."
   },
   {
    "id": "S6",
-   "start": 29.234,
-   "end": 32.669,
+   "start": 31.413,
+   "end": 34.917,
    "en": "Teams often defend in one shape and attack in another."
   },
   {
    "id": "S7",
-   "start": 34.569,
-   "end": 38.131,
+   "start": 37.196,
+   "end": 40.82,
    "en": "Always describe two shapes: with the ball and without it."
   },
   {
    "id": "S8",
-   "start": 40.031,
-   "end": 43.893,
+   "start": 43.098,
+   "end": 47.01,
    "en": "Count the line, find the pivot, watch the wingers. Two shapes."
   },
   {
    "id": "S9",
-   "start": 45.793,
-   "end": 52.043,
+   "start": 49.288,
+   "end": 55.6,
    "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
   }
  ],
@@ -79,7 +79,7 @@
    "rank": 1,
    "big": "COUNT *THE BACK LINE*.",
    "kicker": "10-SECOND READ",
-   "from": 136,
+   "from": 147,
    "seg": "S2"
   },
   {
@@ -87,7 +87,7 @@
    "rank": 2,
    "big": "FIND *THE PIVOT*.",
    "kicker": "10-SECOND READ",
-   "from": 277,
+   "from": 299,
    "seg": "S3"
   },
   {
@@ -95,7 +95,7 @@
    "rank": 3,
    "big": "WATCH *THE WINGERS*.",
    "kicker": "10-SECOND READ",
-   "from": 421,
+   "from": 453,
    "seg": "S4"
   },
   {
@@ -200,33 +200,33 @@
      "color": "#F5C518"
     }
    ],
-   "from": 583,
+   "from": 626,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "ONE SHAPE *ATTACKING*. ONE *DEFENDING*.",
    "size": 100,
-   "from": 728,
+   "from": 782,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "ALWAYS *TWO* SHAPES.",
    "size": 140,
-   "from": 861,
+   "from": 927,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Count the line, find the pivot, watch the wingers. Two shapes.",
-   "from": 998,
+   "from": 1074,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "START MENTORING",
-   "from": 1142,
+   "from": 1229,
    "seg": "S9"
   }
  ]

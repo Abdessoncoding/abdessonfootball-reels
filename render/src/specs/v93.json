@@ -13,54 +13,54 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.841,
+   "end": 3.894,
    "en": "Twenty shots and no goals. Unlucky? Or bad shots?"
   },
   {
    "id": "S2",
-   "start": 5.671,
-   "end": 12.092,
+   "start": 5.659,
+   "end": 12.139,
    "en": "Count the xG per shot. Twenty shots at point zero four is less than one expected goal."
   },
   {
    "id": "S3",
-   "start": 13.922,
-   "end": 17.591,
+   "start": 13.905,
+   "end": 17.625,
    "en": "The other team had five shots, all from inside the box."
   },
   {
    "id": "S4",
-   "start": 19.421,
-   "end": 22.045,
+   "start": 19.39,
+   "end": 22.078,
    "en": "Their xG per shot was three times higher."
   },
   {
    "id": "S5",
-   "start": 23.875,
-   "end": 28.035,
+   "start": 23.843,
+   "end": 28.067,
    "en": "The lesson: one more pass is often worth more than one more shot."
   },
   {
    "id": "S6",
-   "start": 29.865,
-   "end": 35.433,
+   "start": 29.832,
+   "end": 35.448,
    "en": "Shots from outside the box rarely go in. Shots from the six-yard box often do."
   },
   {
    "id": "S7",
-   "start": 37.263,
-   "end": 42.511,
+   "start": 37.214,
+   "end": 42.518,
    "en": "Track xG per shot, not shot count. It tells you about your chance creation."
   },
   {
    "id": "S8",
-   "start": 44.341,
-   "end": 47.519,
+   "start": 44.283,
+   "end": 47.523,
    "en": "Fewer, better shots. Work the ball into the box."
   },
   {
    "id": "S9",
-   "start": 49.349,
+   "start": 49.288,
    "end": 55.6,
    "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
   }
@@ -78,7 +78,7 @@
    "type": "kinetic",
    "big": "0.04 × 20 = *0.8* xG.",
    "size": 128,
-   "from": 139,
+   "from": 138,
    "seg": "S2"
   },
   {
@@ -118,14 +118,14 @@
    "type": "kinetic",
    "big": "*3×* BETTER CHANCES.",
    "size": 140,
-   "from": 483,
+   "from": 482,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "ONE MORE *PASS*.",
    "size": 150,
-   "from": 594,
+   "from": 593,
    "seg": "S5"
   },
   {
@@ -144,26 +144,26 @@
      12
     ]
    ],
-   "from": 744,
+   "from": 743,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "TRACK *xG PER SHOT*.",
    "size": 130,
-   "from": 929,
+   "from": 927,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Fewer, better shots. Work the ball into the box.",
-   "from": 1106,
+   "from": 1104,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "START MENTORING",
-   "from": 1231,
+   "from": 1229,
    "seg": "S9"
   }
  ]

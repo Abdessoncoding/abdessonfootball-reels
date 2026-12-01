@@ -13,54 +13,54 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.798,
+   "end": 3.846,
    "en": "Red card. You're down to ten. Most teams panic. Don't."
   },
   {
    "id": "S2",
-   "start": 5.697,
-   "end": 8.812,
+   "start": 5.68,
+   "end": 8.848,
    "en": "Take one attacker off the shape, not a defender."
   },
   {
    "id": "S3",
-   "start": 10.711,
-   "end": 14.402,
+   "start": 10.683,
+   "end": 14.427,
    "en": "Switch to a four-four-one. Compact, two banks of four."
   },
   {
    "id": "S4",
-   "start": 16.301,
-   "end": 21.144,
+   "start": 16.261,
+   "end": 21.157,
    "en": "Watch: the striker stays high to hold the ball, everyone else stays compact."
   },
   {
    "id": "S5",
-   "start": 23.043,
-   "end": 26.755,
+   "start": 22.991,
+   "end": 26.759,
    "en": "The opponent has the ball, but no space between your lines."
   },
   {
    "id": "S6",
-   "start": 28.654,
-   "end": 34.862,
+   "start": 28.593,
+   "end": 34.857,
    "en": "Many teams concede more after a red card because they stay too open, not because of the numbers."
   },
   {
    "id": "S7",
-   "start": 36.761,
-   "end": 41.305,
+   "start": 36.691,
+   "end": 41.299,
    "en": "Use your nine as an outlet. Every ball to him is a rest for the team."
   },
   {
    "id": "S8",
-   "start": 43.205,
-   "end": 47.386,
+   "start": 43.134,
+   "end": 47.382,
    "en": "Drop an attacker, play four-four-one, and use the nine as the outlet."
   },
   {
    "id": "S9",
-   "start": 49.285,
+   "start": 49.216,
    "end": 55.6,
    "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
   }
@@ -86,7 +86,7 @@
    "type": "kinetic",
    "big": "4-4-1. *TWO BANKS*.",
    "size": 136,
-   "from": 265,
+   "from": 264,
    "seg": "S3"
   },
   {
@@ -254,7 +254,7 @@
      22
     ]
    ],
-   "from": 405,
+   "from": 404,
    "seg": "S4"
   },
   {
@@ -341,33 +341,33 @@
      "color": "#3BD16F"
     }
    ],
-   "from": 573,
+   "from": 572,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "TOO OPEN *> ONE MAN DOWN*.",
    "size": 108,
-   "from": 713,
+   "from": 712,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "THE 9 = *A BREATH*.",
    "size": 140,
-   "from": 916,
+   "from": 914,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Drop an attacker, play 4-4-1, use the nine as the outlet.",
-   "from": 1077,
+   "from": 1075,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "REQUEST AN ANALYSIS",
-   "from": 1229,
+   "from": 1227,
    "seg": "S9"
   }
  ]

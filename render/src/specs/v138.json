@@ -1,0 +1,141 @@
+{
+ "id": "v138",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed1",
+ "title": "After a Goal: the Next 5 Minutes",
+ "cover": "THE 5 MINUTES *AFTER* A GOAL",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 6.462,
+   "en": "Teams are at their most dangerous right after they score, and most fragile right after they concede."
+  },
+  {
+   "id": "S2",
+   "start": 8.188,
+   "end": 12.508,
+   "en": "After conceding, concentration drops, and the opponent smells it."
+  },
+  {
+   "id": "S3",
+   "start": 14.235,
+   "end": 18.819,
+   "en": "After scoring, everyone relaxes, and the opponent rushes forward."
+  },
+  {
+   "id": "S4",
+   "start": 20.545,
+   "end": 24.865,
+   "en": "Both moments need the same answer: keep it simple for five minutes."
+  },
+  {
+   "id": "S5",
+   "start": 26.591,
+   "end": 31.103,
+   "en": "No risky passes at the back. Win the first duel. Get a set piece."
+  },
+  {
+   "id": "S6",
+   "start": 32.829,
+   "end": 36.861,
+   "en": "A noticeable share of goals come within minutes of the previous one."
+  },
+  {
+   "id": "S7",
+   "start": 38.588,
+   "end": 41.756,
+   "en": "Leaders on the pitch call it: 'next five, simple'."
+  },
+  {
+   "id": "S8",
+   "start": 43.482,
+   "end": 47.562,
+   "en": "Score or concede, the next five minutes are simple and strong."
+  },
+  {
+   "id": "S9",
+   "start": 49.288,
+   "end": 55.6,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "MOST *DANGEROUS*. MOST *FRAGILE*.",
+   "kicker": "GAME STATE",
+   "size": 104,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "CONCEDE → *CONCENTRATION DROPS*.",
+   "size": 100,
+   "from": 202,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "SCORE → *EVERYONE RELAXES*.",
+   "size": 112,
+   "from": 353,
+   "seg": "S3"
+  },
+  {
+   "type": "kinetic",
+   "big": "NEXT 5: *SIMPLE*.",
+   "size": 150,
+   "from": 511,
+   "seg": "S4"
+  },
+  {
+   "type": "rank",
+   "rank": 1,
+   "big": "NO *RISKY* PASSES.",
+   "kicker": "NEXT 5 MINUTES",
+   "from": 662,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "GOALS WITHIN 5 MIN OF THE PREVIOUS GOAL",
+   "bars": [
+    {
+     "label": "Share of all goals",
+     "a": 14,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 818,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "*'NEXT FIVE, SIMPLE.'*",
+   "size": 124,
+   "from": 962,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Score or concede, the next five minutes are simple and strong.",
+   "from": 1084,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1229,
+   "seg": "S9"
+  }
+ ]
+}

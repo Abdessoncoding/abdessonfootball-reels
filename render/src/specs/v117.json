@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.097,
+   "end": 4.158,
    "en": "He ran twelve kilometres. Great game? Not necessarily."
   },
   {
    "id": "S2",
-   "start": 5.997,
-   "end": 9.73,
+   "start": 6.214,
+   "end": 10.006,
    "en": "Distance counts every jog. It doesn't show intensity."
   },
   {
    "id": "S3",
-   "start": 11.63,
-   "end": 17.006,
+   "start": 12.062,
+   "end": 17.486,
    "en": "What wins games are high-speed actions: sprints, accelerations, recoveries."
   },
   {
    "id": "S4",
-   "start": 18.906,
-   "end": 24.261,
+   "start": 19.543,
+   "end": 24.967,
    "en": "One player ran eleven kilometres with thirty sprints. Another, twelve with ten."
   },
   {
    "id": "S5",
-   "start": 26.161,
-   "end": 27.953,
+   "start": 27.023,
+   "end": 28.871,
    "en": "The first one changed the game."
   },
   {
    "id": "S6",
-   "start": 29.853,
-   "end": 34.098,
+   "start": 30.927,
+   "end": 35.223,
    "en": "Elite players often cover less ground but much more at high speed."
   },
   {
    "id": "S7",
-   "start": 35.998,
-   "end": 40.521,
+   "start": 37.28,
+   "end": 41.864,
    "en": "When you read GPS data, look at sprints and accelerations first."
   },
   {
    "id": "S8",
-   "start": 42.421,
-   "end": 45.663,
+   "start": 43.92,
+   "end": 47.232,
    "en": "Don't count kilometres. Count sprints that mattered."
   },
   {
    "id": "S9",
-   "start": 47.563,
-   "end": 53.814,
+   "start": 49.288,
+   "end": 55.6,
    "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "DISTANCE COUNTS *EVERY JOG*.",
    "size": 112,
-   "from": 147,
+   "from": 152,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "SPRINTS · ACCELERATIONS · *RECOVERIES*",
    "size": 96,
-   "from": 288,
+   "from": 299,
    "seg": "S3"
   },
   {
@@ -129,14 +129,14 @@
      410
     ]
    },
-   "from": 470,
+   "from": 486,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "PLAYER A *CHANGED* THE GAME.",
    "size": 114,
-   "from": 651,
+   "from": 673,
    "seg": "S5"
   },
   {
@@ -157,26 +157,26 @@
      "hl": true
     }
    ],
-   "from": 743,
+   "from": 770,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "READ SPRINTS *FIRST*.",
    "size": 134,
-   "from": 897,
+   "from": 929,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Don't count kilometres. Count sprints that mattered.",
-   "from": 1058,
+   "from": 1095,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "START MENTORING",
-   "from": 1186,
+   "from": 1229,
    "seg": "S9"
   }
  ]

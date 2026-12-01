@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.542,
+   "end": 3.606,
    "en": "Why cross into ten bodies when you can change the angle?"
   },
   {
    "id": "S2",
-   "start": 5.442,
-   "end": 8.407,
+   "start": 5.947,
+   "end": 8.971,
    "en": "The short corner pulls two defenders out of the box."
   },
   {
    "id": "S3",
-   "start": 10.307,
-   "end": 14.787,
+   "start": 11.312,
+   "end": 15.848,
    "en": "Now it's two against two near the corner flag, and the angle has changed."
   },
   {
    "id": "S4",
-   "start": 16.687,
-   "end": 20.911,
+   "start": 18.19,
+   "end": 22.462,
    "en": "Watch: short pass, return, and a cross from the edge of the box."
   },
   {
    "id": "S5",
-   "start": 22.811,
-   "end": 26.523,
+   "start": 24.803,
+   "end": 28.571,
    "en": "The defenders have to step out. The keeper's line is different."
   },
   {
    "id": "S6",
-   "start": 28.423,
-   "end": 32.925,
+   "start": 30.912,
+   "end": 35.472,
    "en": "A crossing angle from the side of the box is much harder to defend."
   },
   {
    "id": "S7",
-   "start": 34.825,
-   "end": 37.705,
+   "start": 37.813,
+   "end": 40.741,
    "en": "Move fast. If you wait, the defence resets."
   },
   {
    "id": "S8",
-   "start": 39.605,
-   "end": 44.234,
+   "start": 43.083,
+   "end": 47.763,
    "en": "Short pass, quick return, and cross from a new angle before they reset."
   },
   {
    "id": "S9",
-   "start": 46.134,
-   "end": 51.574,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "PULL *TWO* OUT.",
    "size": 150,
-   "from": 133,
+   "from": 146,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "2 v 2 AT THE *FLAG*.",
    "size": 128,
-   "from": 255,
+   "from": 280,
    "seg": "S3"
   },
   {
@@ -335,14 +335,14 @@
      22
     ]
    ],
-   "from": 414,
+   "from": 452,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "THE *KEEPER'S* LINE CHANGES.",
    "size": 110,
-   "from": 567,
+   "from": 617,
    "seg": "S5"
   },
   {
@@ -363,7 +363,7 @@
      "hl": true
     }
    ],
-   "from": 708,
+   "from": 770,
    "seg": "S6"
   },
   {
@@ -371,19 +371,19 @@
    "big": "MOVE *FAST*.",
    "size": 170,
    "sub": "Wait and they reset",
-   "from": 868,
+   "from": 942,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Short pass, quick return, cross from a new angle before they reset.",
-   "from": 987,
+   "from": 1074,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1150,
+   "from": 1250,
    "seg": "S9"
   }
  ]

@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.801,
+   "end": 4.854,
    "en": "Five against two in a small square. It looks like a warm-up. It isn't."
   },
   {
    "id": "S2",
-   "start": 6.701,
-   "end": 11.415,
+   "start": 7.006,
+   "end": 11.782,
    "en": "The rondo trains the three skills of every pass: angle, timing, touch."
   },
   {
    "id": "S3",
-   "start": 13.315,
-   "end": 17.177,
+   "start": 13.934,
+   "end": 17.846,
    "en": "Receivers learn to open their body before the ball arrives."
   },
   {
    "id": "S4",
-   "start": 19.077,
-   "end": 22.703,
+   "start": 19.999,
+   "end": 23.695,
    "en": "Defenders learn to press together and block the split pass."
   },
   {
    "id": "S5",
-   "start": 24.603,
-   "end": 29.361,
+   "start": 25.847,
+   "end": 30.671,
    "en": "Ten minutes a day equals thousands of passes under pressure every season."
   },
   {
    "id": "S6",
-   "start": 31.261,
-   "end": 35.25,
+   "start": 32.823,
+   "end": 36.879,
    "en": "Make it harder: two touches, then one touch, then a smaller square."
   },
   {
    "id": "S7",
-   "start": 37.15,
-   "end": 40.329,
+   "start": 39.032,
+   "end": 42.272,
    "en": "Count the split passes. That's your progression stat."
   },
   {
    "id": "S8",
-   "start": 42.229,
-   "end": 45.706,
+   "start": 44.424,
+   "end": 47.952,
    "en": "Small square, one touch, count the splits. Every day."
   },
   {
    "id": "S9",
-   "start": 47.606,
-   "end": 53.046,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "ANGLE · TIMING · *TOUCH*",
    "size": 110,
-   "from": 165,
+   "from": 172,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "OPEN *BEFORE* IT ARRIVES.",
    "size": 118,
-   "from": 330,
+   "from": 345,
    "seg": "S3"
   },
   {
@@ -93,7 +93,7 @@
    "big": "PRESS *TOGETHER*.",
    "size": 140,
    "sub": "Block the split pass",
-   "from": 474,
+   "from": 497,
    "seg": "S4"
   },
   {
@@ -108,33 +108,33 @@
     "suffix": " / season",
     "size": 140
    },
-   "from": 612,
+   "from": 643,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "2 TOUCH → *1 TOUCH* → SMALLER",
    "size": 96,
-   "from": 779,
+   "from": 818,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "COUNT *THE SPLITS*.",
    "size": 140,
-   "from": 926,
+   "from": 973,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Small square, one touch, count the splits. Every day.",
-   "from": 1053,
+   "from": 1108,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1187,
+   "from": 1250,
    "seg": "S9"
   }
  ]

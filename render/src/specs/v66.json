@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.097,
+   "end": 4.158,
    "en": "You don't need to press high to win the ball. You need to be compact."
   },
   {
    "id": "S2",
-   "start": 5.997,
-   "end": 11.351,
+   "start": 6.121,
+   "end": 11.545,
    "en": "The mid-block waits around halfway, with all ten players inside thirty-five metres."
   },
   {
    "id": "S3",
-   "start": 13.251,
-   "end": 17.475,
+   "start": 13.509,
+   "end": 17.781,
    "en": "The gaps between players are so small that no pass can split them."
   },
   {
    "id": "S4",
-   "start": 19.375,
-   "end": 24.581,
+   "start": 19.744,
+   "end": 25.0,
    "en": "Watch: they pass sideways, we slide together, and the only option is backwards."
   },
   {
    "id": "S5",
-   "start": 26.481,
-   "end": 30.193,
+   "start": 26.963,
+   "end": 30.731,
    "en": "When the ball goes to the touchline, we jump. Two against one."
   },
   {
    "id": "S6",
-   "start": 32.093,
-   "end": 35.911,
+   "start": 32.694,
+   "end": 36.582,
    "en": "Compact teams concede far fewer shots from central areas."
   },
   {
    "id": "S7",
-   "start": 37.811,
-   "end": 41.267,
+   "start": 38.546,
+   "end": 42.05,
    "en": "If one player steps out of line, the whole block breaks."
   },
   {
    "id": "S8",
-   "start": 43.167,
-   "end": 47.242,
+   "start": 44.013,
+   "end": 48.141,
    "en": "Stay compact, slide together, and jump when the ball goes wide."
   },
   {
    "id": "S9",
-   "start": 49.142,
-   "end": 54.582,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "10 PLAYERS. *35* METRES.",
    "size": 124,
-   "from": 147,
+   "from": 150,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "NO PASS *SPLITS* US.",
    "size": 134,
-   "from": 328,
+   "from": 335,
    "seg": "S3"
   },
   {
@@ -285,7 +285,7 @@
      22
     ]
    ],
-   "from": 481,
+   "from": 491,
    "seg": "S4"
   },
   {
@@ -398,7 +398,7 @@
      ]
     }
    ],
-   "from": 659,
+   "from": 671,
    "seg": "S5"
   },
   {
@@ -419,26 +419,26 @@
      "hl": true
     }
    ],
-   "from": 799,
+   "from": 814,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "ONE STEPS OUT. *ALL* BREAK.",
    "size": 110,
-   "from": 942,
+   "from": 961,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Stay compact, slide together, jump when the ball goes wide.",
-   "from": 1076,
+   "from": 1097,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1226,
+   "from": 1250,
    "seg": "S9"
   }
  ]

@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.246,
+   "end": 4.302,
    "en": "A team with a high line leaves thirty metres of grass behind it."
   },
   {
    "id": "S2",
-   "start": 6.146,
-   "end": 8.877,
+   "start": 6.709,
+   "end": 9.493,
    "en": "You don't need to pass through it. Pass over it."
   },
   {
    "id": "S3",
-   "start": 10.777,
-   "end": 15.15,
+   "start": 11.901,
+   "end": 16.341,
    "en": "A lofted ball over the line, with backspin, so it stops for the runner."
   },
   {
    "id": "S4",
-   "start": 17.05,
-   "end": 21.935,
+   "start": 18.748,
+   "end": 23.692,
    "en": "Watch: the line steps up, our striker turns, and the chip lands in his path."
   },
   {
    "id": "S5",
-   "start": 23.835,
-   "end": 27.163,
+   "start": 26.099,
+   "end": 29.483,
    "en": "One-on-one with the keeper, and no defender in sight."
   },
   {
    "id": "S6",
-   "start": 29.063,
-   "end": 33.031,
+   "start": 31.89,
+   "end": 35.922,
    "en": "Balls in behind against high lines create big chances quickly."
   },
   {
    "id": "S7",
-   "start": 34.931,
-   "end": 38.899,
+   "start": 38.33,
+   "end": 42.362,
    "en": "The runner starts behind the line and goes on the passer's backswing."
   },
   {
    "id": "S8",
-   "start": 40.799,
-   "end": 43.679,
+   "start": 44.769,
+   "end": 47.697,
    "en": "High line? Chip it, and run on the backswing."
   },
   {
    "id": "S9",
-   "start": 45.579,
-   "end": 51.019,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "DON'T GO THROUGH. *GO OVER*.",
    "size": 114,
-   "from": 151,
+   "from": 165,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "*BACKSPIN*. IT STOPS.",
    "size": 136,
-   "from": 266,
+   "from": 295,
    "seg": "S3"
   },
   {
@@ -251,40 +251,40 @@
      ]
     }
    ],
-   "from": 423,
+   "from": 466,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "NO DEFENDER *IN SIGHT*.",
    "size": 124,
-   "from": 593,
+   "from": 649,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "BIG CHANCE. *FAST*.",
    "size": 140,
-   "from": 724,
+   "from": 794,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "GO ON *THE BACKSWING*.",
    "size": 124,
-   "from": 870,
+   "from": 955,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "High line? Chip it, and run on the backswing.",
-   "from": 1017,
+   "from": 1116,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1136,
+   "from": 1250,
    "seg": "S9"
   }
  ]

@@ -13,54 +13,54 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.267,
+   "end": 4.326,
    "en": "Winger at the edge of the box. Two choices. How does he decide?"
   },
   {
    "id": "S2",
-   "start": 6.076,
-   "end": 11.303,
+   "start": 6.07,
+   "end": 11.35,
    "en": "Count the bodies in the box. Two attackers against four defenders? Don't cross."
   },
   {
    "id": "S3",
-   "start": 13.111,
-   "end": 17.335,
+   "start": 13.095,
+   "end": 17.367,
    "en": "Look at the full-back's feet. Is he blocking the inside or the line?"
   },
   {
    "id": "S4",
-   "start": 19.144,
-   "end": 25.224,
+   "start": 19.111,
+   "end": 25.255,
    "en": "Watch: full-back shows the line, only one runner in the box, so the winger cuts inside."
   },
   {
    "id": "S5",
-   "start": 27.032,
-   "end": 30.147,
+   "start": 26.999,
+   "end": 30.167,
    "en": "Shot from the half-space, curled to the far post."
   },
   {
    "id": "S6",
-   "start": 31.956,
-   "end": 34.985,
+   "start": 31.911,
+   "end": 35.007,
    "en": "Crosses into an outnumbered box are rarely won."
   },
   {
    "id": "S7",
-   "start": 36.794,
-   "end": 41.444,
+   "start": 36.752,
+   "end": 41.456,
    "en": "Good wingers decide before they receive. Bad ones decide too late."
   },
   {
    "id": "S8",
-   "start": 43.253,
-   "end": 47.541,
+   "start": 43.2,
+   "end": 47.544,
    "en": "Count the box, read the full-back, and choose before the ball arrives."
   },
   {
    "id": "S9",
-   "start": 49.349,
+   "start": 49.288,
    "end": 55.6,
    "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
   }
@@ -85,7 +85,7 @@
    "type": "kinetic",
    "big": "READ *HIS FEET*.",
    "size": 150,
-   "from": 325,
+   "from": 324,
    "seg": "S3"
   },
   {
@@ -223,14 +223,14 @@
      ]
     }
    ],
-   "from": 476,
+   "from": 475,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "FAR POST. *CURLED*.",
    "size": 134,
-   "from": 673,
+   "from": 672,
    "seg": "S5"
   },
   {
@@ -251,26 +251,26 @@
      "hl": true
     }
    ],
-   "from": 796,
+   "from": 795,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "DECIDE *BEFORE* YOU RECEIVE.",
    "size": 110,
-   "from": 917,
+   "from": 916,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Count the box, read the full-back, choose before the ball arrives.",
-   "from": 1078,
+   "from": 1077,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "START MENTORING",
-   "from": 1231,
+   "from": 1229,
    "seg": "S9"
   }
  ]

@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.545,
+   "end": 4.614,
    "en": "The easiest goals in football are rebounds. Most players watch them."
   },
   {
    "id": "S2",
-   "start": 6.445,
-   "end": 10.519,
+   "start": 7.021,
+   "end": 11.149,
    "en": "When a teammate shoots, the strikers should already be running at the keeper."
   },
   {
    "id": "S3",
-   "start": 12.419,
-   "end": 16.686,
+   "start": 13.557,
+   "end": 17.877,
    "en": "Keepers parry shots straight back into the danger zone all the time."
   },
   {
    "id": "S4",
-   "start": 18.586,
-   "end": 23.109,
+   "start": 20.284,
+   "end": 24.868,
    "en": "Watch: shot from distance, keeper parries, and our nine is already there."
   },
   {
    "id": "S5",
-   "start": 25.009,
-   "end": 26.95,
+   "start": 27.275,
+   "end": 29.267,
    "en": "Tap-in. Nobody else moved."
   },
   {
    "id": "S6",
-   "start": 28.85,
-   "end": 32.37,
+   "start": 31.674,
+   "end": 35.25,
    "en": "A good share of goals come from second chances in the box."
   },
   {
    "id": "S7",
-   "start": 34.27,
-   "end": 38.366,
+   "start": 37.657,
+   "end": 41.809,
    "en": "Make it a habit in training: every shot, two players follow it in."
   },
   {
    "id": "S8",
-   "start": 40.266,
-   "end": 43.679,
+   "start": 44.217,
+   "end": 47.697,
    "en": "Shot taken? Run at the keeper. The rebound is yours."
   },
   {
    "id": "S9",
-   "start": 45.579,
-   "end": 51.019,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "SHOT? *RUN* AT THE KEEPER.",
    "size": 118,
-   "from": 158,
+   "from": 173,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "PARRIES COME *BACK*.",
    "size": 134,
-   "from": 307,
+   "from": 336,
    "seg": "S3"
   },
   {
@@ -248,14 +248,14 @@
      ]
     }
    ],
-   "from": 462,
+   "from": 504,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "NOBODY *ELSE* MOVED.",
    "size": 136,
-   "from": 622,
+   "from": 679,
    "seg": "S5"
   },
   {
@@ -270,26 +270,26 @@
      "hl": true
     }
    ],
-   "from": 718,
+   "from": 789,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "EVERY SHOT: *2 FOLLOW*.",
    "size": 124,
-   "from": 854,
+   "from": 938,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Shot taken? Run at the keeper. The rebound is yours.",
-   "from": 1004,
+   "from": 1102,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1136,
+   "from": 1250,
    "seg": "S9"
   }
  ]

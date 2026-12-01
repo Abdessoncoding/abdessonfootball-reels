@@ -1,0 +1,265 @@
+{
+ "id": "v126",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed1",
+ "title": "The Striker's Pressing Angle",
+ "cover": "THE STRIKER'S *ANGLE*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.494,
+   "en": "Your striker decides where the opponent builds up. With one angle."
+  },
+  {
+   "id": "S2",
+   "start": 6.574,
+   "end": 9.502,
+   "en": "Press from the inside, and the ball goes wide."
+  },
+  {
+   "id": "S3",
+   "start": 11.583,
+   "end": 16.431,
+   "en": "Press from the outside, and the ball goes inside, into your midfield trap."
+  },
+  {
+   "id": "S4",
+   "start": 18.511,
+   "end": 24.439,
+   "en": "Watch: our nine runs from the outside, the centre-back plays inside, our six steps in."
+  },
+  {
+   "id": "S5",
+   "start": 26.519,
+   "end": 29.615,
+   "en": "Intercepted, because the angle sent the pass there."
+  },
+  {
+   "id": "S6",
+   "start": 31.695,
+   "end": 35.463,
+   "en": "The striker's run is the first instruction to the whole team."
+  },
+  {
+   "id": "S7",
+   "start": 37.544,
+   "end": 42.848,
+   "en": "Agree before the game: inside or outside. The whole team follows the angle."
+  },
+  {
+   "id": "S8",
+   "start": 44.928,
+   "end": 48.024,
+   "en": "Choose the angle, send the pass, and spring the trap."
+  },
+  {
+   "id": "S9",
+   "start": 50.104,
+   "end": 55.6,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "ONE ANGLE *DECIDES* IT.",
+   "kicker": "PRESSING",
+   "size": 124,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "INSIDE PRESS → *WIDE*.",
+   "size": 136,
+   "from": 161,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "OUTSIDE PRESS → *INSIDE*.",
+   "size": 128,
+   "from": 287,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "SENT *INSIDE*",
+   "view": [
+    9,
+    82
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      34,
+      43
+     ],
+     [
+      8,
+      34,
+      43
+     ],
+     [
+      30,
+      18,
+      22
+     ],
+     [
+      34,
+      18,
+      22
+     ],
+     [
+      52,
+      22.6,
+      19.7
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      34,
+      72
+     ],
+     [
+      74,
+      34,
+      72
+     ],
+     [
+      92,
+      26.4,
+      39.6
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o5"
+    ],
+    [
+     56,
+     "o5"
+    ],
+    [
+     70,
+     "o8"
+    ],
+    [
+     296,
+     "o8"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      18,
+      22
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      24,
+      19
+     ],
+     "to": [
+      26.6,
+      38.6
+     ],
+     "at": 56,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "OUTSIDE ANGLE",
+     "at": 12,
+     "color": "#F5C518"
+    },
+    {
+     "text": "INTERCEPTED",
+     "at": 78,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 460,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE ANGLE *SENT* IT THERE.",
+   "size": 118,
+   "from": 660,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE 9 = *FIRST INSTRUCTION*.",
+   "size": 110,
+   "from": 789,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "INSIDE OR OUTSIDE? *AGREE*.",
+   "size": 114,
+   "from": 936,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Choose the angle, send the pass, spring the trap.",
+   "from": 1120,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1250,
+   "seg": "S9"
+  }
+ ]
+}

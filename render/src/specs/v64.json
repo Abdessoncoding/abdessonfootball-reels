@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 2.326,
+   "end": 2.382,
    "en": "Watch the six's hips, not his feet."
   },
   {
    "id": "S2",
-   "start": 4.226,
-   "end": 7.106,
+   "start": 5.041,
+   "end": 7.969,
    "en": "Square to the passer, and he can only play back."
   },
   {
    "id": "S3",
-   "start": 9.006,
-   "end": 12.974,
+   "start": 10.629,
+   "end": 14.661,
    "en": "Half-turned, he sees both sides of the pitch before the ball arrives."
   },
   {
    "id": "S4",
-   "start": 14.874,
-   "end": 19.674,
+   "start": 17.32,
+   "end": 22.168,
    "en": "Here: open body, receive across the body, and switch the play in one touch."
   },
   {
    "id": "S5",
-   "start": 21.574,
-   "end": 23.75,
+   "start": 24.827,
+   "end": 27.059,
    "en": "The press arrives a second too late."
   },
   {
    "id": "S6",
-   "start": 25.65,
-   "end": 30.855,
+   "start": 29.718,
+   "end": 34.974,
    "en": "The best sixes play most of their passes forward or sideways, rarely backwards."
   },
   {
    "id": "S7",
-   "start": 32.755,
-   "end": 35.721,
+   "start": 37.633,
+   "end": 40.657,
    "en": "Open the hips towards the side you want to play."
   },
   {
    "id": "S8",
-   "start": 37.621,
-   "end": 40.885,
+   "start": 43.317,
+   "end": 46.629,
    "en": "Hips open, receive across the body, and play forward."
   },
   {
    "id": "S9",
-   "start": 42.785,
-   "end": 49.035,
+   "start": 49.288,
+   "end": 55.6,
    "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "SQUARE = *BACK* ONLY.",
    "size": 128,
-   "from": 103,
+   "from": 123,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "HALF-TURNED = *BOTH* SIDES.",
    "size": 116,
-   "from": 222,
+   "from": 263,
    "seg": "S3"
   },
   {
@@ -218,14 +218,14 @@
      22
     ]
    ],
-   "from": 369,
+   "from": 430,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "PRESS: *1 SECOND* LATE.",
    "size": 120,
-   "from": 536,
+   "from": 618,
    "seg": "S5"
   },
   {
@@ -246,26 +246,26 @@
      "unit": "%"
     }
    ],
-   "from": 638,
+   "from": 740,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "OPEN TO *WHERE* YOU PLAY.",
    "size": 110,
-   "from": 816,
+   "from": 938,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Hips open, receive across the body, play forward.",
-   "from": 938,
+   "from": 1080,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "START MENTORING",
-   "from": 1067,
+   "from": 1229,
    "seg": "S9"
   }
  ]

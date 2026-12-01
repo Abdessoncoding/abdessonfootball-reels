@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.99,
+   "end": 4.038,
    "en": "Fifteen minutes. Players can remember three things, not ten."
   },
   {
    "id": "S2",
-   "start": 5.89,
-   "end": 9.751,
+   "start": 6.25,
+   "end": 10.162,
    "en": "First, the emotion. Calm them or wake them in one sentence."
   },
   {
    "id": "S3",
-   "start": 11.651,
-   "end": 14.787,
+   "start": 12.375,
+   "end": 15.567,
    "en": "Second, one problem. Show the clip, say the fix."
   },
   {
    "id": "S4",
-   "start": 16.687,
-   "end": 19.589,
+   "start": 17.779,
+   "end": 20.731,
    "en": "Third, one opportunity. Where can we hurt them?"
   },
   {
    "id": "S5",
-   "start": 21.489,
-   "end": 25.542,
+   "start": 22.943,
+   "end": 27.047,
    "en": "The analyst's job: have the clips ready by minute forty-five."
   },
   {
    "id": "S6",
-   "start": 27.442,
-   "end": 31.538,
+   "start": 29.259,
+   "end": 33.411,
    "en": "Short talks with one fix are remembered better than long lectures."
   },
   {
    "id": "S7",
-   "start": 33.438,
-   "end": 38.281,
+   "start": 35.623,
+   "end": 40.52,
    "en": "Finish with the first job after kick-off. What happens in the first two minutes?"
   },
   {
    "id": "S8",
-   "start": 40.181,
-   "end": 44.469,
+   "start": 42.732,
+   "end": 47.076,
    "en": "Emotion, one problem, one chance, first job. Three minutes, done."
   },
   {
    "id": "S9",
-   "start": 46.369,
-   "end": 52.619,
+   "start": 49.288,
+   "end": 55.6,
    "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
   }
  ],
@@ -79,7 +79,7 @@
    "rank": 1,
    "big": "THE *EMOTION*.",
    "kicker": "HALF-TIME",
-   "from": 144,
+   "from": 153,
    "seg": "S2"
   },
   {
@@ -87,7 +87,7 @@
    "rank": 2,
    "big": "ONE *PROBLEM*.",
    "kicker": "HALF-TIME",
-   "from": 288,
+   "from": 306,
    "seg": "S3"
   },
   {
@@ -95,40 +95,40 @@
    "rank": 3,
    "big": "ONE *CHANCE*.",
    "kicker": "HALF-TIME",
-   "from": 414,
+   "from": 441,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "CLIPS READY BY *45'*.",
    "size": 124,
-   "from": 534,
+   "from": 571,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "SHORT *BEATS* LONG.",
    "size": 140,
-   "from": 683,
+   "from": 728,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "THE *FIRST JOB* AFTER KICK-OFF.",
    "size": 104,
-   "from": 833,
+   "from": 888,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Emotion, one problem, one chance, first job. Three minutes, done.",
-   "from": 1002,
+   "from": 1065,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "START MENTORING",
-   "from": 1156,
+   "from": 1229,
    "seg": "S9"
   }
  ]

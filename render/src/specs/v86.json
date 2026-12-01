@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.606,
+   "end": 3.654,
    "en": "On the counter, the worst run is straight at the centre-backs."
   },
   {
    "id": "S2",
-   "start": 5.506,
-   "end": 9.367,
+   "start": 6.043,
+   "end": 9.955,
    "en": "Run into the channels, the gaps between centre-back and full-back."
   },
   {
    "id": "S3",
-   "start": 11.267,
-   "end": 14.553,
+   "start": 12.345,
+   "end": 15.681,
    "en": "Now every defender has to turn sideways and decide."
   },
   {
    "id": "S4",
-   "start": 16.453,
-   "end": 21.679,
+   "start": 18.07,
+   "end": 23.35,
    "en": "Watch: we win the ball, two runners split into the channels, the carrier goes central."
   },
   {
    "id": "S5",
-   "start": 23.579,
-   "end": 26.63,
+   "start": 25.739,
+   "end": 28.859,
    "en": "Three lanes, two defenders. Somebody is free."
   },
   {
    "id": "S6",
-   "start": 28.53,
-   "end": 31.901,
+   "start": 31.248,
+   "end": 34.68,
    "en": "Counter-attacks with three lanes produce far more shots."
   },
   {
    "id": "S7",
-   "start": 33.801,
-   "end": 37.47,
+   "start": 37.07,
+   "end": 40.79,
    "en": "The carrier keeps the middle. Runners keep the width of the box."
   },
   {
    "id": "S8",
-   "start": 39.37,
-   "end": 43.85,
+   "start": 43.179,
+   "end": 47.715,
    "en": "Carrier central, runners in the channels. Three lanes, every counter."
   },
   {
    "id": "S9",
-   "start": 45.75,
-   "end": 51.19,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "RUN *THE CHANNELS*.",
    "size": 140,
-   "from": 135,
+   "from": 148,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "DEFENDERS *TURN* AND DECIDE.",
    "size": 114,
-   "from": 279,
+   "from": 306,
    "seg": "S3"
   },
   {
@@ -322,14 +322,14 @@
      ]
     }
    ],
-   "from": 408,
+   "from": 449,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "3 LANES. *2* DEFENDERS.",
    "size": 128,
-   "from": 586,
+   "from": 640,
    "seg": "S5"
   },
   {
@@ -350,26 +350,26 @@
      "hl": true
     }
    ],
-   "from": 710,
+   "from": 778,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "CARRIER *CENTRAL*.",
    "size": 150,
-   "from": 842,
+   "from": 924,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Carrier central, runners in the channels. Three lanes, every counter.",
-   "from": 981,
+   "from": 1076,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1141,
+   "from": 1250,
    "seg": "S9"
   }
  ]

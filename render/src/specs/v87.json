@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.371,
+   "end": 3.438,
    "en": "A perfect pass at the wrong moment is a bad pass."
   },
   {
    "id": "S2",
-   "start": 5.271,
-   "end": 10.05,
+   "start": 5.371,
+   "end": 10.219,
    "en": "Too early, and the runner is offside. Too late, and the defender recovers."
   },
   {
    "id": "S3",
-   "start": 11.95,
-   "end": 15.875,
+   "start": 12.152,
+   "end": 16.136,
    "en": "The right moment: the runner is level, and already accelerating."
   },
   {
    "id": "S4",
-   "start": 17.775,
-   "end": 22.533,
+   "start": 18.07,
+   "end": 22.894,
    "en": "Watch: the ten waits half a second, the runner hits full speed, then the pass."
   },
   {
    "id": "S5",
-   "start": 24.433,
-   "end": 28.657,
+   "start": 24.827,
+   "end": 29.099,
    "en": "Runner in behind, onside, with the defender a yard behind."
   },
   {
    "id": "S6",
-   "start": 30.557,
-   "end": 35.741,
+   "start": 31.032,
+   "end": 36.264,
    "en": "Elite passers release the ball later than amateurs. Patience creates the angle."
   },
   {
    "id": "S7",
-   "start": 37.641,
-   "end": 41.438,
+   "start": 38.197,
+   "end": 42.061,
    "en": "Weight matters too: into the runner's path, never to his feet."
   },
   {
    "id": "S8",
-   "start": 43.338,
-   "end": 46.645,
+   "start": 43.995,
+   "end": 47.355,
    "en": "Wait for the acceleration, then pass into his path."
   },
   {
    "id": "S9",
-   "start": 48.545,
-   "end": 54.795,
+   "start": 49.288,
+   "end": 55.6,
    "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "EARLY = *OFFSIDE*. LATE = *CAUGHT*.",
    "size": 100,
-   "from": 129,
+   "from": 131,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "LEVEL + *ACCELERATING*.",
    "size": 120,
-   "from": 296,
+   "from": 301,
    "seg": "S3"
   },
   {
@@ -269,21 +269,21 @@
      ]
     }
    ],
-   "from": 441,
+   "from": 449,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "ONSIDE. *ONE YARD* CLEAR.",
    "size": 116,
-   "from": 608,
+   "from": 618,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "PATIENCE *CREATES* THE ANGLE.",
    "size": 110,
-   "from": 761,
+   "from": 773,
    "seg": "S6"
   },
   {
@@ -291,19 +291,19 @@
    "big": "INTO *HIS PATH*.",
    "size": 150,
    "sub": "Never to his feet",
-   "from": 938,
+   "from": 952,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Wait for the acceleration, then pass into his path.",
-   "from": 1080,
+   "from": 1097,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "START MENTORING",
-   "from": 1211,
+   "from": 1229,
    "seg": "S9"
   }
  ]

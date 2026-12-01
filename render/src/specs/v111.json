@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.225,
+   "end": 4.278,
    "en": "The best attacks have two speeds. Slow, then suddenly fast."
   },
   {
    "id": "S2",
-   "start": 6.125,
-   "end": 9.773,
+   "start": 6.913,
+   "end": 10.609,
    "en": "Slow passing pulls the opponent forward and makes them press."
   },
   {
    "id": "S3",
-   "start": 11.673,
-   "end": 14.382,
+   "start": 13.245,
+   "end": 16.005,
    "en": "The moment they commit, the tempo explodes."
   },
   {
    "id": "S4",
-   "start": 16.282,
-   "end": 22.362,
+   "start": 18.64,
+   "end": 24.784,
    "en": "Watch: four slow passes at the back, their midfield steps up, then one-touch through the lines."
   },
   {
    "id": "S5",
-   "start": 24.262,
-   "end": 26.929,
+   "start": 27.419,
+   "end": 30.155,
    "en": "Three fast passes, and we're at their box."
   },
   {
    "id": "S6",
-   "start": 28.829,
-   "end": 33.266,
+   "start": 32.79,
+   "end": 37.278,
    "en": "Teams that change tempo create more chances than teams at one speed."
   },
   {
    "id": "S7",
-   "start": 35.166,
-   "end": 37.171,
+   "start": 39.913,
+   "end": 41.977,
    "en": "Slow isn't lazy. It's bait."
   },
   {
    "id": "S8",
-   "start": 39.071,
-   "end": 41.866,
+   "start": 44.613,
+   "end": 47.469,
    "en": "Slow to pull them in, fast to go through them."
   },
   {
    "id": "S9",
-   "start": 43.766,
-   "end": 49.206,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "SLOW = *BAIT*.",
    "size": 170,
-   "from": 150,
+   "from": 170,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "THEY COMMIT. *EXPLODE*.",
    "size": 128,
-   "from": 289,
+   "from": 328,
    "seg": "S3"
   },
   {
@@ -284,14 +284,14 @@
      22
     ]
    ],
-   "from": 404,
+   "from": 463,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "3 PASSES. *THEIR BOX*.",
    "size": 130,
-   "from": 604,
+   "from": 682,
    "seg": "S5"
   },
   {
@@ -312,26 +312,26 @@
      "hl": true
     }
    ],
-   "from": 718,
+   "from": 817,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "SLOW ISN'T LAZY. *IT'S BAIT*.",
    "size": 110,
-   "from": 876,
+   "from": 995,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Slow to pull them in, fast to go through them.",
-   "from": 974,
+   "from": 1112,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1091,
+   "from": 1250,
    "seg": "S9"
   }
  ]

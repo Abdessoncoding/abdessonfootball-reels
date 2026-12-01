@@ -1,0 +1,283 @@
+{
+ "id": "v125",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed2",
+ "title": "The Diamond Midfield",
+ "cover": "THE *DIAMOND* MIDFIELD",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.182,
+   "en": "Four midfielders in a diamond. Total control of the centre."
+  },
+  {
+   "id": "S2",
+   "start": 6.445,
+   "end": 10.381,
+   "en": "A six at the base, two eights on the sides, a ten at the top."
+  },
+  {
+   "id": "S3",
+   "start": 12.645,
+   "end": 16.701,
+   "en": "Against a flat midfield, the diamond always has a free man."
+  },
+  {
+   "id": "S4",
+   "start": 18.964,
+   "end": 24.508,
+   "en": "Watch: their two central midfielders can't cover the six and the ten at the same time."
+  },
+  {
+   "id": "S5",
+   "start": 26.771,
+   "end": 29.963,
+   "en": "The ten turns free, and two strikers are waiting."
+  },
+  {
+   "id": "S6",
+   "start": 32.226,
+   "end": 36.066,
+   "en": "Diamonds dominate the centre but need full-backs for width."
+  },
+  {
+   "id": "S7",
+   "start": 38.33,
+   "end": 41.738,
+   "en": "If your full-backs can't attack, don't use the diamond."
+  },
+  {
+   "id": "S8",
+   "start": 44.001,
+   "end": 46.953,
+   "en": "Diamond for the centre, full-backs for the width."
+  },
+  {
+   "id": "S9",
+   "start": 49.216,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "4 IN A *DIAMOND*.",
+   "kicker": "SYSTEMS",
+   "size": 150,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "6 · 8 · 8 · *10*",
+   "size": 160,
+   "from": 158,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "ALWAYS *A FREE MAN*.",
+   "size": 136,
+   "from": 313,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *FREE* TEN",
+   "view": [
+    22,
+    76
+   ],
+   "blue": {
+    "f": "4-2-3-1",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b10": [
+     [
+      0,
+      34,
+      46
+     ],
+     [
+      66,
+      34,
+      46
+     ],
+     [
+      90,
+      34,
+      32
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      56
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      34,
+      66
+     ]
+    ],
+    "o6": [
+     [
+      0,
+      42,
+      38
+     ],
+     [
+      26,
+      42,
+      38
+     ],
+     [
+      44,
+      45.7,
+      54.4
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     8,
+     "b6"
+    ],
+    [
+     22,
+     "b8"
+    ],
+    [
+     48,
+     "b8"
+    ],
+    [
+     62,
+     "b10"
+    ],
+    [
+     66,
+     "b10"
+    ],
+    [
+     90,
+     "b10"
+    ],
+    [
+     294,
+     "b10"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      66
+     ],
+     "to": [
+      46.6,
+      56.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      46,
+      56
+     ],
+     "to": [
+      34.6,
+      46.6
+     ],
+     "at": 48,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "2 v 4",
+     "at": 30,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "10 TURNS",
+     "at": 70,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 471,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "TWO STRIKERS *WAITING*.",
+   "size": 128,
+   "from": 666,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "CENTRE ✓ · WIDTH *✗*",
+   "size": 140,
+   "from": 803,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "FULL-BACKS *MUST* ATTACK.",
+   "size": 124,
+   "from": 955,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Diamond for the centre, full-backs for the width.",
+   "from": 1097,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1227,
+   "seg": "S9"
+  }
+ ]
+}

@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.734,
+   "end": 3.798,
    "en": "Two strikers against your back three. Who's the spare man?"
   },
   {
    "id": "S2",
-   "start": 5.634,
-   "end": 9.282,
+   "start": 6.076,
+   "end": 9.772,
    "en": "Two centre-backs mark the strikers. The third one is free."
   },
   {
    "id": "S3",
-   "start": 11.182,
-   "end": 15.321,
+   "start": 12.05,
+   "end": 16.25,
    "en": "That free defender can cover, or step into midfield with the ball."
   },
   {
    "id": "S4",
-   "start": 17.221,
-   "end": 21.167,
+   "start": 18.529,
+   "end": 22.537,
    "en": "Watch: middle centre-back carries forward, nobody presses him."
   },
   {
    "id": "S5",
-   "start": 23.067,
-   "end": 27.462,
+   "start": 24.815,
+   "end": 29.279,
    "en": "Now it's eleven versus ten in midfield. He finds the free eight."
   },
   {
    "id": "S6",
-   "start": 29.362,
-   "end": 32.861,
+   "start": 31.557,
+   "end": 35.109,
    "en": "A spare man at the back is the safest way to build up."
   },
   {
    "id": "S7",
-   "start": 34.761,
-   "end": 38.387,
+   "start": 37.387,
+   "end": 41.083,
    "en": "If the opponent adds a third presser, go long behind him."
   },
   {
    "id": "S8",
-   "start": 40.287,
-   "end": 43.807,
+   "start": 43.362,
+   "end": 46.938,
    "en": "Mark two, keep one spare, and let the spare man step in."
   },
   {
    "id": "S9",
-   "start": 45.707,
-   "end": 52.022,
+   "start": 49.216,
+   "end": 55.6,
    "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "2 MARK. *1* IS FREE.",
    "size": 136,
-   "from": 138,
+   "from": 149,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "COVER OR *STEP IN*.",
    "size": 134,
-   "from": 277,
+   "from": 298,
    "seg": "S3"
   },
   {
@@ -222,14 +222,14 @@
      22
     ]
    ],
-   "from": 428,
+   "from": 460,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "+1 *IN MIDFIELD*.",
    "size": 140,
-   "from": 574,
+   "from": 617,
    "seg": "S5"
   },
   {
@@ -250,26 +250,26 @@
      "hl": true
     }
    ],
-   "from": 731,
+   "from": 786,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "3 PRESS? *GO LONG*.",
    "size": 140,
-   "from": 866,
+   "from": 932,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Mark two, keep one spare, and let the spare man step in.",
-   "from": 1004,
+   "from": 1081,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "REQUEST AN ANALYSIS",
-   "from": 1140,
+   "from": 1227,
    "seg": "S9"
   }
  ]

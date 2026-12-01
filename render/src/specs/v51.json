@@ -13,54 +13,54 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.073,
+   "end": 3.126,
    "en": "You just lost the ball. You have six seconds."
   },
   {
    "id": "S2",
-   "start": 4.777,
-   "end": 9.748,
+   "start": 4.765,
+   "end": 9.805,
    "en": "The moment you lose it, the opponent is at his weakest. He's looking down, not up."
   },
   {
    "id": "S3",
-   "start": 11.453,
-   "end": 16.765,
+   "start": 11.445,
+   "end": 16.821,
    "en": "So the nearest three players jump on the ball at once. Ball, man and passing lane."
   },
   {
    "id": "S4",
-   "start": 18.469,
-   "end": 23.952,
+   "start": 18.46,
+   "end": 24.004,
    "en": "Watch it: the pass goes astray, and our eight, nine and ten close him in a triangle."
   },
   {
    "id": "S5",
-   "start": 25.656,
-   "end": 29.56,
+   "start": 25.643,
+   "end": 29.603,
    "en": "No forward pass is on. He turns back, and we win it again."
   },
   {
    "id": "S6",
-   "start": 31.265,
-   "end": 36.278,
+   "start": 31.242,
+   "end": 36.306,
    "en": "Teams that counter-press win the ball back far faster, and much closer to goal."
   },
   {
    "id": "S7",
-   "start": 37.983,
-   "end": 42.292,
+   "start": 37.946,
+   "end": 42.314,
    "en": "After six seconds, stop. If you haven't won it, drop into your shape."
   },
   {
    "id": "S8",
-   "start": 43.997,
-   "end": 48.455,
+   "start": 43.953,
+   "end": 48.465,
    "en": "Six seconds of fire, then back into shape. Train it with a stopwatch."
   },
   {
    "id": "S9",
-   "start": 50.16,
+   "start": 50.104,
    "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
@@ -401,7 +401,7 @@
      "hl": true
     }
    ],
-   "from": 779,
+   "from": 778,
    "seg": "S6"
   },
   {
@@ -409,19 +409,19 @@
    "big": "AFTER 6: *DROP*.",
    "size": 150,
    "sub": "No win? Back into shape.",
-   "from": 947,
+   "from": 946,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Six seconds of fire, then back into shape. Train it with a stopwatch.",
-   "from": 1097,
+   "from": 1096,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1251,
+   "from": 1250,
    "seg": "S9"
   }
  ]

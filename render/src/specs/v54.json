@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.179,
+   "end": 3.246,
    "en": "Two sixes, two tens. The box midfield."
   },
   {
    "id": "S2",
-   "start": 5.079,
-   "end": 9.581,
+   "start": 5.206,
+   "end": 9.766,
    "en": "In possession, the shape becomes three at the back, two, two and three up front."
   },
   {
    "id": "S3",
-   "start": 11.481,
-   "end": 15.662,
+   "start": 11.727,
+   "end": 15.975,
    "en": "Four players in the centre against their two. That's the whole idea."
   },
   {
    "id": "S4",
-   "start": 17.562,
-   "end": 22.383,
+   "start": 17.935,
+   "end": 22.807,
    "en": "Their midfield can't cover four. Someone is always free between the lines."
   },
   {
    "id": "S5",
-   "start": 24.283,
-   "end": 27.739,
+   "start": 24.767,
+   "end": 28.271,
    "en": "Find the free ten, and he turns to face the back four."
   },
   {
    "id": "S6",
-   "start": 29.639,
-   "end": 34.034,
+   "start": 30.231,
+   "end": 34.695,
    "en": "Teams using the box create more central entries into the final third."
   },
   {
    "id": "S7",
-   "start": 35.934,
-   "end": 40.606,
+   "start": 36.656,
+   "end": 41.384,
    "en": "The risk: the wide areas are empty. Your wingers must hold the width."
   },
   {
    "id": "S8",
-   "start": 42.506,
-   "end": 46.367,
+   "start": 43.344,
+   "end": 47.256,
    "en": "Build a box, find the free ten, and keep your wingers wide."
   },
   {
    "id": "S9",
-   "start": 48.267,
-   "end": 54.582,
+   "start": 49.216,
+   "end": 55.6,
    "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
   }
  ],
@@ -79,14 +79,14 @@
    "big": "3 · 2 · 2 · *3*",
    "size": 170,
    "sub": "The in-possession shape",
-   "from": 124,
+   "from": 127,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "4 IN THE MIDDLE *VS 2*.",
    "size": 118,
-   "from": 284,
+   "from": 290,
    "seg": "S3"
   },
   {
@@ -250,7 +250,7 @@
      22
     ]
    ],
-   "from": 436,
+   "from": 445,
    "seg": "S4"
   },
   {
@@ -346,7 +346,7 @@
      ]
     }
    ],
-   "from": 604,
+   "from": 616,
    "seg": "S5"
   },
   {
@@ -367,7 +367,7 @@
      "hl": true
     }
    ],
-   "from": 738,
+   "from": 753,
    "seg": "S6"
   },
   {
@@ -375,19 +375,19 @@
    "big": "WINGERS: *HOLD* THE WIDTH.",
    "size": 114,
    "sub": "Or the box gets crowded",
-   "from": 895,
+   "from": 913,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Build a box, find the free ten, keep the wingers wide.",
-   "from": 1060,
+   "from": 1081,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "REQUEST AN ANALYSIS",
-   "from": 1204,
+   "from": 1227,
    "seg": "S9"
   }
  ]

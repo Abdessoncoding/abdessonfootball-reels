@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.673,
+   "end": 4.734,
    "en": "There's one box on the pitch where the best passes come from. Zone fourteen."
   },
   {
    "id": "S2",
-   "start": 6.573,
-   "end": 10.221,
+   "start": 6.595,
+   "end": 10.291,
    "en": "It's the area right outside the penalty box, in the centre."
   },
   {
    "id": "S3",
-   "start": 12.121,
-   "end": 15.769,
+   "start": 12.152,
+   "end": 15.848,
    "en": "From there, you can shoot, pass through, or switch to either wing."
   },
   {
    "id": "S4",
-   "start": 17.669,
-   "end": 23.557,
+   "start": 17.71,
+   "end": 23.662,
    "en": "Watch: our ten receives in zone fourteen, the centre-backs freeze, and the through ball goes."
   },
   {
    "id": "S5",
-   "start": 25.457,
-   "end": 29.723,
+   "start": 25.523,
+   "end": 29.843,
    "en": "Defenders hate it, because stepping out opens the box behind them."
   },
   {
    "id": "S6",
-   "start": 31.623,
-   "end": 35.591,
+   "start": 31.704,
+   "end": 35.736,
    "en": "A large share of assists come from passes played from this zone."
   },
   {
    "id": "S7",
-   "start": 37.491,
-   "end": 40.99,
+   "start": 37.598,
+   "end": 41.15,
    "en": "Defend it with your six. Attack it with your best passer."
   },
   {
    "id": "S8",
-   "start": 42.89,
-   "end": 47.242,
+   "start": 43.011,
+   "end": 47.427,
    "en": "Get your best passer into zone fourteen. Protect yours with the six."
   },
   {
    "id": "S9",
-   "start": 49.142,
-   "end": 55.393,
+   "start": 49.288,
+   "end": 55.6,
    "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
   }
  ],
@@ -92,14 +92,14 @@
      ]
     }
    ],
-   "from": 161,
+   "from": 162,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "SHOOT · PASS · *SWITCH*",
    "size": 124,
-   "from": 300,
+   "from": 301,
    "seg": "S3"
   },
   {
@@ -307,14 +307,14 @@
      ]
     }
    ],
-   "from": 439,
+   "from": 440,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "STEP OUT = *BOX OPENS*.",
    "size": 124,
-   "from": 633,
+   "from": 635,
    "seg": "S5"
   },
   {
@@ -335,26 +335,26 @@
      "hl": true
     }
    ],
-   "from": 788,
+   "from": 790,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "DEFEND IT *WITH YOUR 6*.",
    "size": 124,
-   "from": 934,
+   "from": 937,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Get your best passer into zone fourteen. Protect yours with the six.",
-   "from": 1069,
+   "from": 1072,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "START MENTORING",
-   "from": 1226,
+   "from": 1229,
    "seg": "S9"
   }
  ]

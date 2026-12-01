@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.225,
+   "end": 4.278,
    "en": "When the ball goes back to their keeper, most teams relax. Don't."
   },
   {
    "id": "S2",
-   "start": 6.125,
-   "end": 9.751,
+   "start": 6.763,
+   "end": 10.459,
    "en": "The keeper is the weakest passer on their team, usually."
   },
   {
    "id": "S3",
-   "start": 11.651,
-   "end": 15.235,
+   "start": 12.945,
+   "end": 16.593,
    "en": "Press him on a curve, so one centre-back is in your shadow."
   },
   {
    "id": "S4",
-   "start": 17.135,
-   "end": 23.066,
+   "start": 19.078,
+   "end": 25.078,
    "en": "Watch: back pass to the keeper, our nine curves, the other forwards push onto their full-backs."
   },
   {
    "id": "S5",
-   "start": 24.966,
-   "end": 28.038,
+   "start": 27.563,
+   "end": 30.683,
    "en": "The keeper has one option left: long and rushed."
   },
   {
    "id": "S6",
-   "start": 29.938,
-   "end": 32.989,
+   "start": 33.168,
+   "end": 36.288,
    "en": "Pressing the keeper forces far more long balls."
   },
   {
    "id": "S7",
-   "start": 34.889,
-   "end": 37.897,
+   "start": 38.773,
+   "end": 41.846,
    "en": "Don't run straight at him. He'll just pass around you."
   },
   {
    "id": "S8",
-   "start": 39.797,
-   "end": 43.018,
+   "start": 44.331,
+   "end": 47.619,
    "en": "Back to the keeper? Curve the press and force him long."
   },
   {
    "id": "S9",
-   "start": 44.918,
-   "end": 50.358,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "THE *WEAKEST* PASSER.",
    "size": 130,
-   "from": 150,
+   "from": 166,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "CURVE. *SHADOW* A CB.",
    "size": 130,
-   "from": 288,
+   "from": 321,
    "seg": "S3"
   },
   {
@@ -279,14 +279,14 @@
      22
     ]
    ],
-   "from": 425,
+   "from": 474,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "ONE OPTION: *LONG*.",
    "size": 140,
-   "from": 621,
+   "from": 686,
    "seg": "S5"
   },
   {
@@ -307,26 +307,26 @@
      "hl": true
     }
    ],
-   "from": 745,
+   "from": 826,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "STRAIGHT = *HE PASSES AROUND*.",
    "size": 104,
-   "from": 869,
+   "from": 966,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Back to the keeper? Curve the press and force him long.",
-   "from": 992,
+   "from": 1105,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1120,
+   "from": 1250,
    "seg": "S9"
   }
  ]

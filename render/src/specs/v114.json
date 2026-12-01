@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.246,
+   "end": 4.302,
    "en": "Your first touch decides your next action before you even look up."
   },
   {
    "id": "S2",
-   "start": 6.146,
-   "end": 10.647,
+   "start": 6.613,
+   "end": 11.173,
    "en": "A touch under your body stops you. A touch into space moves you forward."
   },
   {
    "id": "S3",
-   "start": 12.547,
-   "end": 16.281,
+   "start": 13.485,
+   "end": 17.276,
    "en": "The best players take the ball away from pressure with one touch."
   },
   {
    "id": "S4",
-   "start": 18.181,
-   "end": 23.13,
+   "start": 19.588,
+   "end": 24.604,
    "en": "Watch: defender behind, first touch across the body, and he's already past."
   },
   {
    "id": "S5",
-   "start": 25.03,
-   "end": 27.206,
+   "start": 26.915,
+   "end": 29.147,
    "en": "No second touch needed to escape."
   },
   {
    "id": "S6",
-   "start": 29.106,
-   "end": 32.498,
+   "start": 31.458,
+   "end": 34.914,
    "en": "Directional first touches save time in tight spaces."
   },
   {
    "id": "S7",
-   "start": 34.398,
-   "end": 38.494,
+   "start": 37.225,
+   "end": 41.377,
    "en": "Decide the direction before the ball arrives. Then touch into it."
   },
   {
    "id": "S8",
-   "start": 40.394,
-   "end": 44.447,
+   "start": 43.689,
+   "end": 47.793,
    "en": "Touch away from pressure, into space, and you've already won time."
   },
   {
    "id": "S9",
-   "start": 46.347,
-   "end": 51.787,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "UNDER YOU = *STOP*.",
    "size": 136,
-   "from": 151,
+   "from": 162,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "INTO SPACE = *GO*.",
    "size": 140,
-   "from": 311,
+   "from": 334,
    "seg": "S3"
   },
   {
@@ -247,40 +247,40 @@
      564
     ]
    ],
-   "from": 452,
+   "from": 487,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "NO *SECOND* TOUCH.",
    "size": 140,
-   "from": 623,
+   "from": 670,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "*TIME* IN TIGHT SPACES.",
    "size": 128,
-   "from": 725,
+   "from": 783,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "DECIDE *BEFORE* IT ARRIVES.",
    "size": 118,
-   "from": 857,
+   "from": 928,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Touch away from pressure, into space, and you've already won time.",
-   "from": 1007,
+   "from": 1089,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1156,
+   "from": 1250,
    "seg": "S9"
   }
  ]

@@ -1,0 +1,239 @@
+{
+ "id": "v133",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed6",
+ "title": "Are Long Shots Worth It?",
+ "cover": "ARE LONG SHOTS *WORTH IT*?",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.582,
+   "en": "A shot from thirty metres. Brave, or wasteful?"
+  },
+  {
+   "id": "S2",
+   "start": 5.725,
+   "end": 9.061,
+   "en": "Long shots rarely go in. A few percent at best."
+  },
+  {
+   "id": "S3",
+   "start": 11.205,
+   "end": 15.669,
+   "en": "But a long shot isn't always bad. It depends on the alternative."
+  },
+  {
+   "id": "S4",
+   "start": 17.812,
+   "end": 23.044,
+   "en": "If the defence is set and nobody is free, a shot is better than losing the ball."
+  },
+  {
+   "id": "S5",
+   "start": 25.187,
+   "end": 28.619,
+   "en": "If a teammate is free in the box, the shot is a waste."
+  },
+  {
+   "id": "S6",
+   "start": 30.762,
+   "end": 34.77,
+   "en": "Teams that take fewer long shots usually score more goals."
+  },
+  {
+   "id": "S7",
+   "start": 36.914,
+   "end": 42.122,
+   "en": "Shoot from distance only when the pass isn't on, or the keeper is off his line."
+  },
+  {
+   "id": "S8",
+   "start": 44.265,
+   "end": 47.145,
+   "en": "Long shot only when nothing better exists."
+  },
+  {
+   "id": "S9",
+   "start": 49.288,
+   "end": 55.6,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "30 METRES. *BRAVE* OR WASTEFUL?",
+   "kicker": "DATA",
+   "size": 108,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "goal",
+   "header": "LONG SHOTS *RARELY* SCORE",
+   "sub": "conversion by distance",
+   "cells": [
+    [
+     3,
+     3,
+     3
+    ],
+    [
+     12,
+     18,
+     12
+    ]
+   ],
+   "from": 140,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "IT DEPENDS ON *THE ALTERNATIVE*.",
+   "size": 106,
+   "from": 277,
+   "seg": "S3"
+  },
+  {
+   "type": "kinetic",
+   "big": "NOTHING ON? *SHOOT*.",
+   "size": 140,
+   "from": 442,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "A FREE MAN *IGNORED*",
+   "view": [
+    0,
+    73
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      28,
+      12
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      63
+     ],
+     [
+      8,
+      46,
+      63
+     ],
+     [
+      32,
+      40,
+      34
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b8"
+    ],
+    [
+     8,
+     "b8"
+    ],
+    [
+     32,
+     "b8"
+    ],
+    [
+     36,
+     "b8"
+    ],
+    [
+     48,
+     34,
+     0
+    ],
+    [
+     252,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      40,
+      34
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 36,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "FREE IN THE BOX",
+     "at": 12,
+     "color": "#FF4D4F"
+    }
+   ],
+   "pens": [
+    {
+     "id": "b9",
+     "at": 14
+    }
+   ],
+   "from": 627,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "FEWER LONG SHOTS. *MORE GOALS*.",
+   "size": 106,
+   "from": 766,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "KEEPER OFF HIS LINE? *GO*.",
+   "size": 118,
+   "from": 920,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Long shot only when nothing better exists.",
+   "from": 1104,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1229,
+   "seg": "S9"
+  }
+ ]
+}

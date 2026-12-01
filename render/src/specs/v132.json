@@ -1,0 +1,284 @@
+{
+ "id": "v132",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed1",
+ "title": "Scout Their Build-Up",
+ "cover": "SCOUT THEIR *BUILD-UP*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.038,
+   "en": "Before you plan your press, find out how they start their attacks."
+  },
+  {
+   "id": "S2",
+   "start": 6.193,
+   "end": 10.537,
+   "en": "Watch their goal kicks and their first pass from the back. Where does it go?"
+  },
+  {
+   "id": "S3",
+   "start": 12.693,
+   "end": 17.997,
+   "en": "Most teams have one favourite exit: the six, the left-back, or long to the nine."
+  },
+  {
+   "id": "S4",
+   "start": 20.152,
+   "end": 24.496,
+   "en": "Here: their left centre-back plays to the left-back almost every time."
+  },
+  {
+   "id": "S5",
+   "start": 26.651,
+   "end": 30.539,
+   "en": "So our right winger waits, and jumps when that pass is played."
+  },
+  {
+   "id": "S6",
+   "start": 32.694,
+   "end": 36.318,
+   "en": "Knowing their exit tells you exactly where to set the trap."
+  },
+  {
+   "id": "S7",
+   "start": 38.474,
+   "end": 41.761,
+   "en": "Tag ten build-ups. The pattern will show itself."
+  },
+  {
+   "id": "S8",
+   "start": 43.917,
+   "end": 47.061,
+   "en": "Find their favourite exit, then set your trap there."
+  },
+  {
+   "id": "S9",
+   "start": 49.216,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "HOW DO THEY *START*?",
+   "kicker": "OPPOSITION ANALYSIS",
+   "size": 136,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "GOAL KICKS. *FIRST* PASS.",
+   "size": 128,
+   "from": 152,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONE *FAVOURITE* EXIT.",
+   "size": 136,
+   "from": 314,
+   "seg": "S3"
+  },
+  {
+   "type": "heatmap",
+   "header": "THEIR FIRST PASS *GOES HERE*",
+   "maps": [
+    {
+     "label": "FIRST PASS DESTINATIONS",
+     "dir": true,
+     "color": "#F5C518",
+     "blobs": [
+      [
+       60,
+       26,
+       8,
+       10
+      ],
+      [
+       34,
+       34,
+       8,
+       6,
+       0.5
+      ],
+      [
+       34,
+       60,
+       6,
+       6,
+       0.3
+      ]
+     ]
+    }
+   ],
+   "from": 501,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "SPRING *THE TRAP*",
+   "view": [
+    7,
+    59
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      26,
+      60,
+      47
+     ],
+     [
+      44,
+      60.9,
+      25.6
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o5"
+    ],
+    [
+     8,
+     "o5"
+    ],
+    [
+     22,
+     "o3"
+    ],
+    [
+     48,
+     "o3"
+    ],
+    [
+     62,
+     "b7"
+    ],
+    [
+     266,
+     "b7"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      24,
+      19
+     ],
+     "to": [
+      61.6,
+      24.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      61,
+      24
+     ],
+     "to": [
+      61.5,
+      26.200000000000003
+     ],
+     "at": 48,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "THEIR FAVOURITE",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "WON",
+     "at": 52,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "shake": [
+    62
+   ],
+   "bursts": [
+    {
+     "at": 62,
+     "pos": [
+      61.5,
+      26.200000000000003
+     ]
+    }
+   ],
+   "from": 663,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "THEIR EXIT = *YOUR TRAP*.",
+   "size": 124,
+   "from": 814,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "TAG *10* BUILD-UPS.",
+   "size": 150,
+   "from": 959,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Find their favourite exit, then set your trap there.",
+   "from": 1095,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1227,
+   "seg": "S9"
+  }
+ ]
+}

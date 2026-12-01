@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.862,
+   "end": 3.918,
    "en": "A substitution isn't a reward. It's a tactical weapon."
   },
   {
    "id": "S2",
-   "start": 5.762,
-   "end": 9.218,
+   "start": 5.8,
+   "end": 9.304,
    "en": "Ask one question first: what is the game missing?"
   },
   {
    "id": "S3",
-   "start": 11.118,
-   "end": 15.449,
+   "start": 11.187,
+   "end": 15.579,
    "en": "Missing pace behind the line? Bring a runner against tired defenders."
   },
   {
    "id": "S4",
-   "start": 17.349,
-   "end": 20.591,
+   "start": 17.461,
+   "end": 20.773,
    "en": "Missing control? Add a midfielder and close the game."
   },
   {
    "id": "S5",
-   "start": 22.491,
-   "end": 28.635,
+   "start": 22.655,
+   "end": 28.847,
    "en": "Watch: fresh winger at minute sixty-five, and he beats a full-back who has run ten kilometres."
   },
   {
    "id": "S6",
-   "start": 30.535,
-   "end": 35.485,
+   "start": 30.729,
+   "end": 35.745,
    "en": "Fresh attackers win far more duels against tired defenders late in games."
   },
   {
    "id": "S7",
-   "start": 37.385,
-   "end": 41.993,
+   "start": 37.627,
+   "end": 42.283,
    "en": "The best time to change is before the problem shows, not after the goal."
   },
   {
    "id": "S8",
-   "start": 43.893,
-   "end": 47.007,
+   "start": 44.166,
+   "end": 47.334,
    "en": "Find what the game is missing, and sub for it early."
   },
   {
    "id": "S9",
-   "start": 48.907,
-   "end": 55.222,
+   "start": 49.216,
+   "end": 55.6,
    "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
   }
  ],
@@ -78,21 +78,21 @@
    "type": "kinetic",
    "big": "WHAT IS THE GAME *MISSING*?",
    "size": 114,
-   "from": 141,
+   "from": 142,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "PACE? *A RUNNER*.",
    "size": 150,
-   "from": 275,
+   "from": 277,
    "seg": "S3"
   },
   {
    "type": "kinetic",
    "big": "CONTROL? *A MIDFIELDER*.",
    "size": 128,
-   "from": 431,
+   "from": 434,
    "seg": "S4"
   },
   {
@@ -243,7 +243,7 @@
      22
     ]
    ],
-   "from": 559,
+   "from": 563,
    "seg": "S5"
   },
   {
@@ -264,26 +264,26 @@
      "hl": true
     }
    ],
-   "from": 760,
+   "from": 765,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "BEFORE THE PROBLEM. *NOT AFTER*.",
    "size": 104,
-   "from": 932,
+   "from": 938,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Find what the game is missing, and sub for it early.",
-   "from": 1094,
+   "from": 1101,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "REQUEST AN ANALYSIS",
-   "from": 1220,
+   "from": 1227,
    "seg": "S9"
   }
  ]

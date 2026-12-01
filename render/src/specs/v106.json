@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.609,
+   "end": 4.662,
    "en": "A winger who doesn't defend leaves his full-back in a two-versus-one."
   },
   {
    "id": "S2",
-   "start": 6.509,
-   "end": 10.221,
+   "start": 7.396,
+   "end": 11.164,
    "en": "When their full-back overlaps, our winger must follow him."
   },
   {
    "id": "S3",
-   "start": 12.121,
-   "end": 13.742,
+   "start": 13.899,
+   "end": 15.579,
    "en": "Not the ball. The runner."
   },
   {
    "id": "S4",
-   "start": 15.642,
-   "end": 20.293,
+   "start": 18.313,
+   "end": 23.017,
    "en": "Watch: their full-back sprints, our winger tracks all the way to the byline."
   },
   {
    "id": "S5",
-   "start": 22.193,
-   "end": 24.838,
+   "start": 25.751,
+   "end": 28.463,
    "en": "Two against two. The cross is blocked."
   },
   {
    "id": "S6",
-   "start": 26.738,
-   "end": 29.618,
+   "start": 31.197,
+   "end": 34.125,
    "en": "Many goals come from overlaps nobody tracked."
   },
   {
    "id": "S7",
-   "start": 31.518,
-   "end": 35.678,
+   "start": 36.86,
+   "end": 41.084,
    "en": "Track the run, then counter. You'll be first to the ball when we win it."
   },
   {
    "id": "S8",
-   "start": 37.578,
-   "end": 41.077,
+   "start": 43.818,
+   "end": 47.37,
    "en": "Follow the runner, not the ball. Then go the other way."
   },
   {
    "id": "S9",
-   "start": 42.977,
-   "end": 48.417,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "FOLLOW *THE OVERLAP*.",
    "size": 134,
-   "from": 160,
+   "from": 182,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "NOT THE BALL. *THE RUNNER*.",
    "size": 114,
-   "from": 300,
+   "from": 344,
    "seg": "S3"
   },
   {
@@ -247,40 +247,40 @@
      22
     ]
    ],
-   "from": 388,
+   "from": 455,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "2 v 2. *BLOCKED*.",
    "size": 150,
-   "from": 552,
+   "from": 641,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "UNTRACKED OVERLAPS *= GOALS*.",
    "size": 110,
-   "from": 665,
+   "from": 777,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "TRACK. *THEN COUNTER*.",
    "size": 134,
-   "from": 785,
+   "from": 919,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Follow the runner, not the ball. Then go the other way.",
-   "from": 936,
+   "from": 1092,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1071,
+   "from": 1250,
    "seg": "S9"
   }
  ]

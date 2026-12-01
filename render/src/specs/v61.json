@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.011,
+   "end": 4.062,
    "en": "Most corner goals come from one small area. The near post."
   },
   {
    "id": "S2",
-   "start": 5.911,
-   "end": 9.794,
+   "start": 6.154,
+   "end": 10.09,
    "en": "If the first ball is won there, the whole defence is in trouble."
   },
   {
    "id": "S3",
-   "start": 11.694,
-   "end": 15.747,
+   "start": 12.183,
+   "end": 16.287,
    "en": "So put your best header at the near post, in a zone, not on a man."
   },
   {
    "id": "S4",
-   "start": 17.647,
-   "end": 21.999,
+   "start": 18.379,
+   "end": 22.795,
    "en": "Watch: driven corner, our zonal defender attacks the ball first."
   },
   {
    "id": "S5",
-   "start": 23.899,
-   "end": 27.014,
+   "start": 24.887,
+   "end": 28.055,
    "en": "Clear, wide and high. Never back into the middle."
   },
   {
    "id": "S6",
-   "start": 28.914,
-   "end": 33.394,
+   "start": 30.147,
+   "end": 34.683,
    "en": "Teams with a near-post zonal player concede fewer goals from corners."
   },
   {
    "id": "S7",
-   "start": 35.294,
-   "end": 39.774,
+   "start": 36.776,
+   "end": 41.312,
    "en": "He must attack the ball, not wait for it. Step forward on the delivery."
   },
   {
    "id": "S8",
-   "start": 41.674,
-   "end": 45.343,
+   "start": 43.404,
+   "end": 47.124,
    "en": "Best header at the near post, attack the ball, clear it wide."
   },
   {
    "id": "S9",
-   "start": 47.243,
-   "end": 53.558,
+   "start": 49.216,
+   "end": 55.6,
    "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
   }
  ],
@@ -78,7 +78,7 @@
    "type": "kinetic",
    "big": "WIN *THE FIRST* BALL.",
    "size": 130,
-   "from": 145,
+   "from": 151,
    "seg": "S2"
   },
   {
@@ -86,7 +86,7 @@
    "big": "ZONE, *NOT* A MAN.",
    "size": 136,
    "sub": "Your best header guards it",
-   "from": 289,
+   "from": 302,
    "seg": "S3"
   },
   {
@@ -277,14 +277,14 @@
      22
     ]
    ],
-   "from": 438,
+   "from": 456,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "WIDE · HIGH · *NEVER* MIDDLE.",
    "size": 104,
-   "from": 594,
+   "from": 619,
    "seg": "S5"
   },
   {
@@ -305,26 +305,26 @@
      "hl": true
     }
    ],
-   "from": 720,
+   "from": 751,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "STEP *INTO* THE DELIVERY.",
    "size": 118,
-   "from": 879,
+   "from": 916,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Best header at the near post. Attack the ball. Clear it wide.",
-   "from": 1039,
+   "from": 1082,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "REQUEST AN ANALYSIS",
-   "from": 1178,
+   "from": 1227,
    "seg": "S9"
   }
  ]

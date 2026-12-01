@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.862,
+   "end": 3.918,
    "en": "When they press high, one small pass beats them. The bounce."
   },
   {
    "id": "S2",
-   "start": 5.762,
-   "end": 9.133,
+   "start": 6.391,
+   "end": 9.823,
    "en": "Pass forward into a midfielder, and he plays straight back."
   },
   {
    "id": "S3",
-   "start": 11.033,
-   "end": 15.769,
+   "start": 12.297,
+   "end": 17.097,
    "en": "The presser runs towards the first ball. The second pass goes behind him."
   },
   {
    "id": "S4",
-   "start": 17.669,
-   "end": 22.511,
+   "start": 19.57,
+   "end": 24.466,
    "en": "Watch: centre-back to eight, back to the six, and the six is facing forward."
   },
   {
    "id": "S5",
-   "start": 24.411,
-   "end": 26.63,
+   "start": 26.939,
+   "end": 29.219,
    "en": "The press is broken with two touches."
   },
   {
    "id": "S6",
-   "start": 28.53,
-   "end": 32.157,
+   "start": 31.692,
+   "end": 35.388,
    "en": "One-touch layoffs are the fastest way to escape pressure."
   },
   {
    "id": "S7",
-   "start": 34.057,
-   "end": 37.47,
+   "start": 37.861,
+   "end": 41.341,
    "en": "The midfielder must not turn. One touch, straight back."
   },
   {
    "id": "S8",
-   "start": 39.37,
-   "end": 43.125,
+   "start": 43.815,
+   "end": 47.631,
    "en": "Forward, back, then through. Two touches, and the press is gone."
   },
   {
    "id": "S9",
-   "start": 45.025,
-   "end": 50.465,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "FORWARD. *STRAIGHT* BACK.",
    "size": 128,
-   "from": 141,
+   "from": 157,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "THE PRESSER *RUNS PAST*.",
    "size": 120,
-   "from": 273,
+   "from": 304,
    "seg": "S3"
   },
   {
@@ -231,14 +231,14 @@
      22
     ]
    ],
-   "from": 439,
+   "from": 486,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "2 TOUCHES. *PRESS* GONE.",
    "size": 128,
-   "from": 607,
+   "from": 670,
    "seg": "S5"
   },
   {
@@ -259,26 +259,26 @@
      "hl": true
     }
    ],
-   "from": 710,
+   "from": 789,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "DON'T TURN. *1 TOUCH*.",
    "size": 130,
-   "from": 848,
+   "from": 944,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Forward, back, then through. Two touches and the press is gone.",
-   "from": 981,
+   "from": 1092,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1123,
+   "from": 1250,
    "seg": "S9"
   }
  ]

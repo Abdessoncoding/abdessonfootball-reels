@@ -1,0 +1,294 @@
+{
+ "id": "v134",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed5",
+ "title": "Rest Attack",
+ "cover": "*REST ATTACK*: STAY READY",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 5.886,
+   "en": "Rest defence protects you when you attack. Rest attack prepares the counter when you defend."
+  },
+  {
+   "id": "S2",
+   "start": 7.957,
+   "end": 11.725,
+   "en": "When the opponent has the ball, leave one or two players high."
+  },
+  {
+   "id": "S3",
+   "start": 13.796,
+   "end": 16.509,
+   "en": "They don't defend. They wait for the regain."
+  },
+  {
+   "id": "S4",
+   "start": 18.58,
+   "end": 23.452,
+   "en": "Watch: we win it in our box, and our winger is already on the halfway line."
+  },
+  {
+   "id": "S5",
+   "start": 25.523,
+   "end": 28.211,
+   "en": "One long pass, and it's two against two."
+  },
+  {
+   "id": "S6",
+   "start": 30.282,
+   "end": 34.842,
+   "en": "Teams with a player left high counter more often and more dangerously."
+  },
+  {
+   "id": "S7",
+   "start": 36.913,
+   "end": 41.977,
+   "en": "The cost is one less defender. Use it when you defend well in a low block."
+  },
+  {
+   "id": "S8",
+   "start": 44.049,
+   "end": 47.145,
+   "en": "Leave one high, win it, and hit him immediately."
+  },
+  {
+   "id": "S9",
+   "start": 49.216,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "REST DEFENCE? MEET *REST ATTACK*.",
+   "kicker": "TRANSITIONS",
+   "size": 104,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "LEAVE *1–2* HIGH.",
+   "size": 150,
+   "from": 196,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "THEY *WAIT*.",
+   "size": 180,
+   "from": 342,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "ALREADY *AT HALFWAY*",
+   "view": [
+    20,
+    99
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      56,
+      52
+     ],
+     [
+      44,
+      56,
+      52
+     ],
+     [
+      68,
+      56,
+      30
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      40,
+      50
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o9"
+    ],
+    [
+     8,
+     "o9"
+    ],
+    [
+     22,
+     "b5"
+    ],
+    [
+     26,
+     "b5"
+    ],
+    [
+     40,
+     "b7"
+    ],
+    [
+     44,
+     "b7"
+    ],
+    [
+     68,
+     "b7"
+    ],
+    [
+     72,
+     "b7"
+    ],
+    [
+     86,
+     "b9"
+    ],
+    [
+     290,
+     "b9"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      89.19999999999999
+     ],
+     "to": [
+      44.6,
+      89.1
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      44,
+      88.5
+     ],
+     "to": [
+      56.6,
+      52.6
+     ],
+     "at": 26,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      56,
+      30
+     ],
+     "to": [
+      40.6,
+      50.6
+     ],
+     "at": 72,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "WON",
+     "at": 12,
+     "color": "#3BD16F"
+    },
+    {
+     "text": "2 v 2",
+     "at": 48,
+     "color": "#F5C518"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 461,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONE PASS. *2 v 2*.",
+   "size": 150,
+   "from": 635,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "COUNTERS PER GAME",
+   "bars": [
+    {
+     "label": "Nobody left high",
+     "a": 3,
+     "max": 10,
+     "unit": ""
+    },
+    {
+     "label": "One left high",
+     "a": 7,
+     "max": 10,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 754,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONE LESS DEFENDER. *WORTH IT*?",
+   "size": 110,
+   "from": 920,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Leave one high, win it, and hit him immediately.",
+   "from": 1098,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1227,
+   "seg": "S9"
+  }
+ ]
+}

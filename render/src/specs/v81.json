@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.713,
+   "end": 3.774,
    "en": "Four defenders, one step, and the striker is offside."
   },
   {
    "id": "S2",
-   "start": 5.613,
-   "end": 9.026,
+   "start": 6.367,
+   "end": 9.847,
    "en": "The trap works on a trigger: the passer's head goes down."
   },
   {
    "id": "S3",
-   "start": 10.926,
-   "end": 13.913,
+   "start": 12.441,
+   "end": 15.489,
    "en": "At that moment, the whole line steps up together."
   },
   {
    "id": "S4",
-   "start": 15.813,
-   "end": 20.015,
+   "start": 18.082,
+   "end": 22.354,
    "en": "Watch: the passer looks down, our line steps, and the runner is caught."
   },
   {
    "id": "S5",
-   "start": 21.915,
-   "end": 25.307,
+   "start": 24.947,
+   "end": 28.403,
    "en": "One defender late, and the striker is through on goal."
   },
   {
    "id": "S6",
-   "start": 27.207,
-   "end": 31.73,
+   "start": 30.996,
+   "end": 35.58,
    "en": "A high, organised line can win dozens of offsides every season."
   },
   {
    "id": "S7",
-   "start": 33.63,
-   "end": 36.873,
+   "start": 38.173,
+   "end": 41.485,
    "en": "One voice controls it. Usually the centre-back."
   },
   {
    "id": "S8",
-   "start": 38.773,
-   "end": 42.143,
+   "start": 44.079,
+   "end": 47.511,
    "en": "Head down, step up, together. One voice, one line."
   },
   {
    "id": "S9",
-   "start": 44.043,
-   "end": 49.483,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "TRIGGER: *HEAD DOWN*.",
    "size": 130,
-   "from": 137,
+   "from": 156,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "STEP UP *TOGETHER*.",
    "size": 140,
-   "from": 270,
+   "from": 308,
    "seg": "S3"
   },
   {
@@ -326,14 +326,14 @@
      22
     ]
    ],
-   "from": 392,
+   "from": 449,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "ONE LATE = *THROUGH ON GOAL*.",
    "size": 104,
-   "from": 545,
+   "from": 621,
    "seg": "S5"
   },
   {
@@ -354,7 +354,7 @@
      "hl": true
     }
    ],
-   "from": 677,
+   "from": 772,
    "seg": "S6"
   },
   {
@@ -362,19 +362,19 @@
    "big": "ONE *VOICE*.",
    "size": 180,
    "sub": "The centre-back controls it",
-   "from": 838,
+   "from": 951,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Head down, step up, together. One voice, one line.",
-   "from": 966,
+   "from": 1099,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1098,
+   "from": 1250,
    "seg": "S9"
   }
  ]

@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.841,
+   "end": 3.894,
    "en": "A long throw is a free cross that can never be offside."
   },
   {
    "id": "S2",
-   "start": 5.741,
-   "end": 9.367,
+   "start": 5.995,
+   "end": 9.691,
    "en": "Throw-ins in the final third are underrated chances."
   },
   {
    "id": "S3",
-   "start": 11.267,
-   "end": 16.195,
+   "start": 11.793,
+   "end": 16.785,
    "en": "The thrower targets the near post. One player flicks, the others attack the back."
   },
   {
    "id": "S4",
-   "start": 18.095,
-   "end": 22.469,
+   "start": 18.886,
+   "end": 23.326,
    "en": "Watch: flat throw, flick at the near post, the runner meets it at the back."
   },
   {
    "id": "S5",
-   "start": 24.369,
-   "end": 28.571,
+   "start": 25.427,
+   "end": 29.699,
    "en": "Defenders are badly set, because nobody trains for throw-ins."
   },
   {
    "id": "S6",
-   "start": 30.471,
-   "end": 34.759,
+   "start": 31.8,
+   "end": 36.144,
    "en": "Some teams score several goals a season from long throws alone."
   },
   {
    "id": "S7",
-   "start": 36.659,
-   "end": 40.243,
+   "start": 38.246,
+   "end": 41.894,
    "en": "Flat and fast. A looping throw gives the keeper time."
   },
   {
    "id": "S8",
-   "start": 42.143,
-   "end": 45.194,
+   "start": 43.995,
+   "end": 47.115,
    "en": "Flat throw, near-post flick, back-post finish."
   },
   {
    "id": "S9",
-   "start": 47.094,
-   "end": 53.409,
+   "start": 49.216,
+   "end": 55.6,
    "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "*UNDERRATED* CHANCES.",
    "size": 130,
-   "from": 141,
+   "from": 147,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "NEAR-POST *FLICK*.",
    "size": 140,
-   "from": 279,
+   "from": 292,
    "seg": "S3"
   },
   {
@@ -278,14 +278,14 @@
      ]
     }
    ],
-   "from": 449,
+   "from": 469,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "NOBODY *TRAINS* FOR IT.",
    "size": 130,
-   "from": 606,
+   "from": 633,
    "seg": "S5"
   },
   {
@@ -306,26 +306,26 @@
      "hl": true
     }
    ],
-   "from": 759,
+   "from": 792,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "FLAT AND *FAST*.",
    "size": 150,
-   "from": 913,
+   "from": 953,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Flat throw, near-post flick, back-post finish.",
-   "from": 1051,
+   "from": 1097,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "REQUEST AN ANALYSIS",
-   "from": 1174,
+   "from": 1227,
    "seg": "S9"
   }
  ]

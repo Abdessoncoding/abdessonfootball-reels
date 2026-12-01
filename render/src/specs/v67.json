@@ -13,54 +13,54 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.459,
+   "end": 4.518,
    "en": "A switch of play is only dangerous if your team is slow to shift."
   },
   {
    "id": "S2",
-   "start": 6.353,
-   "end": 11.687,
+   "start": 6.343,
+   "end": 11.743,
    "en": "The ball flies for two seconds. In those two seconds, the whole back line must move."
   },
   {
    "id": "S3",
-   "start": 13.581,
-   "end": 18.85,
+   "start": 13.569,
+   "end": 18.897,
    "en": "The far full-back steps out. The centre-backs slide. The far winger runs back."
   },
   {
    "id": "S4",
-   "start": 20.744,
-   "end": 25.672,
+   "start": 20.722,
+   "end": 25.714,
    "en": "Watch: long switch, our full-back already moving while the ball is in the air."
   },
   {
    "id": "S5",
-   "start": 27.566,
-   "end": 31.534,
+   "start": 27.539,
+   "end": 31.571,
    "en": "By the time it lands, the winger has nobody to beat one-on-one."
   },
   {
    "id": "S6",
-   "start": 33.428,
-   "end": 37.95,
+   "start": 33.396,
+   "end": 37.98,
    "en": "Teams that shift on the flight of the ball rarely concede from switches."
   },
   {
    "id": "S7",
-   "start": 39.844,
-   "end": 43.45,
+   "start": 39.806,
+   "end": 43.478,
    "en": "Shout early. The far side must hear it before the pass."
   },
   {
    "id": "S8",
-   "start": 45.343,
-   "end": 48.266,
+   "start": 45.303,
+   "end": 48.279,
    "en": "Move on the flight of the ball, not after it lands."
   },
   {
    "id": "S9",
-   "start": 50.16,
+   "start": 50.104,
    "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
@@ -85,7 +85,7 @@
    "type": "kinetic",
    "big": "STEP OUT · *SLIDE* · RUN BACK",
    "size": 104,
-   "from": 337,
+   "from": 336,
    "seg": "S3"
   },
   {
@@ -272,14 +272,14 @@
      22
     ]
    ],
-   "from": 516,
+   "from": 515,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "NOBODY TO *BEAT*.",
    "size": 140,
-   "from": 686,
+   "from": 685,
    "seg": "S5"
   },
   {
@@ -300,26 +300,26 @@
      "hl": true
     }
    ],
-   "from": 833,
+   "from": 832,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "SHOUT *EARLY*.",
    "size": 170,
-   "from": 993,
+   "from": 992,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Move on the flight of the ball, not after it lands.",
-   "from": 1131,
+   "from": 1130,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1251,
+   "from": 1250,
    "seg": "S9"
   }
  ]

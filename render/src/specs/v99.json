@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.673,
+   "end": 4.734,
    "en": "Your number ten doesn't rest when you lose the ball. He starts the defence."
   },
   {
    "id": "S2",
-   "start": 6.573,
-   "end": 9.239,
+   "start": 7.021,
+   "end": 9.757,
    "en": "His job: block the pass into their six."
   },
   {
    "id": "S3",
-   "start": 11.139,
-   "end": 15.022,
+   "start": 12.045,
+   "end": 15.981,
    "en": "If the six can't receive, their build-up goes wide or long."
   },
   {
    "id": "S4",
-   "start": 16.922,
-   "end": 21.978,
+   "start": 18.268,
+   "end": 23.38,
    "en": "Watch: our ten stands in front of their six, the centre-back has no central pass."
   },
   {
    "id": "S5",
-   "start": 23.878,
-   "end": 27.057,
+   "start": 25.667,
+   "end": 28.907,
    "en": "He plays wide, and our winger jumps. Trap set."
   },
   {
    "id": "S6",
-   "start": 28.957,
-   "end": 33.117,
+   "start": 31.194,
+   "end": 35.418,
    "en": "Blocking the six removes most of the opponent's central progressions."
   },
   {
    "id": "S7",
-   "start": 35.017,
-   "end": 39.07,
+   "start": 37.706,
+   "end": 41.809,
    "en": "Stay goal-side and in the lane. You don't need to tackle anyone."
   },
   {
    "id": "S8",
-   "start": 40.97,
-   "end": 44.639,
+   "start": 44.097,
+   "end": 47.817,
    "en": "Ten blocks the six, the ball goes wide, the trap closes."
   },
   {
    "id": "S9",
-   "start": 46.539,
-   "end": 51.979,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "BLOCK *THE SIX*.",
    "size": 150,
-   "from": 161,
+   "from": 173,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "NO SIX = *WIDE OR LONG*.",
    "size": 124,
-   "from": 275,
+   "from": 298,
    "seg": "S3"
   },
   {
@@ -222,14 +222,14 @@
      22
     ]
    ],
-   "from": 420,
+   "from": 454,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "WIDE. *TRAP SET*.",
    "size": 150,
-   "from": 594,
+   "from": 639,
    "seg": "S5"
   },
   {
@@ -250,7 +250,7 @@
      "hl": true
     }
    ],
-   "from": 721,
+   "from": 777,
    "seg": "S6"
   },
   {
@@ -258,19 +258,19 @@
    "big": "STAY *IN THE LANE*.",
    "size": 136,
    "sub": "No tackle needed",
-   "from": 872,
+   "from": 940,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Ten blocks the six, the ball goes wide, the trap closes.",
-   "from": 1021,
+   "from": 1099,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1160,
+   "from": 1250,
    "seg": "S9"
   }
  ]

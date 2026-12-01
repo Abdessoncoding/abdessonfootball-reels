@@ -1,0 +1,245 @@
+{
+ "id": "v130",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed3",
+ "title": "Block the Shot",
+ "cover": "BLOCK *THE SHOT*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.126,
+   "en": "Shot from the edge of the box. Who blocks it?"
+  },
+  {
+   "id": "S2",
+   "start": 5.833,
+   "end": 9.457,
+   "en": "The nearest defender gets in line between ball and goal."
+  },
+  {
+   "id": "S3",
+   "start": 12.165,
+   "end": 15.501,
+   "en": "Side-on, arms behind the back, eyes on the ball."
+  },
+  {
+   "id": "S4",
+   "start": 18.208,
+   "end": 22.696,
+   "en": "Watch: our six slides across, blocks the lane, and the shot hits him."
+  },
+  {
+   "id": "S5",
+   "start": 25.403,
+   "end": 27.611,
+   "en": "The keeper didn't even have to move."
+  },
+  {
+   "id": "S6",
+   "start": 30.318,
+   "end": 34.398,
+   "en": "Teams that block shots concede fewer goals from outside the box."
+  },
+  {
+   "id": "S7",
+   "start": 37.106,
+   "end": 40.418,
+   "en": "Don't turn your back. A turned back makes you smaller."
+  },
+  {
+   "id": "S8",
+   "start": 43.125,
+   "end": 47.397,
+   "en": "Line between ball and goal, side-on, arms back, eyes open."
+  },
+  {
+   "id": "S9",
+   "start": 50.104,
+   "end": 55.6,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "WHO *BLOCKS* IT?",
+   "kicker": "DEFENDING",
+   "size": 150,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "BETWEEN *BALL AND GOAL*.",
+   "size": 128,
+   "from": 143,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "SIDE-ON. *ARMS BACK*.",
+   "size": 134,
+   "from": 301,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "*BLOCKED*",
+   "view": [
+    53,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "low",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "o10": [
+     [
+      0,
+      38,
+      76
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      30,
+      82
+     ],
+     [
+      8,
+      30,
+      82
+     ],
+     [
+      30,
+      36,
+      82
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o10"
+    ],
+    [
+     34,
+     "o10"
+    ],
+    [
+     46,
+     36,
+     83
+    ],
+    [
+     260,
+     36,
+     83
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      30,
+      82
+     ],
+     "to": [
+      36,
+      82
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      38,
+      76
+     ],
+     "to": [
+      36,
+      83
+     ],
+     "at": 34,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "IN THE LINE",
+     "at": 12,
+     "color": "#F5C518"
+    },
+    {
+     "text": "BLOCKED",
+     "at": 38,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    56
+   ],
+   "bursts": [
+    {
+     "at": 56,
+     "pos": [
+      36,
+      83
+     ]
+    }
+   ],
+   "from": 452,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "KEEPER *DIDN'T MOVE*.",
+   "size": 134,
+   "from": 632,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "BLOCKS *= FEWER GOALS*.",
+   "size": 134,
+   "from": 755,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "NEVER *TURN YOUR BACK*.",
+   "size": 124,
+   "from": 925,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Line between ball and goal, side-on, arms back, eyes open.",
+   "from": 1075,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1250,
+   "seg": "S9"
+  }
+ ]
+}

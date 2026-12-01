@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.457,
+   "end": 3.51,
    "en": "The opponent goes long every time. How do you kill it?"
   },
   {
    "id": "S2",
-   "start": 5.357,
-   "end": 9.197,
+   "start": 5.701,
+   "end": 9.589,
    "en": "One centre-back attacks the header. The other drops behind him."
   },
   {
    "id": "S3",
-   "start": 11.097,
-   "end": 15.214,
+   "start": 11.78,
+   "end": 15.957,
    "en": "The full-backs tuck in, and the midfield squeezes back towards the ball."
   },
   {
    "id": "S4",
-   "start": 17.114,
-   "end": 21.679,
+   "start": 18.148,
+   "end": 22.78,
    "en": "Watch: our centre-back wins it, and three players are around the drop zone."
   },
   {
    "id": "S5",
-   "start": 23.579,
-   "end": 26.907,
+   "start": 24.971,
+   "end": 28.355,
    "en": "The second ball is ours, and they have nobody left."
   },
   {
    "id": "S6",
-   "start": 28.807,
-   "end": 33.415,
+   "start": 30.546,
+   "end": 35.202,
    "en": "The team with more players around the landing zone wins most second balls."
   },
   {
    "id": "S7",
-   "start": 35.315,
-   "end": 39.454,
+   "start": 37.394,
+   "end": 41.594,
    "en": "Never let both centre-backs jump. One attacks, one covers."
   },
   {
    "id": "S8",
-   "start": 41.354,
-   "end": 45.429,
+   "start": 43.785,
+   "end": 47.913,
    "en": "One attacks, one covers, everyone squeezes the landing zone."
   },
   {
    "id": "S9",
-   "start": 47.329,
-   "end": 52.769,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "ONE *ATTACKS*. ONE *DROPS*.",
    "size": 118,
-   "from": 131,
+   "from": 140,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "SQUEEZE *THE DROP ZONE*.",
    "size": 118,
-   "from": 274,
+   "from": 291,
    "seg": "S3"
   },
   {
@@ -330,14 +330,14 @@
      22
     ]
    ],
-   "from": 425,
+   "from": 451,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "THEY HAVE *NOBODY* LEFT.",
    "size": 124,
-   "from": 586,
+   "from": 621,
    "seg": "S5"
   },
   {
@@ -358,26 +358,26 @@
      "hl": true
     }
    ],
-   "from": 717,
+   "from": 761,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "NEVER *BOTH* CBs.",
    "size": 140,
-   "from": 880,
+   "from": 932,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "One attacks, one covers, everyone squeezes the landing zone.",
-   "from": 1031,
+   "from": 1092,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1180,
+   "from": 1250,
    "seg": "S9"
   }
  ]

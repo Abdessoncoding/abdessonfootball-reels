@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.883,
+   "end": 3.942,
    "en": "Every attack has three jobs. Build, progress, finish."
   },
   {
    "id": "S2",
-   "start": 5.783,
-   "end": 9.581,
+   "start": 5.977,
+   "end": 9.841,
    "en": "In the first third, safety. Don't lose it near your own goal."
   },
   {
    "id": "S3",
-   "start": 11.481,
-   "end": 15.79,
+   "start": 11.877,
+   "end": 16.245,
    "en": "In the middle third, progress. Break a line with every pass you can."
   },
   {
    "id": "S4",
-   "start": 17.69,
-   "end": 21.381,
+   "start": 18.28,
+   "end": 22.024,
    "en": "In the final third, risk. Try the pass that might fail."
   },
   {
    "id": "S5",
-   "start": 23.281,
-   "end": 28.123,
+   "start": 24.059,
+   "end": 28.955,
    "en": "Watch one attack: safe pass, line-breaking pass, and the risky through ball."
   },
   {
    "id": "S6",
-   "start": 30.023,
-   "end": 34.013,
+   "start": 30.99,
+   "end": 35.046,
    "en": "Good teams change their risk level as the ball moves up the pitch."
   },
   {
    "id": "S7",
-   "start": 35.913,
-   "end": 40.073,
+   "start": 37.082,
+   "end": 41.306,
    "en": "Taking risks in your own third is how most goals are conceded."
   },
   {
    "id": "S8",
-   "start": 41.973,
-   "end": 45.834,
+   "start": 43.341,
+   "end": 47.253,
    "en": "Safe, then progress, then risk. Match the pass to the third."
   },
   {
    "id": "S9",
-   "start": 47.734,
-   "end": 53.985,
+   "start": 49.288,
+   "end": 55.6,
    "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
   }
  ],
@@ -78,21 +78,21 @@
    "type": "kinetic",
    "big": "THIRD 1: *SAFETY*.",
    "size": 136,
-   "from": 142,
+   "from": 146,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "THIRD 2: *BREAK LINES*.",
    "size": 124,
-   "from": 284,
+   "from": 294,
    "seg": "S3"
   },
   {
    "type": "kinetic",
    "big": "THIRD 3: *RISK*.",
    "size": 150,
-   "from": 439,
+   "from": 454,
    "seg": "S4"
   },
   {
@@ -288,7 +288,7 @@
      ]
     }
    ],
-   "from": 579,
+   "from": 598,
    "seg": "S5"
   },
   {
@@ -315,26 +315,26 @@
      "hl": true
     }
    ],
-   "from": 748,
+   "from": 772,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "RISK AT HOME = *GOALS* CONCEDED.",
    "size": 100,
-   "from": 895,
+   "from": 924,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Safe, then progress, then risk. Match the pass to the third.",
-   "from": 1046,
+   "from": 1081,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "START MENTORING",
-   "from": 1190,
+   "from": 1229,
    "seg": "S9"
   }
  ]

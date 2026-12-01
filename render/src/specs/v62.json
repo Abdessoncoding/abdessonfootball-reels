@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.606,
+   "end": 3.654,
    "en": "The fastest counter-attack starts with the goalkeeper's hands."
   },
   {
    "id": "S2",
-   "start": 5.506,
-   "end": 9.111,
+   "start": 6.25,
+   "end": 9.922,
    "en": "He catches a cross. Their whole team is still in our box."
   },
   {
    "id": "S3",
-   "start": 11.011,
-   "end": 14.382,
+   "start": 12.519,
+   "end": 15.951,
    "en": "A quick throw to the wide player skips their entire press."
   },
   {
    "id": "S4",
-   "start": 16.282,
-   "end": 20.89,
+   "start": 18.547,
+   "end": 23.203,
    "en": "Watch: catch, look, throw, and our winger is running into open grass."
   },
   {
    "id": "S5",
-   "start": 22.79,
-   "end": 25.457,
+   "start": 25.799,
+   "end": 28.535,
    "en": "Three passes later, we are at their box."
   },
   {
    "id": "S6",
-   "start": 27.357,
-   "end": 31.261,
+   "start": 31.131,
+   "end": 35.091,
    "en": "A throw is more accurate than a kick, and it gets there faster."
   },
   {
    "id": "S7",
-   "start": 33.161,
-   "end": 37.065,
+   "start": 37.688,
+   "end": 41.648,
    "en": "Wingers: the moment the keeper catches it, spin and go wide."
   },
   {
    "id": "S8",
-   "start": 38.965,
-   "end": 42.165,
+   "start": 44.244,
+   "end": 47.508,
    "en": "Catch, look, throw. Your keeper starts the counter."
   },
   {
    "id": "S9",
-   "start": 44.065,
-   "end": 49.505,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "THEIR TEAM IS *IN OUR BOX*.",
    "size": 112,
-   "from": 135,
+   "from": 153,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "SKIP *THE PRESS*.",
    "size": 150,
-   "from": 272,
+   "from": 310,
    "seg": "S3"
   },
   {
@@ -237,7 +237,7 @@
      22
     ]
    ],
-   "from": 404,
+   "from": 461,
    "seg": "S4"
   },
   {
@@ -359,7 +359,7 @@
      ]
     }
    ],
-   "from": 567,
+   "from": 642,
    "seg": "S5"
   },
   {
@@ -367,26 +367,26 @@
    "big": "ACCURATE. *FAST*.",
    "size": 150,
    "sub": "A throw beats a kick",
-   "from": 681,
+   "from": 775,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "WINGERS: *SPIN* AND GO.",
    "size": 118,
-   "from": 826,
+   "from": 939,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Catch, look, throw. Your keeper starts the counter.",
-   "from": 971,
+   "from": 1103,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1099,
+   "from": 1250,
    "seg": "S9"
   }
  ]

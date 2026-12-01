@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 2.945,
+   "end": 3.006,
    "en": "Nobody marks a centre-back who runs forward."
   },
   {
    "id": "S2",
-   "start": 4.845,
-   "end": 8.983,
+   "start": 5.14,
+   "end": 9.34,
    "en": "In a back three, the outside centre-back can overlap the wing-back."
   },
   {
    "id": "S3",
-   "start": 10.883,
-   "end": 14.894,
+   "start": 11.475,
+   "end": 15.555,
    "en": "The opponent's winger tracks the wing-back. Who tracks the centre-back?"
   },
   {
    "id": "S4",
-   "start": 16.794,
-   "end": 21.018,
+   "start": 17.689,
+   "end": 21.961,
    "en": "Watch: wing-back moves inside, centre-back runs outside him."
   },
   {
    "id": "S5",
-   "start": 22.918,
-   "end": 26.353,
+   "start": 24.095,
+   "end": 27.599,
    "en": "Free cross from the byline, three runners in the box."
   },
   {
    "id": "S6",
-   "start": 28.253,
-   "end": 31.687,
+   "start": 29.733,
+   "end": 33.237,
    "en": "It creates a two versus one on the wing, every time."
   },
   {
    "id": "S7",
-   "start": 33.587,
-   "end": 38.473,
+   "start": 35.372,
+   "end": 40.316,
    "en": "The cost: someone must cover his space. The six drops into the back line."
   },
   {
    "id": "S8",
-   "start": 40.373,
-   "end": 44.938,
+   "start": 42.45,
+   "end": 47.082,
    "en": "Overlap with the centre-back, cover with the six, and cross from the byline."
   },
   {
    "id": "S9",
-   "start": 46.838,
-   "end": 53.153,
+   "start": 49.216,
+   "end": 55.6,
    "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "BACK 3: THE *OUTSIDE* CB GOES.",
    "size": 104,
-   "from": 118,
+   "from": 125,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "WHO TRACKS *HIM*?",
    "size": 140,
-   "from": 269,
+   "from": 284,
    "seg": "S3"
   },
   {
@@ -249,7 +249,7 @@
      22
     ]
    ],
-   "from": 417,
+   "from": 439,
    "seg": "S4"
   },
   {
@@ -440,14 +440,14 @@
      ]
     }
    ],
-   "from": 570,
+   "from": 599,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "2 v 1. *EVERY* TIME.",
    "size": 130,
-   "from": 703,
+   "from": 740,
    "seg": "S6"
   },
   {
@@ -455,19 +455,19 @@
    "big": "THE 6 *DROPS* IN.",
    "size": 136,
    "sub": "Someone covers his space",
-   "from": 837,
+   "from": 881,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Overlap with the centre-back, cover with the six, cross from the byline.",
-   "from": 1006,
+   "from": 1058,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "REQUEST AN ANALYSIS",
-   "from": 1168,
+   "from": 1227,
    "seg": "S9"
   }
  ]

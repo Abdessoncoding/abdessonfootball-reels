@@ -13,54 +13,54 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.502,
+   "end": 4.566,
    "en": "One number tells you how aggressively a team presses. PPDA."
   },
   {
    "id": "S2",
-   "start": 5.753,
-   "end": 12.409,
+   "start": 5.752,
+   "end": 12.472,
    "en": "Passes per defensive action: how many passes the opponent makes before you win, tackle or foul."
   },
   {
    "id": "S3",
-   "start": 13.661,
-   "end": 18.695,
+   "start": 13.659,
+   "end": 18.747,
    "en": "Low PPDA means you press hard. High PPDA means you sit back."
   },
   {
    "id": "S4",
-   "start": 19.946,
-   "end": 25.322,
+   "start": 19.933,
+   "end": 25.357,
    "en": "An aggressive pressing team might allow eight passes. A deep team, fifteen or more."
   },
   {
    "id": "S5",
-   "start": 26.574,
-   "end": 30.307,
+   "start": 26.543,
+   "end": 30.335,
    "en": "Measure it only in the opponent's half, where pressing happens."
   },
   {
    "id": "S6",
-   "start": 31.558,
-   "end": 35.441,
+   "start": 31.521,
+   "end": 35.457,
    "en": "Use it to scout your next opponent: will they press you, or wait?"
   },
   {
    "id": "S7",
-   "start": 36.692,
-   "end": 40.874,
+   "start": 36.643,
+   "end": 40.891,
    "en": "But it doesn't say if the pressing works. Combine it with turnovers won."
   },
   {
    "id": "S8",
-   "start": 42.125,
-   "end": 48.098,
+   "start": 42.078,
+   "end": 48.102,
    "en": "Low PPDA, hard press. High PPDA, deep block. Know before kick-off."
   },
   {
    "id": "S9",
-   "start": 49.349,
+   "start": 49.288,
    "end": 55.6,
    "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
   }
@@ -85,7 +85,7 @@
    "type": "kinetic",
    "big": "LOW = *PRESS*. HIGH = *SIT*.",
    "size": 112,
-   "from": 339,
+   "from": 338,
    "seg": "S3"
   },
   {
@@ -112,7 +112,7 @@
      "hl": true
     }
    ],
-   "from": 496,
+   "from": 495,
    "seg": "S4"
   },
   {
@@ -140,7 +140,7 @@
    "type": "kinetic",
    "big": "PRESS YOU? *OR WAIT*?",
    "size": 124,
-   "from": 786,
+   "from": 785,
    "seg": "S6"
   },
   {
@@ -148,19 +148,19 @@
    "big": "+ TURNOVERS *WON*.",
    "size": 136,
    "sub": "PPDA alone doesn't show success",
-   "from": 914,
+   "from": 913,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Low PPDA, hard press. High PPDA, deep block. Know before kick-off.",
-   "from": 1050,
+   "from": 1049,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "START MENTORING",
-   "from": 1231,
+   "from": 1229,
    "seg": "S9"
   }
  ]

@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.075,
+   "end": 4.134,
    "en": "When the ball is wide, the most forgotten space is the back post."
   },
   {
    "id": "S2",
-   "start": 5.975,
-   "end": 10.221,
+   "start": 6.748,
+   "end": 11.044,
    "en": "Defenders watch the ball, so the far full-back gets sucked inside."
   },
   {
    "id": "S3",
-   "start": 12.121,
-   "end": 15.15,
+   "start": 13.659,
+   "end": 16.755,
    "en": "Your far winger stays wide, and arrives late."
   },
   {
    "id": "S4",
-   "start": 17.05,
-   "end": 21.722,
+   "start": 19.369,
+   "end": 24.097,
    "en": "Watch: cross from the right, everyone near post, and our winger free at the back."
   },
   {
    "id": "S5",
-   "start": 23.622,
-   "end": 25.478,
+   "start": 26.711,
+   "end": 28.631,
    "en": "Header down, into the corner."
   },
   {
    "id": "S6",
-   "start": 27.378,
-   "end": 31.197,
+   "start": 31.245,
+   "end": 35.133,
    "en": "Many goals from crosses are scored by the far-side winger."
   },
   {
    "id": "S7",
-   "start": 33.097,
-   "end": 36.915,
+   "start": 37.748,
+   "end": 41.636,
    "en": "Don't arrive early. Wait until the crosser's head goes down."
   },
   {
    "id": "S8",
-   "start": 38.815,
-   "end": 41.994,
+   "start": 44.25,
+   "end": 47.49,
    "en": "Stay wide, arrive late, and attack the back post."
   },
   {
    "id": "S9",
-   "start": 43.894,
-   "end": 49.334,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "THE FAR FULL-BACK *GETS SUCKED IN*.",
    "size": 100,
-   "from": 146,
+   "from": 166,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "STAY WIDE. *ARRIVE LATE*.",
    "size": 118,
-   "from": 300,
+   "from": 338,
    "seg": "S3"
   },
   {
@@ -308,14 +308,14 @@
      ]
     }
    ],
-   "from": 423,
+   "from": 481,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "HEADER *DOWN*.",
    "size": 160,
-   "from": 588,
+   "from": 665,
    "seg": "S5"
   },
   {
@@ -336,26 +336,26 @@
      "hl": true
     }
    ],
-   "from": 681,
+   "from": 778,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "WAIT FOR *HEAD DOWN*.",
    "size": 130,
-   "from": 824,
+   "from": 941,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Stay wide, arrive late, attack the back post.",
-   "from": 967,
+   "from": 1103,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1094,
+   "from": 1250,
    "seg": "S9"
   }
  ]

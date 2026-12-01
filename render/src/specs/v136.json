@@ -1,0 +1,294 @@
+{
+ "id": "v136",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed3",
+ "title": "The Third-Man Press Escape",
+ "cover": "ESCAPE THE PRESS: *THIRD MAN*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.71,
+   "en": "They press the receiver every time. So don't pass to him. Pass through him."
+  },
+  {
+   "id": "S2",
+   "start": 6.925,
+   "end": 11.485,
+   "en": "Centre-back plays to the six. The six lays it off first time to the eight."
+  },
+  {
+   "id": "S3",
+   "start": 13.7,
+   "end": 16.797,
+   "en": "The eight was the third man. Nobody pressed him."
+  },
+  {
+   "id": "S4",
+   "start": 19.012,
+   "end": 24.244,
+   "en": "Watch: press arrives on the six, the ball is already gone, eight faces forward."
+  },
+  {
+   "id": "S5",
+   "start": 26.459,
+   "end": 30.203,
+   "en": "The press is behind the ball. Five players out of the game."
+  },
+  {
+   "id": "S6",
+   "start": 32.418,
+   "end": 36.546,
+   "en": "Third-man combinations are the cleanest way out of a high press."
+  },
+  {
+   "id": "S7",
+   "start": 38.761,
+   "end": 42.817,
+   "en": "The third man must already be moving when the first pass is played."
+  },
+  {
+   "id": "S8",
+   "start": 45.033,
+   "end": 47.889,
+   "en": "Pass through the pressed man to the free third man."
+  },
+  {
+   "id": "S9",
+   "start": 50.104,
+   "end": 55.6,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "DON'T PASS *TO* HIM. *THROUGH* HIM.",
+   "kicker": "BUILD-UP",
+   "size": 100,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "CB → 6 → *8*",
+   "size": 170,
+   "from": 170,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "NOBODY PRESSED *THE 8*.",
+   "size": 124,
+   "from": 339,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *THIRD MAN*",
+   "view": [
+    34,
+    95
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "o9": [
+     [
+      0,
+      28,
+      80.8
+     ],
+     [
+      26,
+      28,
+      80.8
+     ],
+     [
+      44,
+      33.1,
+      73.3
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      63
+     ],
+     [
+      26,
+      46,
+      63
+     ],
+     [
+      48,
+      46,
+      56
+     ],
+     [
+      70,
+      46,
+      56
+     ],
+     [
+      94,
+      46,
+      44
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b5"
+    ],
+    [
+     8,
+     "b5"
+    ],
+    [
+     22,
+     "b6"
+    ],
+    [
+     52,
+     "b6"
+    ],
+    [
+     66,
+     "b8"
+    ],
+    [
+     70,
+     "b8"
+    ],
+    [
+     94,
+     "b8"
+    ],
+    [
+     298,
+     "b8"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      44,
+      85
+     ],
+     "to": [
+      34.6,
+      72.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      46,
+      63
+     ],
+     "to": [
+      46,
+      56
+     ],
+     "at": 26,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      72
+     ],
+     "to": [
+      46.6,
+      56.6
+     ],
+     "at": 52,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "PRESSED",
+     "at": 30,
+     "color": "#FF4D4F"
+    },
+    {
+     "text": "FREE 8",
+     "at": 56,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 472,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "5 PLAYERS *OUT* OF THE GAME.",
+   "size": 114,
+   "from": 658,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE *CLEANEST* WAY OUT.",
+   "size": 126,
+   "from": 807,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "MOVING *BEFORE* PASS ONE.",
+   "size": 118,
+   "from": 966,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Pass through the pressed man to the free third man.",
+   "from": 1123,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1250,
+   "seg": "S9"
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "id": "v122",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed5",
+ "title": "The Central Pressing Trap",
+ "cover": "THE *CENTRAL* TRAP",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.158,
+   "en": "Most traps happen on the touchline. This one happens in the middle."
+  },
+  {
+   "id": "S2",
+   "start": 6.469,
+   "end": 10.357,
+   "en": "Leave their six free on purpose. Invite the pass into him."
+  },
+  {
+   "id": "S3",
+   "start": 12.669,
+   "end": 16.725,
+   "en": "The moment he receives, three players close him from three sides."
+  },
+  {
+   "id": "S4",
+   "start": 19.036,
+   "end": 23.308,
+   "en": "Watch: the pass goes in, our ten, eight and nine collapse on him."
+  },
+  {
+   "id": "S5",
+   "start": 25.619,
+   "end": 29.723,
+   "en": "He's facing his own goal. We win it twenty-five metres from goal."
+  },
+  {
+   "id": "S6",
+   "start": 32.034,
+   "end": 36.042,
+   "en": "Central turnovers lead to the most dangerous counter-attacks."
+  },
+  {
+   "id": "S7",
+   "start": 38.353,
+   "end": 42.002,
+   "en": "Timing is everything. Jump on the pass, not on his touch."
+  },
+  {
+   "id": "S8",
+   "start": 44.313,
+   "end": 47.793,
+   "en": "Leave the six free, invite the pass, collapse on him."
+  },
+  {
+   "id": "S9",
+   "start": 50.104,
+   "end": 55.6,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "NOT THE TOUCHLINE. *THE MIDDLE*.",
+   "kicker": "PRESSING TRAP",
+   "size": 108,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "LEAVE HIM *FREE*. ON PURPOSE.",
+   "size": 114,
+   "from": 159,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "3 SIDES. *1* PLAYER.",
+   "size": 136,
+   "from": 314,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *COLLAPSE*",
+   "view": [
+    3,
+    65
+   ],
+   "blue": {
+    "f": "4-2-3-1",
+    "block": "high",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-1-4-1",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b10": [
+     [
+      0,
+      34,
+      29.80000000000001
+     ],
+     [
+      26,
+      34,
+      29.80000000000001
+     ],
+     [
+      44,
+      34.0,
+      28.4
+     ],
+     [
+      66,
+      34.0,
+      28.4
+     ],
+     [
+      90,
+      34,
+      20
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      42,
+      55.0
+     ],
+     [
+      26,
+      42,
+      55.0
+     ],
+     [
+      44,
+      34.5,
+      31.5
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      13
+     ],
+     [
+      26,
+      34,
+      13
+     ],
+     [
+      44,
+      34.0,
+      28.4
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o5"
+    ],
+    [
+     8,
+     "o5"
+    ],
+    [
+     22,
+     "o6"
+    ],
+    [
+     48,
+     "o6"
+    ],
+    [
+     62,
+     "b10"
+    ],
+    [
+     66,
+     "b10"
+    ],
+    [
+     90,
+     "b10"
+    ],
+    [
+     294,
+     "b10"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      24,
+      19
+     ],
+     "to": [
+      34.6,
+      30.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      30
+     ],
+     "to": [
+      34.6,
+      29.0
+     ],
+     "at": 48,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "INVITED",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "WON",
+     "at": 52,
+     "color": "#3BD16F"
+    }
+   ],
+   "pens": [
+    {
+     "id": "o6",
+     "at": 14
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "shake": [
+    90
+   ],
+   "bursts": [
+    {
+     "at": 90,
+     "pos": [
+      34.6,
+      29.0
+     ]
+    }
+   ],
+   "from": 473,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "25 METRES *FROM GOAL*.",
+   "size": 130,
+   "from": 637,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "SHOTS WITHIN 10s OF REGAIN",
+   "bars": [
+    {
+     "label": "Wide regain",
+     "a": 18,
+     "max": 50,
+     "unit": "%"
+    },
+    {
+     "label": "Central regain",
+     "a": 37,
+     "max": 50,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 798,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "JUMP ON *THE PASS*.",
+   "size": 134,
+   "from": 956,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Leave the six free, invite the pass, collapse on him.",
+   "from": 1105,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1250,
+   "seg": "S9"
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "id": "v123",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed4",
+ "title": "The Defensive Header",
+ "cover": "DEFENSIVE HEADERS: *HIGH & WIDE*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.326,
+   "en": "A defensive header has one job: make the danger go away."
+  },
+  {
+   "id": "S2",
+   "start": 6.667,
+   "end": 10.555,
+   "en": "Header to the centre lands right where their midfielders are waiting."
+  },
+  {
+   "id": "S3",
+   "start": 12.897,
+   "end": 16.881,
+   "en": "Header high and wide, and the ball lands where nobody can shoot."
+  },
+  {
+   "id": "S4",
+   "start": 19.222,
+   "end": 24.574,
+   "en": "Watch: cross comes in, our centre-back heads to the touchline, not the edge of the box."
+  },
+  {
+   "id": "S5",
+   "start": 26.915,
+   "end": 29.291,
+   "en": "Danger over. Time to reset."
+  },
+  {
+   "id": "S6",
+   "start": 31.632,
+   "end": 36.144,
+   "en": "Clearances into the centre lead to second shots surprisingly often."
+  },
+  {
+   "id": "S7",
+   "start": 38.486,
+   "end": 42.59,
+   "en": "Attack the ball with your forehead, and turn your neck towards the wing."
+  },
+  {
+   "id": "S8",
+   "start": 44.931,
+   "end": 47.763,
+   "en": "High and wide. Never back into the middle."
+  },
+  {
+   "id": "S9",
+   "start": 50.104,
+   "end": 55.6,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "ONE JOB: *DANGER GONE*.",
+   "kicker": "DEFENDING",
+   "size": 124,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "CENTRE = *THEIR* MIDFIELD.",
+   "size": 124,
+   "from": 164,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "HIGH + WIDE = *SAFE*.",
+   "size": 136,
+   "from": 319,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "TO THE *TOUCHLINE*",
+   "view": [
+    53,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "o7": [
+     [
+      0,
+      60,
+      82
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      34,
+      94
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      34,
+      92
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o7"
+    ],
+    [
+     8,
+     "o7"
+    ],
+    [
+     22,
+     "b5"
+    ],
+    [
+     26,
+     "b5"
+    ],
+    [
+     38,
+     66,
+     70
+    ],
+    [
+     242,
+     66,
+     70
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      60,
+      82
+     ],
+     "to": [
+      34.6,
+      94.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      94
+     ],
+     "to": [
+      66,
+      70
+     ],
+     "at": 26,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "HEAD WIDE",
+     "at": 30,
+     "color": "#F5C518"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 478,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "DANGER *OVER*.",
+   "size": 160,
+   "from": 670,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "CLEARANCES → SECOND SHOT",
+   "bars": [
+    {
+     "label": "Into the centre",
+     "a": 34,
+     "max": 50,
+     "unit": "%"
+    },
+    {
+     "label": "High and wide",
+     "a": 9,
+     "max": 50,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 788,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "FOREHEAD. *NECK* TO THE WING.",
+   "size": 110,
+   "from": 959,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "High and wide. Never back into the middle.",
+   "from": 1120,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1250,
+   "seg": "S9"
+  }
+ ]
+}

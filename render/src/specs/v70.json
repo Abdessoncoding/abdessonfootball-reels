@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 2.923,
+   "end": 2.982,
    "en": "One-on-one on the wing. Where do you send him?"
   },
   {
    "id": "S2",
-   "start": 4.823,
-   "end": 9.943,
+   "start": 5.023,
+   "end": 10.207,
    "en": "Inside is the goal and your teammates' blind spot. Outside is the touchline."
   },
   {
    "id": "S3",
-   "start": 11.843,
-   "end": 16.473,
+   "start": 12.249,
+   "end": 16.928,
    "en": "Stand half-turned, inside foot forward, and give him only the outside."
   },
   {
    "id": "S4",
-   "start": 18.373,
-   "end": 22.831,
+   "start": 18.97,
+   "end": 23.482,
    "en": "Watch: defender angles his body, the winger is forced down the line."
   },
   {
    "id": "S5",
-   "start": 24.731,
-   "end": 28.294,
+   "start": 25.523,
+   "end": 29.147,
    "en": "Down the line, the touchline helps you. Wait, then tackle."
   },
   {
    "id": "S6",
-   "start": 30.194,
-   "end": 34.311,
+   "start": 31.188,
+   "end": 35.364,
    "en": "Wingers who cut inside shoot far more. Take that option away."
   },
   {
    "id": "S7",
-   "start": 36.211,
-   "end": 40.499,
+   "start": 37.406,
+   "end": 41.75,
    "en": "Don't dive in. Stay on your feet until he touches the ball too far."
   },
   {
    "id": "S8",
-   "start": 42.399,
-   "end": 46.602,
+   "start": 43.791,
+   "end": 48.063,
    "en": "Angle your body, show him outside, and tackle when he over-touches."
   },
   {
    "id": "S9",
-   "start": 48.502,
-   "end": 53.942,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "INSIDE = *GOAL*.",
    "size": 150,
-   "from": 118,
+   "from": 123,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "HALF-TURNED. *INSIDE* FOOT UP.",
    "size": 104,
-   "from": 293,
+   "from": 303,
    "seg": "S3"
   },
   {
@@ -230,14 +230,14 @@
      22
     ]
    ],
-   "from": 456,
+   "from": 471,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "THE TOUCHLINE *HELPS* YOU.",
    "size": 114,
-   "from": 615,
+   "from": 635,
    "seg": "S5"
   },
   {
@@ -258,26 +258,26 @@
      "hl": true
     }
    ],
-   "from": 752,
+   "from": 777,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "STAY *ON YOUR FEET*.",
    "size": 124,
-   "from": 902,
+   "from": 932,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Angle your body, show him outside, tackle when he over-touches.",
-   "from": 1057,
+   "from": 1092,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1210,
+   "from": 1250,
    "seg": "S9"
   }
  ]

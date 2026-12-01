@@ -1,0 +1,314 @@
+{
+ "id": "v137",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed2",
+ "title": "The Corner Screen on the Keeper",
+ "cover": "SCREEN *THE KEEPER*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.686,
+   "en": "The keeper is the best defender at corners. So take him out of the play."
+  },
+  {
+   "id": "S2",
+   "start": 6.613,
+   "end": 11.173,
+   "en": "One attacker stands in front of the keeper, legally, holding his position."
+  },
+  {
+   "id": "S3",
+   "start": 13.101,
+   "end": 16.605,
+   "en": "The keeper can't come for the ball without going around him."
+  },
+  {
+   "id": "S4",
+   "start": 18.532,
+   "end": 24.532,
+   "en": "Watch: inswinging corner to the six-yard box, keeper blocked, header from close range."
+  },
+  {
+   "id": "S5",
+   "start": 26.459,
+   "end": 28.739,
+   "en": "The keeper never got off his line."
+  },
+  {
+   "id": "S6",
+   "start": 30.666,
+   "end": 35.322,
+   "en": "Inswinging corners to the six-yard box create very dangerous headers."
+  },
+  {
+   "id": "S7",
+   "start": 37.25,
+   "end": 41.69,
+   "en": "The screener must not push. He just stands still and holds the space."
+  },
+  {
+   "id": "S8",
+   "start": 43.617,
+   "end": 47.289,
+   "en": "Screen the keeper, swing it in, attack the six-yard box."
+  },
+  {
+   "id": "S9",
+   "start": 49.216,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "TAKE *THE KEEPER* OUT.",
+   "kicker": "SET PIECES",
+   "size": 130,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "STAND *IN FRONT* OF HIM.",
+   "size": 128,
+   "from": 162,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "HE MUST *GO AROUND*.",
+   "size": 136,
+   "from": 325,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *SCREEN*",
+   "view": [
+    0,
+    52
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "5-4-1",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      66,
+      1
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      3
+     ]
+    ],
+    "o1": [
+     [
+      0,
+      34,
+      1
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      40,
+      14
+     ],
+     [
+      8,
+      40,
+      14
+     ],
+     [
+      30,
+      36,
+      5
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      30,
+      14
+     ]
+    ],
+    "o4": [
+     [
+      0,
+      38,
+      8
+     ]
+    ],
+    "o5": [
+     [
+      0,
+      30,
+      8
+     ]
+    ],
+    "o6": [
+     [
+      0,
+      34,
+      9
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     34,
+     "b7"
+    ],
+    [
+     48,
+     "b5"
+    ],
+    [
+     52,
+     "b5"
+    ],
+    [
+     64,
+     35,
+     0
+    ],
+    [
+     268,
+     35,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      40,
+      14
+     ],
+     "to": [
+      36,
+      5
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      66,
+      1
+     ],
+     "to": [
+      36.6,
+      5.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      36,
+      5
+     ],
+     "to": [
+      35,
+      0
+     ],
+     "at": 52,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "SCREEN",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "HEADER",
+     "at": 38,
+     "color": "#F5C518"
+    }
+   ],
+   "pens": [
+    {
+     "id": "b9",
+     "at": 14
+    }
+   ],
+   "shake": [
+    64
+   ],
+   "bursts": [
+    {
+     "at": 64,
+     "pos": [
+      35,
+      0
+     ]
+    }
+   ],
+   "from": 460,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "NEVER *OFF HIS LINE*.",
+   "size": 134,
+   "from": 658,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "INSWINGER INTO *THE SIX*.",
+   "size": 124,
+   "from": 764,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "DON'T PUSH. *HOLD*.",
+   "size": 140,
+   "from": 928,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Screen the keeper, swing it in, attack the six-yard box.",
+   "from": 1087,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1227,
+   "seg": "S9"
+  }
+ ]
+}

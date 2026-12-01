@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 5.462,
+   "end": 5.526,
    "en": "A high line is brave. A high line with no pressure on the ball is suicide."
   },
   {
    "id": "S2",
-   "start": 7.362,
-   "end": 11.159,
+   "start": 7.672,
+   "end": 11.536,
    "en": "The rule is simple: is the passer under pressure, or free?"
   },
   {
    "id": "S3",
-   "start": 13.059,
-   "end": 16.771,
+   "start": 13.683,
+   "end": 17.451,
    "en": "If he's pressed, hold the line. He can't play the perfect ball."
   },
   {
    "id": "S4",
-   "start": 18.671,
-   "end": 22.149,
+   "start": 19.597,
+   "end": 23.125,
    "en": "If he's free with his head up, drop. He can see the run."
   },
   {
    "id": "S5",
-   "start": 24.049,
-   "end": 29.489,
+   "start": 25.271,
+   "end": 30.767,
    "en": "Watch: free passer, our line drops five metres, the through ball runs to the keeper."
   },
   {
    "id": "S6",
-   "start": 31.389,
-   "end": 35.847,
+   "start": 32.913,
+   "end": 37.425,
    "en": "Most goals behind high lines come from passers with no pressure."
   },
   {
    "id": "S7",
-   "start": 37.747,
-   "end": 41.033,
+   "start": 39.572,
+   "end": 42.908,
    "en": "Talk to your midfield. Their pressure decides your line."
   },
   {
    "id": "S8",
-   "start": 42.933,
-   "end": 45.77,
+   "start": 45.054,
+   "end": 47.958,
    "en": "Pressure on the ball? Hold. Free passer? Drop."
   },
   {
    "id": "S9",
-   "start": 47.67,
-   "end": 53.11,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,21 +78,21 @@
    "type": "kinetic",
    "big": "PRESSED? OR *FREE*?",
    "size": 140,
-   "from": 181,
+   "from": 189,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "PRESSED = *HOLD*.",
    "size": 150,
-   "from": 323,
+   "from": 339,
    "seg": "S3"
   },
   {
    "type": "kinetic",
    "big": "FREE = *DROP*.",
    "size": 170,
-   "from": 464,
+   "from": 487,
    "seg": "S4"
   },
   {
@@ -308,7 +308,7 @@
      22
     ]
    ],
-   "from": 598,
+   "from": 629,
    "seg": "S5"
   },
   {
@@ -329,26 +329,26 @@
      "hl": true
     }
    ],
-   "from": 782,
+   "from": 820,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "THE MIDFIELD *DECIDES* YOUR LINE.",
    "size": 100,
-   "from": 941,
+   "from": 986,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Pressure on the ball? Hold. Free passer? Drop.",
-   "from": 1070,
+   "from": 1123,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1189,
+   "from": 1250,
    "seg": "S9"
   }
  ]

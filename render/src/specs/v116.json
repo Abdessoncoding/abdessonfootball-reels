@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.862,
+   "end": 3.918,
    "en": "Silent teams lose the ball and the duels they should win."
   },
   {
    "id": "S2",
-   "start": 5.762,
-   "end": 9.879,
+   "start": 6.361,
+   "end": 10.537,
    "en": "Every pass should come with information: man on, time, turn."
   },
   {
    "id": "S3",
-   "start": 11.779,
-   "end": 14.787,
+   "start": 12.98,
+   "end": 16.052,
    "en": "Three words can save a player from losing the ball."
   },
   {
    "id": "S4",
-   "start": 16.687,
-   "end": 21.466,
+   "start": 18.496,
+   "end": 23.344,
    "en": "Watch: the receiver hears 'turn', receives on the half-turn, and plays forward."
   },
   {
    "id": "S5",
-   "start": 23.366,
-   "end": 26.459,
+   "start": 25.787,
+   "end": 28.931,
    "en": "Without the call, he plays back. The attack dies."
   },
   {
    "id": "S6",
-   "start": 28.359,
-   "end": 32.626,
+   "start": 31.374,
+   "end": 35.694,
    "en": "Teams with clear on-pitch calls make fewer mistakes under pressure."
   },
   {
    "id": "S7",
-   "start": 34.526,
-   "end": 38.281,
+   "start": 38.138,
+   "end": 41.954,
    "en": "Agree the words in training. Short, the same every time."
   },
   {
    "id": "S8",
-   "start": 40.181,
-   "end": 43.381,
+   "start": 44.397,
+   "end": 47.661,
    "en": "Man on, time, turn. Three words, every pass."
   },
   {
    "id": "S9",
-   "start": 45.281,
-   "end": 50.721,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "MAN ON · TIME · *TURN*",
    "size": 124,
-   "from": 141,
+   "from": 156,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "3 WORDS *SAVE* THE BALL.",
    "size": 124,
-   "from": 291,
+   "from": 321,
    "seg": "S3"
   },
   {
@@ -212,40 +212,40 @@
      22
     ]
    ],
-   "from": 414,
+   "from": 459,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "NO CALL = *BACK PASS*.",
    "size": 128,
-   "from": 581,
+   "from": 642,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "CLEAR CALLS = *FEWER* MISTAKES.",
    "size": 108,
-   "from": 706,
+   "from": 781,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "SAME WORDS. *EVERY TIME*.",
    "size": 118,
-   "from": 860,
+   "from": 950,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Man on, time, turn. Three words, every pass.",
-   "from": 1002,
+   "from": 1107,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1129,
+   "from": 1250,
    "seg": "S9"
   }
  ]

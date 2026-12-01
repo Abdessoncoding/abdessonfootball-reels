@@ -1,0 +1,136 @@
+{
+ "id": "v140",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed5",
+ "title": "One-Page Match Plan",
+ "cover": "THE *ONE-PAGE* MATCH PLAN",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.23,
+   "en": "The best match plans fit on one page. Players won't read more."
+  },
+  {
+   "id": "S2",
+   "start": 6.937,
+   "end": 9.481,
+   "en": "Box one: how we press them, and the trigger."
+  },
+  {
+   "id": "S3",
+   "start": 12.189,
+   "end": 15.069,
+   "en": "Box two: how we build up against their press."
+  },
+  {
+   "id": "S4",
+   "start": 17.776,
+   "end": 20.824,
+   "en": "Box three: their biggest threat, and who stops it."
+  },
+  {
+   "id": "S5",
+   "start": 23.531,
+   "end": 27.395,
+   "en": "Box four: set pieces. Our routine, and their best one."
+  },
+  {
+   "id": "S6",
+   "start": 30.102,
+   "end": 34.878,
+   "en": "Short plans are remembered on the pitch. Long ones stay in the dressing room."
+  },
+  {
+   "id": "S7",
+   "start": 37.586,
+   "end": 41.114,
+   "en": "One picture per box. A drawing beats a paragraph."
+  },
+  {
+   "id": "S8",
+   "start": 43.821,
+   "end": 46.509,
+   "en": "Four boxes, four pictures, one page."
+  },
+  {
+   "id": "S9",
+   "start": 49.216,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "ONE PAGE. *NO MORE*.",
+   "kicker": "MATCH PREPARATION",
+   "size": 134,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "rank",
+   "rank": 1,
+   "big": "HOW WE *PRESS*.",
+   "kicker": "THE 4 BOXES",
+   "from": 170,
+   "seg": "S2"
+  },
+  {
+   "type": "rank",
+   "rank": 2,
+   "big": "HOW WE *BUILD*.",
+   "kicker": "THE 4 BOXES",
+   "from": 302,
+   "seg": "S3"
+  },
+  {
+   "type": "rank",
+   "rank": 3,
+   "big": "THEIR *THREAT*.",
+   "kicker": "THE 4 BOXES",
+   "from": 441,
+   "seg": "S4"
+  },
+  {
+   "type": "rank",
+   "rank": 4,
+   "big": "SET *PIECES*.",
+   "kicker": "THE 4 BOXES",
+   "from": 585,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "SHORT = *REMEMBERED*.",
+   "size": 136,
+   "from": 750,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "A DRAWING *> A PARAGRAPH*.",
+   "size": 120,
+   "from": 937,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Four boxes, four pictures, one page.",
+   "from": 1093,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1227,
+   "seg": "S9"
+  }
+ ]
+}

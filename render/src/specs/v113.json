@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 5.163,
+   "end": 5.214,
    "en": "Your winger doesn't need the ball to be useful. He needs to stand in the right place."
   },
   {
    "id": "S2",
-   "start": 7.063,
-   "end": 10.498,
+   "start": 7.663,
+   "end": 11.167,
    "en": "Stay high and wide, and their full-back cannot leave him."
   },
   {
    "id": "S3",
-   "start": 12.398,
-   "end": 14.979,
+   "start": 13.617,
+   "end": 16.257,
    "en": "That means one less defender in the middle."
   },
   {
    "id": "S4",
-   "start": 16.879,
-   "end": 21.018,
+   "start": 18.706,
+   "end": 22.906,
    "en": "Watch: both wingers on the touchlines, their back four can't narrow."
   },
   {
    "id": "S5",
-   "start": 22.918,
-   "end": 26.353,
+   "start": 25.355,
+   "end": 28.859,
    "en": "Our ten finds space between full-back and centre-back."
   },
   {
    "id": "S6",
-   "start": 28.253,
-   "end": 33.373,
+   "start": 31.308,
+   "end": 36.492,
    "en": "Pinning players without the ball is one of the most valuable things a winger does."
   },
   {
    "id": "S7",
-   "start": 35.273,
-   "end": 38.622,
+   "start": 38.942,
+   "end": 42.35,
    "en": "If the winger comes short for the ball, the pin is gone."
   },
   {
    "id": "S8",
-   "start": 40.522,
-   "end": 43.317,
+   "start": 44.799,
+   "end": 47.655,
    "en": "Stay high, stay wide, and freeze their full-back."
   },
   {
    "id": "S9",
-   "start": 45.217,
-   "end": 50.657,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "HIGH + WIDE = *PINNED*.",
    "size": 128,
-   "from": 174,
+   "from": 189,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "ONE LESS *IN THE MIDDLE*.",
    "size": 124,
-   "from": 307,
+   "from": 337,
    "seg": "S3"
   },
   {
@@ -272,40 +272,40 @@
      22
     ]
    ],
-   "from": 419,
+   "from": 465,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "BETWEEN FB *AND CB*.",
    "size": 134,
-   "from": 570,
+   "from": 631,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "THE MOST *UNDERRATED* JOB.",
    "size": 118,
-   "from": 703,
+   "from": 780,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "COME SHORT = *PIN GONE*.",
    "size": 124,
-   "from": 879,
+   "from": 971,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Stay high, stay wide, and freeze their full-back.",
-   "from": 1010,
+   "from": 1117,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1127,
+   "from": 1250,
    "seg": "S9"
   }
  ]

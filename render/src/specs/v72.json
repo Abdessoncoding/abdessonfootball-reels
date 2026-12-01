@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.886,
+   "end": 4.95,
    "en": "A straight run behind is easy to defend. A diagonal one is not."
   },
   {
    "id": "S2",
-   "start": 6.786,
-   "end": 10.413,
+   "start": 7.096,
+   "end": 10.792,
    "en": "Run from wide into the centre, behind the full-back's back."
   },
   {
    "id": "S3",
-   "start": 12.313,
-   "end": 16.75,
+   "start": 12.939,
+   "end": 17.427,
    "en": "The full-back must turn his head. The centre-back must decide who takes you."
   },
   {
    "id": "S4",
-   "start": 18.65,
-   "end": 24.367,
+   "start": 19.573,
+   "end": 25.357,
    "en": "Watch: winger runs diagonal, the pass goes over, and he's one-on-one with the keeper."
   },
   {
    "id": "S5",
-   "start": 26.267,
-   "end": 29.169,
+   "start": 27.503,
+   "end": 30.455,
    "en": "Nobody tracked him because nobody owned him."
   },
   {
    "id": "S6",
-   "start": 31.069,
-   "end": 34.759,
+   "start": 32.601,
+   "end": 36.345,
    "en": "Diagonal runs create confusion between two defenders."
   },
   {
    "id": "S7",
-   "start": 36.659,
-   "end": 39.817,
+   "start": 38.492,
+   "end": 41.708,
    "en": "Time it with the passer's head: when he looks up, you go."
   },
   {
    "id": "S8",
-   "start": 41.717,
-   "end": 45.77,
+   "start": 43.854,
+   "end": 47.958,
    "en": "Run diagonal, between two defenders, when the passer looks up."
   },
   {
    "id": "S9",
-   "start": 47.67,
-   "end": 53.11,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "WIDE → *CENTRE*.",
    "size": 150,
-   "from": 167,
+   "from": 174,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "WHO TAKES *YOU*?",
    "size": 150,
-   "from": 305,
+   "from": 320,
    "seg": "S3"
   },
   {
@@ -251,40 +251,40 @@
      ]
     }
    ],
-   "from": 463,
+   "from": 486,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "NOBODY *OWNED* HIM.",
    "size": 134,
-   "from": 654,
+   "from": 685,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "2 DEFENDERS. *1 RUNNER*.",
    "size": 120,
-   "from": 774,
+   "from": 812,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "HE LOOKS UP. *YOU GO*.",
    "size": 124,
-   "from": 913,
+   "from": 959,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Run diagonal, between two defenders, when the passer looks up.",
-   "from": 1040,
+   "from": 1093,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1189,
+   "from": 1250,
    "seg": "S9"
   }
  ]

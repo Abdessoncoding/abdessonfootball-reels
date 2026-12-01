@@ -13,54 +13,54 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.435,
+   "end": 3.486,
    "en": "Same position. Two crosses. Very different results."
   },
   {
    "id": "S2",
-   "start": 5.055,
-   "end": 9.577,
+   "start": 5.038,
+   "end": 9.622,
    "en": "The high cross gives the keeper and the centre-backs time to attack the ball."
   },
   {
    "id": "S3",
-   "start": 11.197,
-   "end": 16.679,
+   "start": 11.175,
+   "end": 16.719,
    "en": "The low cross arrives fast, between keeper and defenders, where nobody wants to touch it."
   },
   {
    "id": "S4",
-   "start": 18.298,
-   "end": 24.058,
+   "start": 18.271,
+   "end": 24.079,
    "en": "Watch: driven low across the six-yard box, and our striker only has to arrive."
   },
   {
    "id": "S5",
-   "start": 25.678,
-   "end": 29.091,
+   "start": 25.631,
+   "end": 29.111,
    "en": "Defenders have to turn and run towards their own goal."
   },
   {
    "id": "S6",
-   "start": 30.71,
-   "end": 35.361,
+   "start": 30.663,
+   "end": 35.367,
    "en": "Low crosses into the box are converted far more often than high ones."
   },
   {
    "id": "S7",
-   "start": 36.98,
-   "end": 40.586,
+   "start": 36.92,
+   "end": 40.592,
    "en": "Unless you have a big target man, keep it low and hard."
   },
   {
    "id": "S8",
-   "start": 42.205,
-   "end": 47.666,
+   "start": 42.144,
+   "end": 47.664,
    "en": "Low and hard between keeper and defenders. Make them defend facing their own goal."
   },
   {
    "id": "S9",
-   "start": 49.285,
+   "start": 49.216,
    "end": 55.6,
    "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
   }
@@ -85,7 +85,7 @@
    "type": "kinetic",
    "big": "LOW = *NOBODY* WANTS IT.",
    "size": 120,
-   "from": 277,
+   "from": 276,
    "seg": "S3"
   },
   {
@@ -265,7 +265,7 @@
    "type": "kinetic",
    "big": "DEFENDERS FACE *THEIR GOAL*.",
    "size": 110,
-   "from": 639,
+   "from": 638,
    "seg": "S5"
   },
   {
@@ -286,26 +286,26 @@
      "hl": true
     }
    ],
-   "from": 765,
+   "from": 764,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "NO TARGET MAN? *KEEP IT LOW*.",
    "size": 104,
-   "from": 921,
+   "from": 920,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Low and hard between keeper and defenders. Make them defend facing their own goal.",
-   "from": 1052,
+   "from": 1051,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "REQUEST AN ANALYSIS",
-   "from": 1229,
+   "from": 1227,
    "seg": "S9"
   }
  ]

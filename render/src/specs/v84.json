@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.822,
+   "end": 4.878,
    "en": "A wide free kick is a corner with a better angle. Defend it like one."
   },
   {
    "id": "S2",
-   "start": 6.722,
-   "end": 10.711,
+   "start": 6.898,
+   "end": 10.954,
    "en": "Hold a line at the edge of the six-yard box plus five metres."
   },
   {
    "id": "S3",
-   "start": 12.611,
-   "end": 17.283,
+   "start": 12.974,
+   "end": 17.703,
    "en": "Too deep, and the keeper can't come out. Too high, and runners get behind."
   },
   {
    "id": "S4",
-   "start": 19.183,
-   "end": 23.514,
+   "start": 19.723,
+   "end": 24.115,
    "en": "Watch: line holds, delivery curls in, keeper comes and catches."
   },
   {
    "id": "S5",
-   "start": 25.414,
-   "end": 29.062,
+   "start": 26.135,
+   "end": 29.831,
    "en": "Every runner is in front of the defenders, never behind."
   },
   {
    "id": "S6",
-   "start": 30.962,
-   "end": 35.015,
+   "start": 31.851,
+   "end": 35.955,
    "en": "A line around the penalty spot keeps the danger zone small."
   },
   {
    "id": "S7",
-   "start": 36.915,
-   "end": 40.435,
+   "start": 37.975,
+   "end": 41.551,
    "en": "Step up as the ball is struck. Runners must hesitate."
   },
   {
    "id": "S8",
-   "start": 42.335,
-   "end": 45.898,
+   "start": 43.572,
+   "end": 47.196,
    "en": "Hold the line, step on the strike, and let the keeper attack."
   },
   {
    "id": "S9",
-   "start": 47.798,
-   "end": 54.113,
+   "start": 49.216,
+   "end": 55.6,
    "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "LINE: *PENALTY SPOT* HEIGHT.",
    "size": 114,
-   "from": 165,
+   "from": 169,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "TOO DEEP? TOO HIGH? *BOTH LOSE*.",
    "size": 100,
-   "from": 312,
+   "from": 321,
    "seg": "S3"
   },
   {
@@ -335,7 +335,7 @@
      22
     ]
    ],
-   "from": 477,
+   "from": 490,
    "seg": "S4"
   },
   {
@@ -343,33 +343,33 @@
    "big": "RUNNERS *IN FRONT*.",
    "size": 136,
    "sub": "Never behind",
-   "from": 632,
+   "from": 650,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "SMALL *DANGER ZONE*.",
    "size": 130,
-   "from": 771,
+   "from": 793,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "STEP *ON THE STRIKE*.",
    "size": 130,
-   "from": 920,
+   "from": 946,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Hold the line, step on the strike, let the keeper attack.",
-   "from": 1055,
+   "from": 1086,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "REQUEST AN ANALYSIS",
-   "from": 1192,
+   "from": 1227,
    "seg": "S9"
   }
  ]

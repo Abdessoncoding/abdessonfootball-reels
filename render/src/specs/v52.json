@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.777,
+   "end": 3.846,
    "en": "One pass tells your whole team to press. The back pass."
   },
   {
    "id": "S2",
-   "start": 5.677,
-   "end": 9.495,
+   "start": 5.887,
+   "end": 9.775,
    "en": "When the ball goes backwards, their team is facing its own goal."
   },
   {
    "id": "S3",
-   "start": 11.395,
-   "end": 14.937,
+   "start": 11.817,
+   "end": 15.417,
    "en": "Every player steps up five metres while the ball travels."
   },
   {
    "id": "S4",
-   "start": 16.837,
-   "end": 21.445,
+   "start": 17.458,
+   "end": 22.114,
    "en": "Here: their six plays back to the centre-back, and our nine curves his run."
   },
   {
    "id": "S5",
-   "start": 23.345,
-   "end": 28.187,
+   "start": 24.155,
+   "end": 29.051,
    "en": "The curve cuts the pass to the other centre-back. Only the long ball is left."
   },
   {
    "id": "S6",
-   "start": 30.087,
-   "end": 34.311,
+   "start": 31.092,
+   "end": 35.364,
    "en": "Most turnovers in the opponent's half come right after a back pass."
   },
   {
    "id": "S7",
-   "start": 36.211,
-   "end": 40.094,
+   "start": 37.406,
+   "end": 41.342,
    "en": "Don't jump alone. One presser without cover is just running."
   },
   {
    "id": "S8",
-   "start": 41.994,
-   "end": 46.623,
+   "start": 43.383,
+   "end": 48.063,
    "en": "Back pass? Whole team steps up. Curve the run, and win the long ball."
   },
   {
    "id": "S9",
-   "start": 48.523,
-   "end": 53.963,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,7 +78,7 @@
    "type": "kinetic",
    "big": "THEY FACE *THEIR OWN* GOAL.",
    "size": 120,
-   "from": 139,
+   "from": 144,
    "seg": "S2"
   },
   {
@@ -86,7 +86,7 @@
    "big": "STEP UP *5 METRES*.",
    "size": 130,
    "sub": "While the ball travels",
-   "from": 282,
+   "from": 292,
    "seg": "S3"
   },
   {
@@ -223,7 +223,7 @@
      22
     ]
    ],
-   "from": 418,
+   "from": 433,
    "seg": "S4"
   },
   {
@@ -333,7 +333,7 @@
      ]
     }
    ],
-   "from": 581,
+   "from": 601,
    "seg": "S5"
   },
   {
@@ -354,7 +354,7 @@
      "hl": true
     }
    ],
-   "from": 749,
+   "from": 774,
    "seg": "S6"
   },
   {
@@ -362,19 +362,19 @@
    "big": "ONE PRESSER = *JUST RUNNING*.",
    "size": 104,
    "sub": "Jump together or don't jump",
-   "from": 902,
+   "from": 932,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Back pass? The whole team steps up. Curve the run and win the long ball.",
-   "from": 1047,
+   "from": 1082,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1210,
+   "from": 1250,
    "seg": "S9"
   }
  ]

@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.286,
+   "end": 3.342,
    "en": "One defender presses. What do the other three do?"
   },
   {
    "id": "S2",
-   "start": 5.186,
-   "end": 8.749,
+   "start": 5.812,
+   "end": 9.436,
    "en": "The nearest one covers: two metres behind, at an angle."
   },
   {
    "id": "S3",
-   "start": 10.649,
-   "end": 14.51,
+   "start": 11.907,
+   "end": 15.819,
    "en": "The far defenders balance: they tuck in to protect the centre."
   },
   {
    "id": "S4",
-   "start": 16.41,
-   "end": 22.17,
+   "start": 18.289,
+   "end": 24.097,
    "en": "Watch: our right-back presses the winger, the centre-back covers, the far side tucks in."
   },
   {
    "id": "S5",
-   "start": 24.07,
-   "end": 27.953,
+   "start": 26.567,
+   "end": 30.503,
    "en": "If the winger beats the first man, the second is already there."
   },
   {
    "id": "S6",
-   "start": 29.853,
-   "end": 33.458,
+   "start": 32.973,
+   "end": 36.645,
    "en": "Defences with cover rarely concede after one dribble."
   },
   {
    "id": "S7",
-   "start": 35.358,
-   "end": 38.025,
+   "start": 39.115,
+   "end": 41.851,
    "en": "Talk. The covering player tells the presser to go."
   },
   {
    "id": "S8",
-   "start": 39.925,
-   "end": 43.167,
+   "start": 44.322,
+   "end": 47.634,
    "en": "Press, cover, balance. Three jobs, every time."
   },
   {
    "id": "S9",
-   "start": 45.067,
-   "end": 50.507,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "COVER: *BEHIND* AT AN ANGLE.",
    "size": 110,
-   "from": 127,
+   "from": 142,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "BALANCE: *TUCK IN*.",
    "size": 134,
-   "from": 263,
+   "from": 295,
    "seg": "S3"
   },
   {
@@ -293,40 +293,40 @@
      22
     ]
    ],
-   "from": 407,
+   "from": 454,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "BEAT ONE? *SECOND* IS THERE.",
    "size": 114,
-   "from": 599,
+   "from": 661,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "COVER SAYS *'GO'*.",
    "size": 150,
-   "from": 743,
+   "from": 821,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "PRESS · COVER · *BALANCE*",
    "size": 114,
-   "from": 881,
+   "from": 975,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Press, cover, balance. Three jobs, every time.",
-   "from": 995,
+   "from": 1105,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1124,
+   "from": 1250,
    "seg": "S9"
   }
  ]

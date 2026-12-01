@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.673,
+   "end": 4.734,
    "en": "The ball carrier should always see two passing options. That's a triangle."
   },
   {
    "id": "S2",
-   "start": 6.573,
-   "end": 9.794,
+   "start": 6.832,
+   "end": 10.12,
    "en": "In a straight line, one defender blocks everything."
   },
   {
    "id": "S3",
-   "start": 11.694,
-   "end": 15.427,
+   "start": 12.219,
+   "end": 16.011,
    "en": "In a triangle, a defender can only block one side."
   },
   {
    "id": "S4",
-   "start": 17.327,
-   "end": 22.81,
+   "start": 18.109,
+   "end": 23.653,
    "en": "Watch: eight, six and left-back form a triangle, and the press can't close all three."
   },
   {
    "id": "S5",
-   "start": 24.71,
-   "end": 28.251,
+   "start": 25.751,
+   "end": 29.351,
    "en": "Pass, move, and a new triangle forms further up."
   },
   {
    "id": "S6",
-   "start": 30.151,
-   "end": 34.141,
+   "start": 31.449,
+   "end": 35.505,
    "en": "Teams that keep triangles lose the ball far less under pressure."
   },
   {
    "id": "S7",
-   "start": 36.041,
-   "end": 40.115,
+   "start": 37.603,
+   "end": 41.731,
    "en": "After you pass, move. A triangle dies if you stand still."
   },
   {
    "id": "S8",
-   "start": 42.015,
-   "end": 46.133,
+   "start": 43.83,
+   "end": 48.006,
    "en": "Two options, always. Pass, move, and build the next triangle."
   },
   {
    "id": "S9",
-   "start": 48.033,
-   "end": 53.473,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "A LINE: *1* DEFENDER BLOCKS ALL.",
    "size": 104,
-   "from": 161,
+   "from": 168,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "A TRIANGLE: *HE PICKS ONE*.",
    "size": 110,
-   "from": 289,
+   "from": 302,
    "seg": "S3"
   },
   {
@@ -272,14 +272,14 @@
      22
     ]
    ],
-   "from": 430,
+   "from": 450,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "PASS. *MOVE*. REPEAT.",
    "size": 134,
-   "from": 615,
+   "from": 641,
    "seg": "S5"
   },
   {
@@ -300,26 +300,26 @@
      "hl": true
     }
    ],
-   "from": 751,
+   "from": 783,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "STAND STILL = *TRIANGLE DIES*.",
    "size": 104,
-   "from": 898,
+   "from": 937,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Two options, always. Pass, move, and build the next triangle.",
-   "from": 1047,
+   "from": 1093,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1198,
+   "from": 1250,
    "seg": "S9"
   }
  ]

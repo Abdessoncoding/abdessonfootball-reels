@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 4.225,
+   "end": 4.278,
    "en": "Two attackers, one defender. This should be a cross every time."
   },
   {
    "id": "S2",
-   "start": 6.125,
-   "end": 9.773,
+   "start": 6.49,
+   "end": 10.186,
    "en": "The ball carrier runs at the full-back. That's the whole secret."
   },
   {
    "id": "S3",
-   "start": 11.673,
-   "end": 16.11,
+   "start": 12.399,
+   "end": 16.887,
    "en": "If the defender stays, pass to the overlap. If he leaves, keep going."
   },
   {
    "id": "S4",
-   "start": 18.01,
-   "end": 22.938,
+   "start": 19.099,
+   "end": 24.091,
    "en": "Watch: winger drives inside, full-back follows, and the overlap is free."
   },
   {
    "id": "S5",
-   "start": 24.838,
-   "end": 28.763,
+   "start": 26.303,
+   "end": 30.287,
    "en": "Byline, cross, and the defender is still looking at the winger."
   },
   {
    "id": "S6",
-   "start": 30.663,
-   "end": 34.546,
+   "start": 32.499,
+   "end": 36.435,
    "en": "Fix the defender first, then release. Never pass too early."
   },
   {
    "id": "S7",
-   "start": 36.446,
-   "end": 40.307,
+   "start": 38.648,
+   "end": 42.559,
    "en": "Pass too early and he simply slides across to the receiver."
   },
   {
    "id": "S8",
-   "start": 42.207,
-   "end": 45.279,
+   "start": 44.772,
+   "end": 47.892,
    "en": "Drive at him, fix him, release at the right moment."
   },
   {
    "id": "S9",
-   "start": 47.179,
-   "end": 52.619,
+   "start": 50.104,
+   "end": 55.6,
    "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "RUN *AT* HIM.",
    "size": 170,
-   "from": 150,
+   "from": 159,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "STAYS? PASS. *LEAVES*? GO.",
    "size": 110,
-   "from": 289,
+   "from": 307,
    "seg": "S3"
   },
   {
@@ -258,7 +258,7 @@
      22
     ]
    ],
-   "from": 447,
+   "from": 474,
    "seg": "S4"
   },
   {
@@ -394,33 +394,33 @@
      ]
     }
    ],
-   "from": 618,
+   "from": 655,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "TOO EARLY = *HE SLIDES*.",
    "size": 118,
-   "from": 764,
+   "from": 809,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "FIX · *RELEASE*.",
    "size": 160,
-   "from": 908,
+   "from": 963,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Drive at him, fix him, release at the right moment.",
-   "from": 1052,
+   "from": 1116,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "BOOK COACHING",
-   "from": 1176,
+   "from": 1250,
    "seg": "S9"
   }
  ]

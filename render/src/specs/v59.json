@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 3.798,
+   "end": 3.846,
    "en": "One touch at the near post, and the whole defence is beaten."
   },
   {
    "id": "S2",
-   "start": 5.698,
-   "end": 10.861,
+   "start": 5.716,
+   "end": 10.948,
    "en": "Most defences guard the middle of the goal. The near post is attacked by one man."
   },
   {
    "id": "S3",
-   "start": 12.761,
-   "end": 16.11,
+   "start": 12.819,
+   "end": 16.227,
    "en": "He doesn't try to score. He only redirects the ball."
   },
   {
    "id": "S4",
-   "start": 18.01,
-   "end": 23.151,
+   "start": 18.097,
+   "end": 23.305,
    "en": "Watch: driven corner, flick at the near post, and the far-post runner is alone."
   },
   {
    "id": "S5",
-   "start": 25.051,
-   "end": 28.166,
+   "start": 25.175,
+   "end": 28.343,
    "en": "The keeper has already moved. The goal is open."
   },
   {
    "id": "S6",
-   "start": 30.066,
-   "end": 34.461,
+   "start": 30.213,
+   "end": 34.677,
    "en": "It works because defenders follow the ball, not the runner behind them."
   },
   {
    "id": "S7",
-   "start": 36.361,
-   "end": 41.353,
+   "start": 36.547,
+   "end": 41.587,
    "en": "Practise the delivery: hard, flat and to the front edge of the six-yard box."
   },
   {
    "id": "S8",
-   "start": 43.253,
-   "end": 47.093,
+   "start": 43.458,
+   "end": 47.346,
    "en": "Hard to the near post, flick it on, and arrive at the back post."
   },
   {
    "id": "S9",
-   "start": 48.993,
-   "end": 55.307,
+   "start": 49.216,
+   "end": 55.6,
    "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "ATTACK THE *NEAR POST*.",
    "size": 124,
-   "from": 139,
+   "from": 140,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "DON'T SCORE. *REDIRECT*.",
    "size": 124,
-   "from": 316,
+   "from": 317,
    "seg": "S3"
   },
   {
@@ -342,14 +342,14 @@
      ]
     }
    ],
-   "from": 447,
+   "from": 449,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "KEEPER *ALREADY* MOVED.",
    "size": 124,
-   "from": 623,
+   "from": 626,
    "seg": "S5"
   },
   {
@@ -357,26 +357,26 @@
    "big": "THEY WATCH *THE BALL*.",
    "size": 126,
    "sub": "Not the runner behind them",
-   "from": 749,
+   "from": 752,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "HARD · FLAT · *FRONT EDGE*",
    "size": 110,
-   "from": 906,
+   "from": 911,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Hard to the near post, flick it on, arrive at the back post.",
-   "from": 1078,
+   "from": 1083,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "REQUEST AN ANALYSIS",
-   "from": 1222,
+   "from": 1227,
    "seg": "S9"
   }
  ]

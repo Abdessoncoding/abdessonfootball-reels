@@ -13,55 +13,55 @@
   {
    "id": "S1",
    "start": 0.15,
-   "end": 2.966,
+   "end": 3.03,
    "en": "Some of the best runs never receive the ball."
   },
   {
    "id": "S2",
-   "start": 4.866,
-   "end": 9.645,
+   "start": 5.134,
+   "end": 9.982,
    "en": "The decoy run drags a defender away to create space for someone else."
   },
   {
    "id": "S3",
-   "start": 11.545,
-   "end": 14.339,
+   "start": 12.087,
+   "end": 14.943,
    "en": "The runner knows he won't get it. That's the point."
   },
   {
    "id": "S4",
-   "start": 16.239,
-   "end": 22.191,
+   "start": 17.047,
+   "end": 23.047,
    "en": "Watch: our nine runs to the near post, the centre-back follows, and the far side opens."
   },
   {
    "id": "S5",
-   "start": 24.091,
-   "end": 27.313,
+   "start": 25.151,
+   "end": 28.439,
    "en": "The ten arrives into the space the nine created."
   },
   {
    "id": "S6",
-   "start": 29.213,
-   "end": 33.394,
+   "start": 30.543,
+   "end": 34.791,
    "en": "Analysts count decoy runs because the stats sheet never shows them."
   },
   {
    "id": "S7",
-   "start": 35.294,
-   "end": 39.155,
+   "start": 36.896,
+   "end": 40.808,
    "en": "The decoy must look real. A lazy run drags nobody."
   },
   {
    "id": "S8",
-   "start": 41.055,
-   "end": 45.279,
+   "start": 42.912,
+   "end": 47.184,
    "en": "Run hard, drag a defender, and create the goal for someone else."
   },
   {
    "id": "S9",
-   "start": 47.179,
-   "end": 53.43,
+   "start": 49.288,
+   "end": 55.6,
    "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
   }
  ],
@@ -78,14 +78,14 @@
    "type": "kinetic",
    "big": "DRAG A *DEFENDER*.",
    "size": 140,
-   "from": 119,
+   "from": 125,
    "seg": "S2"
   },
   {
    "type": "kinetic",
    "big": "HE WON'T GET IT. *THAT'S* THE POINT.",
    "size": 104,
-   "from": 286,
+   "from": 299,
    "seg": "S3"
   },
   {
@@ -302,40 +302,40 @@
      ]
     }
    ],
-   "from": 403,
+   "from": 423,
    "seg": "S4"
   },
   {
    "type": "kinetic",
    "big": "THE 10 *ARRIVES*.",
    "size": 150,
-   "from": 599,
+   "from": 626,
    "seg": "S5"
   },
   {
    "type": "kinetic",
    "big": "STATS *NEVER* SHOW IT.",
    "size": 126,
-   "from": 727,
+   "from": 761,
    "seg": "S6"
   },
   {
    "type": "kinetic",
    "big": "A LAZY RUN *DRAGS NOBODY*.",
    "size": 110,
-   "from": 879,
+   "from": 919,
    "seg": "S7"
   },
   {
    "type": "takeaway",
    "text": "Run hard, drag a defender, create the goal for someone else.",
-   "from": 1023,
+   "from": 1070,
    "seg": "S8"
   },
   {
    "type": "end",
    "cta": "START MENTORING",
-   "from": 1176,
+   "from": 1229,
    "seg": "S9"
   }
  ]
