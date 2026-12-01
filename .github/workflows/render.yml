@@ -26,6 +26,7 @@ jobs:
   render:
     needs: plan
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       max-parallel: 20
@@ -43,7 +44,7 @@ jobs:
         run: |
           mkdir -p out
           for id in ${{ matrix.ids }}; do
-            npx remotion render src/index.ts S5-$id out/raw_$id.mp4 --codec=h264 --crf=20 --log=error
+            npx remotion render src/index.ts S5-$id out/raw_$id.mp4 --codec=h264 --crf=20 --concurrency=4 --log=info 2>&1 | grep -E 'Rendered|Encoded|rror' | awk 'NR%60==1' ; test -f out/raw_$id.mp4
             ffmpeg -loglevel error -y -i out/raw_$id.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11" -c:a aac -b:a 192k -movflags +faststart out/AOF_$id.mp4
             npx remotion still src/index.ts CC5-$id out/AOF_${id}_cover.png --log=error
             ffmpeg -loglevel error -y -i out/AOF_${id}_cover.png -q:v 3 out/AOF_${id}_cover.jpg
