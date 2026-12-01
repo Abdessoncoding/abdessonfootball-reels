@@ -37,7 +37,6 @@ jobs:
         with: { sparse-checkout: render }
       - uses: actions/setup-node@v4
         with: { node-version: 20, cache: npm, cache-dependency-path: render/package-lock.json }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core >/dev/null
       - working-directory: render
         run: |
           npm ci --no-audit --no-fund
@@ -49,10 +48,10 @@ jobs:
         run: |
           mkdir -p out
           for id in ${{ matrix.ids }}; do
-            npx remotion render src/index.ts S5-$id out/raw_$id.mp4 --codec=h264 --crf=20 --concurrency=100% --gl=swangle 2>&1 | awk 'NR%100==1 || /rror/'
+            npx remotion render src/index.ts S5-$id out/raw_$id.mp4 --codec=h264 --crf=20 --concurrency=100% --gl=swangle 2>&1 | awk '{if(NR%100==1 || /rror/){print; fflush()}}'
             test -f out/raw_$id.mp4
-            ffmpeg -loglevel error -y -i out/raw_$id.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11" -c:a aac -b:a 192k -movflags +faststart out/AOF_$id.mp4
+            npx remotion ffmpeg -loglevel error -y -i out/raw_$id.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11" -c:a aac -b:a 192k -movflags +faststart out/AOF_$id.mp4
             npx remotion still src/index.ts CC5-$id out/AOF_${id}_cover.png --gl=swangle --log=error
-            ffmpeg -loglevel error -y -i out/AOF_${id}_cover.png -q:v 3 out/AOF_${id}_cover.jpg
+            npx remotion ffmpeg -loglevel error -y -i out/AOF_${id}_cover.png -q:v 3 out/AOF_${id}_cover.jpg
             gh release upload s5 out/AOF_$id.mp4 out/AOF_${id}_cover.jpg --clobber -R ${{ github.repository }}
           done
