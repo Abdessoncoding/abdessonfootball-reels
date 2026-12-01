@@ -1,0 +1,390 @@
+{
+ "id": "v60",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed1",
+ "title": "The Short Corner",
+ "cover": "THE *SHORT* CORNER",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.542,
+   "en": "Why cross into ten bodies when you can change the angle?"
+  },
+  {
+   "id": "S2",
+   "start": 5.442,
+   "end": 8.407,
+   "en": "The short corner pulls two defenders out of the box."
+  },
+  {
+   "id": "S3",
+   "start": 10.307,
+   "end": 14.787,
+   "en": "Now it's two against two near the corner flag, and the angle has changed."
+  },
+  {
+   "id": "S4",
+   "start": 16.687,
+   "end": 20.911,
+   "en": "Watch: short pass, return, and a cross from the edge of the box."
+  },
+  {
+   "id": "S5",
+   "start": 22.811,
+   "end": 26.523,
+   "en": "The defenders have to step out. The keeper's line is different."
+  },
+  {
+   "id": "S6",
+   "start": 28.423,
+   "end": 32.925,
+   "en": "A crossing angle from the side of the box is much harder to defend."
+  },
+  {
+   "id": "S7",
+   "start": 34.825,
+   "end": 37.705,
+   "en": "Move fast. If you wait, the defence resets."
+  },
+  {
+   "id": "S8",
+   "start": 39.605,
+   "end": 44.234,
+   "en": "Short pass, quick return, and cross from a new angle before they reset."
+  },
+  {
+   "id": "S9",
+   "start": 46.134,
+   "end": 51.574,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "WHY CROSS INTO *10 BODIES*?",
+   "kicker": "SET PIECES",
+   "size": 110,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "PULL *TWO* OUT.",
+   "size": 150,
+   "from": 133,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "2 v 2 AT THE *FLAG*.",
+   "size": 128,
+   "from": 255,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "SHORT, *RETURN*, CROSS",
+   "view": [
+    0,
+    52
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "5-4-1",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      66,
+      1
+     ],
+     [
+      70,
+      66,
+      1
+     ],
+     [
+      94,
+      50,
+      14
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      30,
+      14
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      40,
+      13
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      36,
+      12
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      54,
+      14
+     ],
+     [
+      8,
+      54,
+      14
+     ],
+     [
+      30,
+      58,
+      6
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      28,
+      18
+     ]
+    ],
+    "o4": [
+     [
+      0,
+      30,
+      7
+     ]
+    ],
+    "o5": [
+     [
+      0,
+      38,
+      7
+     ]
+    ],
+    "o2": [
+     [
+      0,
+      26,
+      4
+     ]
+    ],
+    "o3": [
+     [
+      0,
+      44,
+      5
+     ]
+    ],
+    "o6": [
+     [
+      0,
+      34,
+      10
+     ]
+    ],
+    "o8": [
+     [
+      0,
+      40,
+      11
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     34,
+     "b7"
+    ],
+    [
+     48,
+     "b8"
+    ],
+    [
+     52,
+     "b8"
+    ],
+    [
+     66,
+     "b7"
+    ],
+    [
+     70,
+     "b7"
+    ],
+    [
+     94,
+     "b7"
+    ],
+    [
+     98,
+     "b7"
+    ],
+    [
+     112,
+     "b9"
+    ],
+    [
+     316,
+     "b9"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      54,
+      14
+     ],
+     "to": [
+      58,
+      6
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      66,
+      1
+     ],
+     "to": [
+      58.6,
+      6.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      58,
+      6
+     ],
+     "to": [
+      66.6,
+      1.6
+     ],
+     "at": 52,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      50,
+      14
+     ],
+     "to": [
+      36.6,
+      12.6
+     ],
+     "at": 98,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "SHORT",
+     "at": 38,
+     "color": "#F5C518"
+    },
+    {
+     "text": "NEW ANGLE",
+     "at": 74,
+     "color": "#22D3EE"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 414,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE *KEEPER'S* LINE CHANGES.",
+   "size": 110,
+   "from": 567,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "CORNER → SHOT",
+   "bars": [
+    {
+     "label": "Direct corner",
+     "a": 22,
+     "max": 50,
+     "unit": "%"
+    },
+    {
+     "label": "Short corner",
+     "a": 31,
+     "max": 50,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 708,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "MOVE *FAST*.",
+   "size": 170,
+   "sub": "Wait and they reset",
+   "from": 868,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Short pass, quick return, cross from a new angle before they reset.",
+   "from": 987,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1150,
+   "seg": "S9"
+  }
+ ]
+}

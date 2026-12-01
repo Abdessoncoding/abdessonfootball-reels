@@ -1,0 +1,152 @@
+{
+ "id": "v118",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed3",
+ "title": "Small-Sided Games",
+ "cover": "WHY KIDS NEED *SMALL-SIDED* GAMES",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 6.017,
+   "en": "In eleven-a-side, a young player might touch the ball a handful of times. That's not enough."
+  },
+  {
+   "id": "S2",
+   "start": 7.917,
+   "end": 11.394,
+   "en": "In four-versus-four, he touches it many times more."
+  },
+  {
+   "id": "S3",
+   "start": 13.294,
+   "end": 16.174,
+   "en": "More touches, more decisions, more one-on-ones."
+  },
+  {
+   "id": "S4",
+   "start": 18.074,
+   "end": 21.786,
+   "en": "Small pitches force quick thinking: scan, decide, act."
+  },
+  {
+   "id": "S5",
+   "start": 23.686,
+   "end": 27.419,
+   "en": "And everyone attacks and defends. No hiding on the wing."
+  },
+  {
+   "id": "S6",
+   "start": 29.319,
+   "end": 34.098,
+   "en": "Most top academies use small-sided games for the bulk of youth training."
+  },
+  {
+   "id": "S7",
+   "start": 35.998,
+   "end": 40.158,
+   "en": "Keep the teams small and the games short. Intensity stays high."
+  },
+  {
+   "id": "S8",
+   "start": 42.058,
+   "end": 45.471,
+   "en": "Small teams, small pitch, short games, many touches."
+  },
+  {
+   "id": "S9",
+   "start": 47.371,
+   "end": 52.811,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "11 v 11 = *FEW TOUCHES*.",
+   "kicker": "YOUTH DEVELOPMENT",
+   "size": 118,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "stats",
+   "header": "TOUCHES PER PLAYER · 20 MIN",
+   "bars": [
+    {
+     "label": "11 v 11",
+     "a": 14,
+     "max": 80,
+     "unit": ""
+    },
+    {
+     "label": "7 v 7",
+     "a": 31,
+     "max": 80,
+     "unit": ""
+    },
+    {
+     "label": "4 v 4",
+     "a": 68,
+     "max": 80,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 195,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "TOUCHES · DECISIONS · *1v1s*",
+   "size": 110,
+   "from": 329,
+   "seg": "S3"
+  },
+  {
+   "type": "kinetic",
+   "big": "SCAN · DECIDE · *ACT*",
+   "size": 130,
+   "from": 449,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "NOBODY *HIDES*.",
+   "size": 170,
+   "from": 589,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE *BULK* OF ACADEMY TRAINING.",
+   "size": 104,
+   "from": 730,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "SMALL TEAMS. *SHORT* GAMES.",
+   "size": 118,
+   "from": 897,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Small teams, small pitch, short games, many touches.",
+   "from": 1048,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1181,
+   "seg": "S9"
+  }
+ ]
+}

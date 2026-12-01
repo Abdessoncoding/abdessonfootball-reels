@@ -1,0 +1,277 @@
+{
+ "id": "v88",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed3",
+ "title": "Cross or Cut Inside?",
+ "cover": "CROSS OR *CUT INSIDE*?",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.267,
+   "en": "Winger at the edge of the box. Two choices. How does he decide?"
+  },
+  {
+   "id": "S2",
+   "start": 6.076,
+   "end": 11.303,
+   "en": "Count the bodies in the box. Two attackers against four defenders? Don't cross."
+  },
+  {
+   "id": "S3",
+   "start": 13.111,
+   "end": 17.335,
+   "en": "Look at the full-back's feet. Is he blocking the inside or the line?"
+  },
+  {
+   "id": "S4",
+   "start": 19.144,
+   "end": 25.224,
+   "en": "Watch: full-back shows the line, only one runner in the box, so the winger cuts inside."
+  },
+  {
+   "id": "S5",
+   "start": 27.032,
+   "end": 30.147,
+   "en": "Shot from the half-space, curled to the far post."
+  },
+  {
+   "id": "S6",
+   "start": 31.956,
+   "end": 34.985,
+   "en": "Crosses into an outnumbered box are rarely won."
+  },
+  {
+   "id": "S7",
+   "start": 36.794,
+   "end": 41.444,
+   "en": "Good wingers decide before they receive. Bad ones decide too late."
+  },
+  {
+   "id": "S8",
+   "start": 43.253,
+   "end": 47.541,
+   "en": "Count the box, read the full-back, and choose before the ball arrives."
+  },
+  {
+   "id": "S9",
+   "start": 49.349,
+   "end": 55.6,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "TWO CHOICES. *HOW* TO DECIDE?",
+   "kicker": "DECISION MAKING",
+   "size": 110,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "COUNT *THE BOX*.",
+   "size": 150,
+   "from": 149,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "READ *HIS FEET*.",
+   "size": 150,
+   "from": 325,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "CUT *INSIDE*",
+   "view": [
+    0,
+    52
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      58,
+      26
+     ],
+     [
+      8,
+      58,
+      26
+     ],
+     [
+      32,
+      50,
+      22
+     ],
+     [
+      36,
+      50,
+      22
+     ],
+     [
+      60,
+      44,
+      18
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     8,
+     "b7"
+    ],
+    [
+     32,
+     "b7"
+    ],
+    [
+     36,
+     "b7"
+    ],
+    [
+     60,
+     "b7"
+    ],
+    [
+     64,
+     "b7"
+    ],
+    [
+     76,
+     31,
+     0
+    ],
+    [
+     280,
+     31,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      44,
+      18
+     ],
+     "to": [
+      31,
+      0
+     ],
+     "at": 64,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "1 v 4 IN THE BOX",
+     "at": 12,
+     "color": "#FF4D4F"
+    },
+    {
+     "text": "CURL",
+     "at": 68,
+     "color": "#F5C518"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "shake": [
+    76
+   ],
+   "bursts": [
+    {
+     "at": 76,
+     "pos": [
+      31,
+      0
+     ]
+    }
+   ],
+   "from": 476,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "FAR POST. *CURLED*.",
+   "size": 134,
+   "from": 673,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "CROSSES WON BY ATTACKERS",
+   "bars": [
+    {
+     "label": "Box outnumbered",
+     "a": 14,
+     "max": 50,
+     "unit": "%"
+    },
+    {
+     "label": "Box even or better",
+     "a": 34,
+     "max": 50,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 796,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "DECIDE *BEFORE* YOU RECEIVE.",
+   "size": 110,
+   "from": 917,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Count the box, read the full-back, choose before the ball arrives.",
+   "from": 1078,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1231,
+   "seg": "S9"
+  }
+ ]
+}

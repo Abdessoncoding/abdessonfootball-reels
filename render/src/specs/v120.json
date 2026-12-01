@@ -1,0 +1,233 @@
+{
+ "id": "v120",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed1",
+ "title": "Read a Formation in 10 Seconds",
+ "cover": "READ A FORMATION IN *10 SECONDS*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.67,
+   "en": "The graphic says four-three-three. The pitch says something else."
+  },
+  {
+   "id": "S2",
+   "start": 5.57,
+   "end": 9.303,
+   "en": "Count the back line first, when they're defending. Four or five?"
+  },
+  {
+   "id": "S3",
+   "start": 11.203,
+   "end": 15.043,
+   "en": "Then look at who stands in front of the defence. One six or two?"
+  },
+  {
+   "id": "S4",
+   "start": 16.943,
+   "end": 21.53,
+   "en": "Then watch the wide players when the opponent has the ball. Do they drop?"
+  },
+  {
+   "id": "S5",
+   "start": 23.43,
+   "end": 27.334,
+   "en": "Back line, pivot, wide players. Three looks, ten seconds."
+  },
+  {
+   "id": "S6",
+   "start": 29.234,
+   "end": 32.669,
+   "en": "Teams often defend in one shape and attack in another."
+  },
+  {
+   "id": "S7",
+   "start": 34.569,
+   "end": 38.131,
+   "en": "Always describe two shapes: with the ball and without it."
+  },
+  {
+   "id": "S8",
+   "start": 40.031,
+   "end": 43.893,
+   "en": "Count the line, find the pivot, watch the wingers. Two shapes."
+  },
+  {
+   "id": "S9",
+   "start": 45.793,
+   "end": 52.043,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "THE GRAPHIC *LIES*.",
+   "kicker": "ANALYSIS SKILL",
+   "size": 150,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "rank",
+   "rank": 1,
+   "big": "COUNT *THE BACK LINE*.",
+   "kicker": "10-SECOND READ",
+   "from": 136,
+   "seg": "S2"
+  },
+  {
+   "type": "rank",
+   "rank": 2,
+   "big": "FIND *THE PIVOT*.",
+   "kicker": "10-SECOND READ",
+   "from": 277,
+   "seg": "S3"
+  },
+  {
+   "type": "rank",
+   "rank": 3,
+   "big": "WATCH *THE WINGERS*.",
+   "kicker": "10-SECOND READ",
+   "from": 421,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "4-3-3 *OR* 4-5-1?",
+   "view": [
+    20,
+    72
+   ],
+   "blue": {
+    "f": "4-2-3-1",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "o7": [
+     [
+      0,
+      8,
+      58
+     ],
+     [
+      8,
+      8,
+      58
+     ],
+     [
+      30,
+      10,
+      34
+     ]
+    ],
+    "o11": [
+     [
+      0,
+      60,
+      58
+     ],
+     [
+      8,
+      60,
+      58
+     ],
+     [
+      30,
+      58,
+      34
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     248,
+     "b6"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      8,
+      58
+     ],
+     "to": [
+      10,
+      34
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      60,
+      58
+     ],
+     "to": [
+      58,
+      34
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    }
+   ],
+   "chips": [
+    {
+     "text": "WINGERS DROP → 4-5-1",
+     "at": 12,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 583,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONE SHAPE *ATTACKING*. ONE *DEFENDING*.",
+   "size": 100,
+   "from": 728,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "ALWAYS *TWO* SHAPES.",
+   "size": 140,
+   "from": 861,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Count the line, find the pivot, watch the wingers. Two shapes.",
+   "from": 998,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1142,
+   "seg": "S9"
+  }
+ ]
+}

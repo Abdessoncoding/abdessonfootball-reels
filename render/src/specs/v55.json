@@ -1,0 +1,366 @@
+{
+ "id": "v55",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed6",
+ "title": "The Inverted Full-Back",
+ "cover": "THE *INVERTED* FULL-BACK",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.225,
+   "en": "A full-back who plays in midfield? That's the inverted full-back."
+  },
+  {
+   "id": "S2",
+   "start": 6.125,
+   "end": 9.197,
+   "en": "In possession, he steps inside next to the six."
+  },
+  {
+   "id": "S3",
+   "start": 11.097,
+   "end": 14.489,
+   "en": "Now you have two in the middle, and a back three behind them."
+  },
+  {
+   "id": "S4",
+   "start": 16.389,
+   "end": 21.018,
+   "en": "Watch: our left-back moves inside, their winger has nobody to press."
+  },
+  {
+   "id": "S5",
+   "start": 22.918,
+   "end": 26.758,
+   "en": "The ball goes through the middle, and our winger stays high and wide."
+  },
+  {
+   "id": "S6",
+   "start": 28.658,
+   "end": 32.69,
+   "en": "If we lose the ball, he's already in the centre to stop the counter."
+  },
+  {
+   "id": "S7",
+   "start": 34.59,
+   "end": 38.665,
+   "en": "He needs to be calm on the ball, and comfortable with his back to play."
+  },
+  {
+   "id": "S8",
+   "start": 40.565,
+   "end": 44.917,
+   "en": "Step inside, protect the middle, and let the winger own the touchline."
+  },
+  {
+   "id": "S9",
+   "start": 46.817,
+   "end": 52.257,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "A FULL-BACK *IN MIDFIELD*?",
+   "kicker": "ROLE GUIDE",
+   "size": 112,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "HE STEPS *INSIDE*.",
+   "size": 140,
+   "from": 150,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "2 IN THE MIDDLE. *3* BEHIND.",
+   "size": 112,
+   "from": 274,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *INVERT*",
+   "view": [
+    48,
+    100
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b3": [
+     [
+      0,
+      7,
+      80
+     ],
+     [
+      8,
+      7,
+      80
+     ],
+     [
+      30,
+      22,
+      66
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b4"
+    ],
+    [
+     34,
+     "b4"
+    ],
+    [
+     48,
+     "b3"
+    ],
+    [
+     52,
+     "b3"
+    ],
+    [
+     66,
+     "b10"
+    ],
+    [
+     270,
+     "b10"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      7,
+      80
+     ],
+     "to": [
+      22,
+      66
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      24,
+      85
+     ],
+     "to": [
+      22.6,
+      66.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      22,
+      66
+     ],
+     "to": [
+      22.6,
+      63.6
+     ],
+     "at": 52,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "WINGER PRESSES NOBODY",
+     "at": 12,
+     "color": "#22D3EE"
+    }
+   ],
+   "pens": [
+    {
+     "id": "o2",
+     "at": 14
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 407,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "WINGER *HIGH & WIDE*",
+   "view": [
+    8,
+    73
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b11": [
+     [
+      0,
+      8,
+      47
+     ],
+     [
+      8,
+      8,
+      47
+     ],
+     [
+      30,
+      6,
+      30
+     ],
+     [
+      52,
+      6,
+      30
+     ],
+     [
+      76,
+      8,
+      18
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b10"
+    ],
+    [
+     34,
+     "b10"
+    ],
+    [
+     48,
+     "b11"
+    ],
+    [
+     52,
+     "b11"
+    ],
+    [
+     76,
+     "b11"
+    ],
+    [
+     280,
+     "b11"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      8,
+      47
+     ],
+     "to": [
+      6,
+      30
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      22,
+      63
+     ],
+     "to": [
+      6.6,
+      30.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "1 v 1 ON THE WING",
+     "at": 56,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 570,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "LOSE IT? HE'S *ALREADY* THERE.",
+   "size": 104,
+   "sub": "Counter stopped in the centre",
+   "from": 713,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "CALM. *BACK* TO PLAY.",
+   "size": 128,
+   "from": 862,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Step inside, protect the middle, let the winger own the touchline.",
+   "from": 1011,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1167,
+   "seg": "S9"
+  }
+ ]
+}

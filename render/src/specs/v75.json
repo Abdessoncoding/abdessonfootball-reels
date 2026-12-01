@@ -1,0 +1,341 @@
+{
+ "id": "v75",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed4",
+ "title": "Play Through the Thirds",
+ "cover": "PLAY THROUGH THE *THIRDS*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.883,
+   "en": "Every attack has three jobs. Build, progress, finish."
+  },
+  {
+   "id": "S2",
+   "start": 5.783,
+   "end": 9.581,
+   "en": "In the first third, safety. Don't lose it near your own goal."
+  },
+  {
+   "id": "S3",
+   "start": 11.481,
+   "end": 15.79,
+   "en": "In the middle third, progress. Break a line with every pass you can."
+  },
+  {
+   "id": "S4",
+   "start": 17.69,
+   "end": 21.381,
+   "en": "In the final third, risk. Try the pass that might fail."
+  },
+  {
+   "id": "S5",
+   "start": 23.281,
+   "end": 28.123,
+   "en": "Watch one attack: safe pass, line-breaking pass, and the risky through ball."
+  },
+  {
+   "id": "S6",
+   "start": 30.023,
+   "end": 34.013,
+   "en": "Good teams change their risk level as the ball moves up the pitch."
+  },
+  {
+   "id": "S7",
+   "start": 35.913,
+   "end": 40.073,
+   "en": "Taking risks in your own third is how most goals are conceded."
+  },
+  {
+   "id": "S8",
+   "start": 41.973,
+   "end": 45.834,
+   "en": "Safe, then progress, then risk. Match the pass to the third."
+  },
+  {
+   "id": "S9",
+   "start": 47.734,
+   "end": 53.985,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "BUILD · *PROGRESS* · FINISH",
+   "kicker": "GAME MODEL",
+   "size": 104,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "THIRD 1: *SAFETY*.",
+   "size": 136,
+   "from": 142,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "THIRD 2: *BREAK LINES*.",
+   "size": 124,
+   "from": 284,
+   "seg": "S3"
+  },
+  {
+   "type": "kinetic",
+   "big": "THIRD 3: *RISK*.",
+   "size": 150,
+   "from": 439,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "ONE ATTACK, *THREE* THIRDS",
+   "view": [
+    0,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      34,
+      43
+     ],
+     [
+      44,
+      34,
+      43
+     ],
+     [
+      66,
+      36,
+      12
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b4"
+    ],
+    [
+     8,
+     "b4"
+    ],
+    [
+     22,
+     "b6"
+    ],
+    [
+     26,
+     "b6"
+    ],
+    [
+     40,
+     "b10"
+    ],
+    [
+     70,
+     "b10"
+    ],
+    [
+     84,
+     "b9"
+    ],
+    [
+     88,
+     "b9"
+    ],
+    [
+     100,
+     34,
+     0
+    ],
+    [
+     304,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      24,
+      85
+     ],
+     "to": [
+      34.6,
+      72.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      72
+     ],
+     "to": [
+      22.6,
+      63.6
+     ],
+     "at": 26,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      36,
+      12
+     ],
+     "at": 44,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      22,
+      63
+     ],
+     "to": [
+      36.6,
+      12.6
+     ],
+     "at": 70,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      36,
+      12
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 88,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "zones": [
+    {
+     "x": 0,
+     "y": 70,
+     "w": 68,
+     "h": 35,
+     "label": "SAFE",
+     "at": 8,
+     "color": "#22D3EE",
+     "fill": 0.08
+    },
+    {
+     "x": 0,
+     "y": 35,
+     "w": 68,
+     "h": 35,
+     "label": "PROGRESS",
+     "at": 26,
+     "color": "#F5C518",
+     "fill": 0.08
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "w": 68,
+     "h": 35,
+     "label": "RISK",
+     "at": 70,
+     "color": "#FF4D4F",
+     "fill": 0.08
+    }
+   ],
+   "shake": [
+    100
+   ],
+   "bursts": [
+    {
+     "at": 100,
+     "pos": [
+      34,
+      0
+     ]
+    }
+   ],
+   "from": 579,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "RISK LEVEL BY THIRD · GOOD TEAMS",
+   "bars": [
+    {
+     "label": "Defensive third",
+     "a": 10,
+     "max": 100,
+     "unit": "%"
+    },
+    {
+     "label": "Middle third",
+     "a": 35,
+     "max": 100,
+     "unit": "%"
+    },
+    {
+     "label": "Final third",
+     "a": 70,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 748,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "RISK AT HOME = *GOALS* CONCEDED.",
+   "size": 100,
+   "from": 895,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Safe, then progress, then risk. Match the pass to the third.",
+   "from": 1046,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1190,
+   "seg": "S9"
+  }
+ ]
+}

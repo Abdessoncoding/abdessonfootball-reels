@@ -1,0 +1,358 @@
+{
+ "id": "v58",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed3",
+ "title": "The Cutback Zone",
+ "cover": "THE *CUTBACK* ZONE",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.862,
+   "en": "The best chance in football isn't a cross. It's a cutback."
+  },
+  {
+   "id": "S2",
+   "start": 5.762,
+   "end": 10.114,
+   "en": "When the winger reaches the byline, defenders sprint back towards goal."
+  },
+  {
+   "id": "S3",
+   "start": 12.014,
+   "end": 15.662,
+   "en": "That leaves a gap at the penalty spot. The cutback zone."
+  },
+  {
+   "id": "S4",
+   "start": 17.562,
+   "end": 22.981,
+   "en": "Watch: byline, defenders drop, and the pass goes back to the arriving midfielder."
+  },
+  {
+   "id": "S5",
+   "start": 24.881,
+   "end": 28.337,
+   "en": "He shoots facing the goal, with nobody in front of him."
+  },
+  {
+   "id": "S6",
+   "start": 30.237,
+   "end": 33.714,
+   "en": "Cutbacks produce some of the highest quality chances in the game."
+  },
+  {
+   "id": "S7",
+   "start": 35.614,
+   "end": 38.985,
+   "en": "Your eight must arrive late. Early runners get marked."
+  },
+  {
+   "id": "S8",
+   "start": 40.885,
+   "end": 45.066,
+   "en": "Reach the byline, look back, and find the late runner at the spot."
+  },
+  {
+   "id": "S9",
+   "start": 46.966,
+   "end": 53.281,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "NOT A CROSS. *A CUTBACK*.",
+   "kicker": "CHANCE CREATION",
+   "size": 110,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "DEFENDERS *SPRINT BACK*.",
+   "size": 124,
+   "from": 141,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "GAP AT *THE SPOT*.",
+   "size": 140,
+   "from": 297,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *CUTBACK*",
+   "view": [
+    0,
+    73
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {
+    "b11": [
+     [
+      0,
+      8,
+      47
+     ],
+     [
+      8,
+      8,
+      47
+     ],
+     [
+      32,
+      8,
+      6
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      63
+     ],
+     [
+      36,
+      46,
+      63
+     ],
+     [
+      58,
+      34,
+      15
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      43
+     ],
+     [
+      36,
+      34,
+      43
+     ],
+     [
+      58,
+      32,
+      4
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b11"
+    ],
+    [
+     8,
+     "b11"
+    ],
+    [
+     32,
+     "b11"
+    ],
+    [
+     62,
+     "b11"
+    ],
+    [
+     76,
+     "b8"
+    ],
+    [
+     80,
+     "b8"
+    ],
+    [
+     92,
+     34,
+     0
+    ],
+    [
+     296,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      46,
+      63
+     ],
+     "to": [
+      34,
+      15
+     ],
+     "at": 36,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      32,
+      4
+     ],
+     "at": 36,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      8,
+      6
+     ],
+     "to": [
+      34.6,
+      15.6
+     ],
+     "at": 62,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      15
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 80,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "BYLINE",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "LATE RUNNER",
+     "at": 66,
+     "color": "#F5C518"
+    }
+   ],
+   "zones": [
+    {
+     "x": 24,
+     "y": 10,
+     "w": 20,
+     "h": 8,
+     "label": "CUTBACK ZONE",
+     "at": 8,
+     "color": "#F5C518",
+     "fill": 0.18
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "shake": [
+    92
+   ],
+   "bursts": [
+    {
+     "at": 92,
+     "pos": [
+      34,
+      0
+     ]
+    }
+   ],
+   "from": 436,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "SHOT *FACING* GOAL.",
+   "size": 136,
+   "sub": "Nobody in front of him",
+   "from": 619,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "xG PER CHANCE",
+   "bars": [
+    {
+     "label": "Cross",
+     "a": 0.04,
+     "max": 0.3,
+     "unit": ""
+    },
+    {
+     "label": "Cutback",
+     "a": 0.16,
+     "max": 0.3,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 753,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "ARRIVE *LATE*.",
+   "size": 160,
+   "sub": "Early runners get marked",
+   "from": 887,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Reach the byline, look back, find the late runner at the spot.",
+   "from": 1019,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1171,
+   "seg": "S9"
+  }
+ ]
+}

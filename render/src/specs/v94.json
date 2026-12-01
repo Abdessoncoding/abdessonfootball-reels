@@ -1,0 +1,315 @@
+{
+ "id": "v94",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed3",
+ "title": "Possession Is Not Dominance",
+ "cover": "POSSESSION *≠* DOMINANCE",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.03,
+   "en": "Seventy percent possession, and you lost. How?"
+  },
+  {
+   "id": "S2",
+   "start": 4.93,
+   "end": 8.407,
+   "en": "Possession in your own half is safe, but it hurts nobody."
+  },
+  {
+   "id": "S3",
+   "start": 10.307,
+   "end": 13.401,
+   "en": "The opponent let you have the ball where it doesn't matter."
+  },
+  {
+   "id": "S4",
+   "start": 15.301,
+   "end": 18.991,
+   "en": "Then they won it in midfield and countered into open space."
+  },
+  {
+   "id": "S5",
+   "start": 20.891,
+   "end": 24.433,
+   "en": "What matters is what you do with the ball, and where you lose it."
+  },
+  {
+   "id": "S6",
+   "start": 26.333,
+   "end": 29.959,
+   "en": "Count dangerous possessions: the ones that reach the box."
+  },
+  {
+   "id": "S7",
+   "start": 31.859,
+   "end": 36.467,
+   "en": "If most of your possession never reaches the final third, change the plan."
+  },
+  {
+   "id": "S8",
+   "start": 38.367,
+   "end": 41.717,
+   "en": "Don't count passes. Count entries into the box."
+  },
+  {
+   "id": "S9",
+   "start": 43.617,
+   "end": 49.867,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "70% BALL. *LOST*.",
+   "kicker": "MATCH ANALYSIS",
+   "size": 140,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "SAFE ≠ *DANGEROUS*.",
+   "size": 136,
+   "from": 120,
+   "seg": "S2"
+  },
+  {
+   "type": "heatmap",
+   "header": "WHERE THE BALL *WAS*",
+   "maps": [
+    {
+     "label": "TEAM A TOUCHES",
+     "dir": true,
+     "color": "#F5C518",
+     "blobs": [
+      [
+       34,
+       70,
+       26,
+       16
+      ],
+      [
+       34,
+       56,
+       18,
+       8,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "from": 255,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "WON IN MIDFIELD, *COUNTER*",
+   "view": [
+    28,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "o9": [
+     [
+      0,
+      28,
+      56
+     ],
+     [
+      44,
+      28,
+      56
+     ],
+     [
+      68,
+      34,
+      90
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     8,
+     "b6"
+    ],
+    [
+     22,
+     "o6"
+    ],
+    [
+     26,
+     "o6"
+    ],
+    [
+     40,
+     "o9"
+    ],
+    [
+     44,
+     "o9"
+    ],
+    [
+     68,
+     "o9"
+    ],
+    [
+     72,
+     "o9"
+    ],
+    [
+     84,
+     34,
+     105
+    ],
+    [
+     288,
+     34,
+     105
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      56.400000000000006
+     ],
+     "to": [
+      42.6,
+      38.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      42,
+      38
+     ],
+     "to": [
+      28.6,
+      56.6
+     ],
+     "at": 26,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      90
+     ],
+     "to": [
+      34,
+      105
+     ],
+     "at": 72,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "LOST HERE",
+     "at": 12,
+     "color": "#FF4D4F"
+    },
+    {
+     "text": "OPEN SPACE",
+     "at": 48,
+     "color": "#22D3EE"
+    }
+   ],
+   "shake": [
+    84
+   ],
+   "bursts": [
+    {
+     "at": 84,
+     "pos": [
+      34,
+      105
+     ]
+    }
+   ],
+   "from": 380,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "WHERE DO YOU *LOSE* IT?",
+   "size": 124,
+   "from": 519,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "THAT MATCH",
+   "bars": [
+    {
+     "label": "Possession",
+     "a": 70,
+     "max": 100,
+     "unit": "%"
+    },
+    {
+     "label": "Box entries · Team A",
+     "a": 9,
+     "max": 30,
+     "unit": ""
+    },
+    {
+     "label": "Box entries · Team B",
+     "a": 14,
+     "max": 30,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 655,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "MOST BALL *NEVER* ARRIVES?",
+   "size": 114,
+   "sub": "Change the plan",
+   "from": 793,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Don't count passes. Count entries into the box.",
+   "from": 956,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1087,
+   "seg": "S9"
+  }
+ ]
+}

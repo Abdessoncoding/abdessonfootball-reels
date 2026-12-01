@@ -1,0 +1,381 @@
+{
+ "id": "v52",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed3",
+ "title": "Press the Back Pass",
+ "cover": "PRESS THE *BACK PASS*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.777,
+   "en": "One pass tells your whole team to press. The back pass."
+  },
+  {
+   "id": "S2",
+   "start": 5.677,
+   "end": 9.495,
+   "en": "When the ball goes backwards, their team is facing its own goal."
+  },
+  {
+   "id": "S3",
+   "start": 11.395,
+   "end": 14.937,
+   "en": "Every player steps up five metres while the ball travels."
+  },
+  {
+   "id": "S4",
+   "start": 16.837,
+   "end": 21.445,
+   "en": "Here: their six plays back to the centre-back, and our nine curves his run."
+  },
+  {
+   "id": "S5",
+   "start": 23.345,
+   "end": 28.187,
+   "en": "The curve cuts the pass to the other centre-back. Only the long ball is left."
+  },
+  {
+   "id": "S6",
+   "start": 30.087,
+   "end": 34.311,
+   "en": "Most turnovers in the opponent's half come right after a back pass."
+  },
+  {
+   "id": "S7",
+   "start": 36.211,
+   "end": 40.094,
+   "en": "Don't jump alone. One presser without cover is just running."
+  },
+  {
+   "id": "S8",
+   "start": 41.994,
+   "end": 46.623,
+   "en": "Back pass? Whole team steps up. Curve the run, and win the long ball."
+  },
+  {
+   "id": "S9",
+   "start": 48.523,
+   "end": 53.963,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "ONE PASS. *EVERYONE* PRESSES.",
+   "kicker": "PRESSING TRIGGER",
+   "size": 112,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "THEY FACE *THEIR OWN* GOAL.",
+   "size": 120,
+   "from": 139,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "STEP UP *5 METRES*.",
+   "size": 130,
+   "sub": "While the ball travels",
+   "from": 282,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *CURVED* RUN",
+   "view": [
+    5,
+    57
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      34,
+      43
+     ],
+     [
+      26,
+      34,
+      43
+     ],
+     [
+      48,
+      38,
+      22
+     ],
+     [
+      52,
+      38,
+      22
+     ],
+     [
+      70,
+      42.6,
+      19.7
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o6"
+    ],
+    [
+     8,
+     "o6"
+    ],
+    [
+     22,
+     "o4"
+    ],
+    [
+     274,
+     "o4"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      42,
+      38
+     ],
+     "to": [
+      44.6,
+      19.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      38,
+      22
+     ],
+     "at": 26,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    }
+   ],
+   "chips": [
+    {
+     "text": "BACK PASS = TRIGGER",
+     "at": 12,
+     "color": "#F5C518"
+    },
+    {
+     "text": "CURVE CUTS THE SWITCH",
+     "at": 30,
+     "color": "#22D3EE"
+    }
+   ],
+   "pens": [
+    {
+     "id": "o5",
+     "at": 32
+    }
+   ],
+   "lanes": [
+    {
+     "a": "o4",
+     "b": "o5",
+     "blocked": true,
+     "at": 26
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 418,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "ONLY THE *LONG BALL*",
+   "view": [
+    36,
+    88
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b10": [
+     [
+      0,
+      22,
+      63
+     ],
+     [
+      8,
+      22,
+      63
+     ],
+     [
+      26,
+      23.9,
+      20.6
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      63
+     ],
+     [
+      8,
+      46,
+      63
+     ],
+     [
+      26,
+      42.3,
+      39.6
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o4"
+    ],
+    [
+     30,
+     "o4"
+    ],
+    [
+     42,
+     40,
+     60
+    ],
+    [
+     260,
+     40,
+     60
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      44,
+      19
+     ],
+     "to": [
+      40,
+      60
+     ],
+     "at": 30,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "FORCED LONG",
+     "at": 34,
+     "color": "#22D3EE"
+    }
+   ],
+   "shake": [
+    56
+   ],
+   "bursts": [
+    {
+     "at": 56,
+     "pos": [
+      40,
+      60
+     ]
+    }
+   ],
+   "from": 581,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "TURNOVERS IN THEIR HALF",
+   "bars": [
+    {
+     "label": "After a forward pass",
+     "a": 22,
+     "max": 100,
+     "unit": "%"
+    },
+    {
+     "label": "After a back pass",
+     "a": 54,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 749,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONE PRESSER = *JUST RUNNING*.",
+   "size": 104,
+   "sub": "Jump together or don't jump",
+   "from": 902,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Back pass? The whole team steps up. Curve the run and win the long ball.",
+   "from": 1047,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1210,
+   "seg": "S9"
+  }
+ ]
+}

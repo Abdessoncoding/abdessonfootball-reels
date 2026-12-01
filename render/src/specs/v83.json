@@ -1,0 +1,408 @@
+{
+ "id": "v83",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed2",
+ "title": "The Free-Kick Screen",
+ "cover": "THE FREE-KICK *SCREEN*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.161,
+   "en": "Wide free kick. Everyone expects a cross to the back post."
+  },
+  {
+   "id": "S2",
+   "start": 6.061,
+   "end": 10.306,
+   "en": "Line up five players in a wall of your own, on the edge of the box."
+  },
+  {
+   "id": "S3",
+   "start": 12.206,
+   "end": 14.915,
+   "en": "On the signal, they split in five directions."
+  },
+  {
+   "id": "S4",
+   "start": 16.815,
+   "end": 22.362,
+   "en": "Watch: the line breaks, two runners screen their markers, and the near-post runner is free."
+  },
+  {
+   "id": "S5",
+   "start": 24.262,
+   "end": 26.566,
+   "en": "One flick, and the ball is in the net."
+  },
+  {
+   "id": "S6",
+   "start": 28.466,
+   "end": 32.925,
+   "en": "Moving blocks are the most effective way to lose a marker at set pieces."
+  },
+  {
+   "id": "S7",
+   "start": 34.825,
+   "end": 38.771,
+   "en": "Rehearse the timing. Everyone moves on the kicker's arm signal."
+  },
+  {
+   "id": "S8",
+   "start": 40.671,
+   "end": 43.978,
+   "en": "Line up, split on the signal, and screen for the free runner."
+  },
+  {
+   "id": "S9",
+   "start": 45.878,
+   "end": 52.193,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "EVERYONE EXPECTS *THE BACK POST*.",
+   "kicker": "SET PIECES",
+   "size": 104,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "5 IN *A LINE*.",
+   "size": 150,
+   "from": 149,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "SPLIT *5 WAYS*.",
+   "size": 150,
+   "from": 302,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *SPLIT*",
+   "view": [
+    0,
+    52
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "5-4-1",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      62,
+      18
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      32,
+      20
+     ],
+     [
+      8,
+      32,
+      20
+     ],
+     [
+      30,
+      40,
+      6
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      35,
+      20
+     ],
+     [
+      8,
+      35,
+      20
+     ],
+     [
+      30,
+      26,
+      6
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      38,
+      20
+     ],
+     [
+      8,
+      38,
+      20
+     ],
+     [
+      30,
+      32,
+      10
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      41,
+      20
+     ],
+     [
+      8,
+      41,
+      20
+     ],
+     [
+      30,
+      46,
+      12
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      29,
+      20
+     ],
+     [
+      8,
+      29,
+      20
+     ],
+     [
+      30,
+      22,
+      13
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     34,
+     "b7"
+    ],
+    [
+     48,
+     "b5"
+    ],
+    [
+     52,
+     "b5"
+    ],
+    [
+     64,
+     37,
+     0
+    ],
+    [
+     268,
+     37,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      32,
+      20
+     ],
+     "to": [
+      40,
+      6
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      35,
+      20
+     ],
+     "to": [
+      26,
+      6
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      38,
+      20
+     ],
+     "to": [
+      32,
+      10
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      41,
+      20
+     ],
+     "to": [
+      46,
+      12
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      29,
+      20
+     ],
+     "to": [
+      22,
+      13
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      62,
+      18
+     ],
+     "to": [
+      40.6,
+      6.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      40,
+      6
+     ],
+     "to": [
+      37,
+      0
+     ],
+     "at": 52,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "SIGNAL",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "FREE AT NEAR POST",
+     "at": 38,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "shake": [
+    64
+   ],
+   "bursts": [
+    {
+     "at": 64,
+     "pos": [
+      37,
+      0
+     ]
+    }
+   ],
+   "from": 417,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONE *FLICK*.",
+   "size": 180,
+   "from": 604,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "MOVING BLOCKS *LOSE* MARKERS.",
+   "size": 110,
+   "from": 709,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "MOVE ON *THE ARM*.",
+   "size": 140,
+   "from": 868,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Line up, split on the signal, screen for the free runner.",
+   "from": 1014,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1144,
+   "seg": "S9"
+  }
+ ]
+}

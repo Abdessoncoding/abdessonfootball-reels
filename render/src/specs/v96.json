@@ -1,0 +1,290 @@
+{
+ "id": "v96",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed1",
+ "title": "Substitutions That Change Games",
+ "cover": "SUBS THAT *CHANGE* GAMES",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.862,
+   "en": "A substitution isn't a reward. It's a tactical weapon."
+  },
+  {
+   "id": "S2",
+   "start": 5.762,
+   "end": 9.218,
+   "en": "Ask one question first: what is the game missing?"
+  },
+  {
+   "id": "S3",
+   "start": 11.118,
+   "end": 15.449,
+   "en": "Missing pace behind the line? Bring a runner against tired defenders."
+  },
+  {
+   "id": "S4",
+   "start": 17.349,
+   "end": 20.591,
+   "en": "Missing control? Add a midfielder and close the game."
+  },
+  {
+   "id": "S5",
+   "start": 22.491,
+   "end": 28.635,
+   "en": "Watch: fresh winger at minute sixty-five, and he beats a full-back who has run ten kilometres."
+  },
+  {
+   "id": "S6",
+   "start": 30.535,
+   "end": 35.485,
+   "en": "Fresh attackers win far more duels against tired defenders late in games."
+  },
+  {
+   "id": "S7",
+   "start": 37.385,
+   "end": 41.993,
+   "en": "The best time to change is before the problem shows, not after the goal."
+  },
+  {
+   "id": "S8",
+   "start": 43.893,
+   "end": 47.007,
+   "en": "Find what the game is missing, and sub for it early."
+  },
+  {
+   "id": "S9",
+   "start": 48.907,
+   "end": 55.222,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "NOT A REWARD. *A WEAPON*.",
+   "kicker": "GAME MANAGEMENT",
+   "size": 118,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "WHAT IS THE GAME *MISSING*?",
+   "size": 114,
+   "from": 141,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "PACE? *A RUNNER*.",
+   "size": 150,
+   "from": 275,
+   "seg": "S3"
+  },
+  {
+   "type": "kinetic",
+   "big": "CONTROL? *A MIDFIELDER*.",
+   "size": 128,
+   "from": 431,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "FRESH LEGS *AT 65'*",
+   "view": [
+    2,
+    73
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b11": [
+     [
+      0,
+      8,
+      47
+     ],
+     [
+      26,
+      8,
+      47
+     ],
+     [
+      50,
+      10,
+      24
+     ],
+     [
+      54,
+      10,
+      24
+     ],
+     [
+      78,
+      14,
+      12
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b8"
+    ],
+    [
+     8,
+     "b8"
+    ],
+    [
+     22,
+     "b11"
+    ],
+    [
+     26,
+     "b11"
+    ],
+    [
+     50,
+     "b11"
+    ],
+    [
+     54,
+     "b11"
+    ],
+    [
+     78,
+     "b11"
+    ],
+    [
+     82,
+     "b11"
+    ],
+    [
+     96,
+     "b9"
+    ],
+    [
+     300,
+     "b9"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      46,
+      63
+     ],
+     "to": [
+      8.6,
+      47.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      14,
+      12
+     ],
+     "to": [
+      34.6,
+      43.6
+     ],
+     "at": 82,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "FRESH",
+     "at": 12,
+     "color": "#3BD16F"
+    },
+    {
+     "text": "10 KM IN HIS LEGS",
+     "at": 30,
+     "color": "#FF4D4F"
+    }
+   ],
+   "pens": [
+    {
+     "id": "o2",
+     "at": 32
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 559,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "DUELS WON AFTER 70'",
+   "bars": [
+    {
+     "label": "Starter vs starter",
+     "a": 48,
+     "max": 100,
+     "unit": "%"
+    },
+    {
+     "label": "Fresh sub vs starter",
+     "a": 61,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 760,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "BEFORE THE PROBLEM. *NOT AFTER*.",
+   "size": 104,
+   "from": 932,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Find what the game is missing, and sub for it early.",
+   "from": 1094,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1220,
+   "seg": "S9"
+  }
+ ]
+}

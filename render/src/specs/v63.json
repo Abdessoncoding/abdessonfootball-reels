@@ -1,0 +1,285 @@
+{
+ "id": "v63",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed4",
+ "title": "The Bounce Pass",
+ "cover": "THE *BOUNCE* PASS",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.862,
+   "en": "When they press high, one small pass beats them. The bounce."
+  },
+  {
+   "id": "S2",
+   "start": 5.762,
+   "end": 9.133,
+   "en": "Pass forward into a midfielder, and he plays straight back."
+  },
+  {
+   "id": "S3",
+   "start": 11.033,
+   "end": 15.769,
+   "en": "The presser runs towards the first ball. The second pass goes behind him."
+  },
+  {
+   "id": "S4",
+   "start": 17.669,
+   "end": 22.511,
+   "en": "Watch: centre-back to eight, back to the six, and the six is facing forward."
+  },
+  {
+   "id": "S5",
+   "start": 24.411,
+   "end": 26.63,
+   "en": "The press is broken with two touches."
+  },
+  {
+   "id": "S6",
+   "start": 28.53,
+   "end": 32.157,
+   "en": "One-touch layoffs are the fastest way to escape pressure."
+  },
+  {
+   "id": "S7",
+   "start": 34.057,
+   "end": 37.47,
+   "en": "The midfielder must not turn. One touch, straight back."
+  },
+  {
+   "id": "S8",
+   "start": 39.37,
+   "end": 43.125,
+   "en": "Forward, back, then through. Two touches, and the press is gone."
+  },
+  {
+   "id": "S9",
+   "start": 45.025,
+   "end": 50.465,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "ONE SMALL PASS *BEATS* THE PRESS.",
+   "kicker": "BUILD-UP",
+   "size": 104,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "FORWARD. *STRAIGHT* BACK.",
+   "size": 128,
+   "from": 141,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE PRESSER *RUNS PAST*.",
+   "size": 120,
+   "from": 273,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *BOUNCE*",
+   "view": [
+    44,
+    96
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "o6": [
+     [
+      0,
+      42,
+      55.599999999999994
+     ],
+     [
+      26,
+      42,
+      55.599999999999994
+     ],
+     [
+      44,
+      45.2,
+      61.6
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b5"
+    ],
+    [
+     8,
+     "b5"
+    ],
+    [
+     22,
+     "b8"
+    ],
+    [
+     48,
+     "b8"
+    ],
+    [
+     62,
+     "b6"
+    ],
+    [
+     66,
+     "b6"
+    ],
+    [
+     80,
+     "b10"
+    ],
+    [
+     284,
+     "b10"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      44,
+      85
+     ],
+     "to": [
+      46.6,
+      63.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      46,
+      63
+     ],
+     "to": [
+      34.6,
+      72.6
+     ],
+     "at": 48,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      72
+     ],
+     "to": [
+      22.6,
+      63.6
+     ],
+     "at": 66,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "LAYOFF",
+     "at": 52,
+     "color": "#F5C518"
+    },
+    {
+     "text": "FACING FORWARD",
+     "at": 70,
+     "color": "#3BD16F"
+    }
+   ],
+   "pens": [
+    {
+     "id": "b6",
+     "at": 54
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 439,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "2 TOUCHES. *PRESS* GONE.",
+   "size": 128,
+   "from": 607,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "TIME ON THE BALL UNDER PRESSURE",
+   "bars": [
+    {
+     "label": "Turn with the ball",
+     "a": 2.1,
+     "max": 3,
+     "unit": "s"
+    },
+    {
+     "label": "One-touch layoff",
+     "a": 0.6,
+     "max": 3,
+     "unit": "s",
+     "hl": true
+    }
+   ],
+   "from": 710,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "DON'T TURN. *1 TOUCH*.",
+   "size": 130,
+   "from": 848,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Forward, back, then through. Two touches and the press is gone.",
+   "from": 981,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1123,
+   "seg": "S9"
+  }
+ ]
+}

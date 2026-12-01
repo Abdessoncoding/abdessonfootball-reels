@@ -1,0 +1,285 @@
+{
+ "id": "v103",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed6",
+ "title": "The Recovery Run",
+ "cover": "THE *RECOVERY* RUN",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.094,
+   "en": "Ball lost. Five seconds later, where are you?"
+  },
+  {
+   "id": "S2",
+   "start": 4.994,
+   "end": 10.221,
+   "en": "The recovery run is a sprint back to the most dangerous space, not to your position."
+  },
+  {
+   "id": "S3",
+   "start": 12.121,
+   "end": 15.662,
+   "en": "The most dangerous space is between the ball and your goal."
+  },
+  {
+   "id": "S4",
+   "start": 17.562,
+   "end": 23.322,
+   "en": "Watch: our eight loses it, sprints on the inside line, and blocks the pass to the striker."
+  },
+  {
+   "id": "S5",
+   "start": 25.222,
+   "end": 27.931,
+   "en": "He doesn't tackle. He just closes the lane."
+  },
+  {
+   "id": "S6",
+   "start": 29.831,
+   "end": 33.458,
+   "en": "Most counter-attack goals come when midfielders jog back."
+  },
+  {
+   "id": "S7",
+   "start": 35.358,
+   "end": 39.689,
+   "en": "Run on the inside line, towards your own goal, not towards the ball."
+  },
+  {
+   "id": "S8",
+   "start": 41.589,
+   "end": 45.023,
+   "en": "Sprint back inside, close the lane, and the counter dies."
+  },
+  {
+   "id": "S9",
+   "start": 46.923,
+   "end": 52.363,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "BALL LOST. *5 SECONDS* LATER?",
+   "kicker": "DEFENDING",
+   "size": 114,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "NOT YOUR POSITION. *THE DANGER*.",
+   "size": 106,
+   "from": 122,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "BETWEEN BALL *AND GOAL*.",
+   "size": 124,
+   "from": 300,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *INSIDE LINE*",
+   "view": [
+    34,
+    86
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "o8": [
+     [
+      0,
+      40,
+      48
+     ],
+     [
+      8,
+      40,
+      48
+     ],
+     [
+      32,
+      36,
+      62
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      44,
+      46
+     ],
+     [
+      8,
+      44,
+      46
+     ],
+     [
+      30,
+      34,
+      74
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o8"
+    ],
+    [
+     8,
+     "o8"
+    ],
+    [
+     32,
+     "o8"
+    ],
+    [
+     44,
+     "o8"
+    ],
+    [
+     58,
+     "b8"
+    ],
+    [
+     262,
+     "b8"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      44,
+      46
+     ],
+     "to": [
+      34,
+      74
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      36,
+      62
+     ],
+     "to": [
+      34.6,
+      74.6
+     ],
+     "at": 44,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "SPRINT BACK",
+     "at": 12,
+     "color": "#F5C518"
+    },
+    {
+     "text": "LANE CLOSED",
+     "at": 48,
+     "color": "#3BD16F"
+    }
+   ],
+   "lanes": [
+    {
+     "a": "o8",
+     "b": "o9",
+     "blocked": true,
+     "at": 36
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 436,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "NO TACKLE. *CLOSE THE LANE*.",
+   "size": 110,
+   "from": 628,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "COUNTERS CONCEDED",
+   "bars": [
+    {
+     "label": "Midfield jogs back",
+     "a": 7,
+     "max": 10,
+     "unit": ""
+    },
+    {
+     "label": "Midfield sprints back",
+     "a": 3,
+     "max": 10,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 743,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "INSIDE LINE. *TO YOUR GOAL*.",
+   "size": 110,
+   "from": 881,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Sprint back inside, close the lane, and the counter dies.",
+   "from": 1037,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1170,
+   "seg": "S9"
+  }
+ ]
+}

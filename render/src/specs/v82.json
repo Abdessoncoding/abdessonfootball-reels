@@ -1,0 +1,355 @@
+{
+ "id": "v82",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed3",
+ "title": "When the Line Must Drop",
+ "cover": "WHEN TO *DROP* THE LINE",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 5.462,
+   "en": "A high line is brave. A high line with no pressure on the ball is suicide."
+  },
+  {
+   "id": "S2",
+   "start": 7.362,
+   "end": 11.159,
+   "en": "The rule is simple: is the passer under pressure, or free?"
+  },
+  {
+   "id": "S3",
+   "start": 13.059,
+   "end": 16.771,
+   "en": "If he's pressed, hold the line. He can't play the perfect ball."
+  },
+  {
+   "id": "S4",
+   "start": 18.671,
+   "end": 22.149,
+   "en": "If he's free with his head up, drop. He can see the run."
+  },
+  {
+   "id": "S5",
+   "start": 24.049,
+   "end": 29.489,
+   "en": "Watch: free passer, our line drops five metres, the through ball runs to the keeper."
+  },
+  {
+   "id": "S6",
+   "start": 31.389,
+   "end": 35.847,
+   "en": "Most goals behind high lines come from passers with no pressure."
+  },
+  {
+   "id": "S7",
+   "start": 37.747,
+   "end": 41.033,
+   "en": "Talk to your midfield. Their pressure decides your line."
+  },
+  {
+   "id": "S8",
+   "start": 42.933,
+   "end": 45.77,
+   "en": "Pressure on the ball? Hold. Free passer? Drop."
+  },
+  {
+   "id": "S9",
+   "start": 47.67,
+   "end": 53.11,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "HIGH LINE + NO PRESSURE = *DANGER*.",
+   "kicker": "DEFENDING",
+   "size": 100,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "PRESSED? OR *FREE*?",
+   "size": 140,
+   "from": 181,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "PRESSED = *HOLD*.",
+   "size": 150,
+   "from": 323,
+   "seg": "S3"
+  },
+  {
+   "type": "kinetic",
+   "big": "FREE = *DROP*.",
+   "size": 170,
+   "from": 464,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "DROP, *THEN* DEFEND",
+   "view": [
+    46,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "b1": [
+     [
+      0,
+      34,
+      97
+     ]
+    ],
+    "b2": [
+     [
+      0,
+      61,
+      67.6
+     ],
+     [
+      8,
+      61,
+      67.6
+     ],
+     [
+      30,
+      60,
+      84
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      44,
+      74.6
+     ],
+     [
+      8,
+      44,
+      74.6
+     ],
+     [
+      30,
+      44,
+      86
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      24,
+      74.6
+     ],
+     [
+      8,
+      24,
+      74.6
+     ],
+     [
+      30,
+      24,
+      86
+     ]
+    ],
+    "b3": [
+     [
+      0,
+      7,
+      67.6
+     ],
+     [
+      8,
+      7,
+      67.6
+     ],
+     [
+      30,
+      8,
+      84
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o6"
+    ],
+    [
+     34,
+     "o6"
+    ],
+    [
+     48,
+     "b1"
+    ],
+    [
+     262,
+     "b1"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      61,
+      67.6
+     ],
+     "to": [
+      60,
+      84
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      44,
+      74.6
+     ],
+     "to": [
+      44,
+      86
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      24,
+      74.6
+     ],
+     "to": [
+      24,
+      86
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      7,
+      67.6
+     ],
+     "to": [
+      8,
+      84
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      42,
+      55.599999999999994
+     ],
+     "to": [
+      34.6,
+      97.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "FREE PASSER",
+     "at": 12,
+     "color": "#FF4D4F"
+    },
+    {
+     "text": "KEEPER COLLECTS",
+     "at": 38,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 598,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "GOALS BEHIND THE LINE",
+   "bars": [
+    {
+     "label": "Passer pressed",
+     "a": 18,
+     "max": 100,
+     "unit": "%"
+    },
+    {
+     "label": "Passer free",
+     "a": 82,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 782,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE MIDFIELD *DECIDES* YOUR LINE.",
+   "size": 100,
+   "from": 941,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Pressure on the ball? Hold. Free passer? Drop.",
+   "from": 1070,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1189,
+   "seg": "S9"
+  }
+ ]
+}

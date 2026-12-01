@@ -1,0 +1,333 @@
+{
+ "id": "v104",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed5",
+ "title": "Cover and Balance",
+ "cover": "COVER AND *BALANCE*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.286,
+   "en": "One defender presses. What do the other three do?"
+  },
+  {
+   "id": "S2",
+   "start": 5.186,
+   "end": 8.749,
+   "en": "The nearest one covers: two metres behind, at an angle."
+  },
+  {
+   "id": "S3",
+   "start": 10.649,
+   "end": 14.51,
+   "en": "The far defenders balance: they tuck in to protect the centre."
+  },
+  {
+   "id": "S4",
+   "start": 16.41,
+   "end": 22.17,
+   "en": "Watch: our right-back presses the winger, the centre-back covers, the far side tucks in."
+  },
+  {
+   "id": "S5",
+   "start": 24.07,
+   "end": 27.953,
+   "en": "If the winger beats the first man, the second is already there."
+  },
+  {
+   "id": "S6",
+   "start": 29.853,
+   "end": 33.458,
+   "en": "Defences with cover rarely concede after one dribble."
+  },
+  {
+   "id": "S7",
+   "start": 35.358,
+   "end": 38.025,
+   "en": "Talk. The covering player tells the presser to go."
+  },
+  {
+   "id": "S8",
+   "start": 39.925,
+   "end": 43.167,
+   "en": "Press, cover, balance. Three jobs, every time."
+  },
+  {
+   "id": "S9",
+   "start": 45.067,
+   "end": 50.507,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "1 PRESSES. *THE OTHER 3*?",
+   "kicker": "DEFENDING SHAPE",
+   "size": 118,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "COVER: *BEHIND* AT AN ANGLE.",
+   "size": 110,
+   "from": 127,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "BALANCE: *TUCK IN*.",
+   "size": 134,
+   "from": 263,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "PRESS · *COVER* · BALANCE",
+   "view": [
+    52,
+    104
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "o11": [
+     [
+      0,
+      60,
+      72
+     ],
+     [
+      34,
+      60,
+      72
+     ],
+     [
+      58,
+      58,
+      84
+     ]
+    ],
+    "b2": [
+     [
+      0,
+      61,
+      80
+     ],
+     [
+      8,
+      61,
+      80
+     ],
+     [
+      26,
+      60.2,
+      73.6
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      44,
+      85
+     ],
+     [
+      8,
+      44,
+      85
+     ],
+     [
+      30,
+      52,
+      80
+     ],
+     [
+      62,
+      52,
+      80
+     ],
+     [
+      80,
+      56.7,
+      83.1
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      24,
+      85
+     ],
+     [
+      8,
+      24,
+      85
+     ],
+     [
+      30,
+      36,
+      84
+     ]
+    ],
+    "b3": [
+     [
+      0,
+      7,
+      80
+     ],
+     [
+      8,
+      7,
+      80
+     ],
+     [
+      30,
+      22,
+      82
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o11"
+    ],
+    [
+     34,
+     "o11"
+    ],
+    [
+     58,
+     "o11"
+    ],
+    [
+     284,
+     "o11"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      44,
+      85
+     ],
+     "to": [
+      52,
+      80
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      24,
+      85
+     ],
+     "to": [
+      36,
+      84
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      7,
+      80
+     ],
+     "to": [
+      22,
+      82
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    }
+   ],
+   "chips": [
+    {
+     "text": "COVER",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "ALREADY THERE",
+     "at": 66,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 407,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "BEAT ONE? *SECOND* IS THERE.",
+   "size": 114,
+   "from": 599,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "COVER SAYS *'GO'*.",
+   "size": 150,
+   "from": 743,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "PRESS · COVER · *BALANCE*",
+   "size": 114,
+   "from": 881,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Press, cover, balance. Three jobs, every time.",
+   "from": 995,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1124,
+   "seg": "S9"
+  }
+ ]
+}

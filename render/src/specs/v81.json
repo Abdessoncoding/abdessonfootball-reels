@@ -1,0 +1,381 @@
+{
+ "id": "v81",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed4",
+ "title": "The Offside Trap",
+ "cover": "THE *OFFSIDE* TRAP",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.713,
+   "en": "Four defenders, one step, and the striker is offside."
+  },
+  {
+   "id": "S2",
+   "start": 5.613,
+   "end": 9.026,
+   "en": "The trap works on a trigger: the passer's head goes down."
+  },
+  {
+   "id": "S3",
+   "start": 10.926,
+   "end": 13.913,
+   "en": "At that moment, the whole line steps up together."
+  },
+  {
+   "id": "S4",
+   "start": 15.813,
+   "end": 20.015,
+   "en": "Watch: the passer looks down, our line steps, and the runner is caught."
+  },
+  {
+   "id": "S5",
+   "start": 21.915,
+   "end": 25.307,
+   "en": "One defender late, and the striker is through on goal."
+  },
+  {
+   "id": "S6",
+   "start": 27.207,
+   "end": 31.73,
+   "en": "A high, organised line can win dozens of offsides every season."
+  },
+  {
+   "id": "S7",
+   "start": 33.63,
+   "end": 36.873,
+   "en": "One voice controls it. Usually the centre-back."
+  },
+  {
+   "id": "S8",
+   "start": 38.773,
+   "end": 42.143,
+   "en": "Head down, step up, together. One voice, one line."
+  },
+  {
+   "id": "S9",
+   "start": 44.043,
+   "end": 49.483,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "4 DEFENDERS. *1* STEP.",
+   "kicker": "DEFENDING",
+   "size": 128,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "TRIGGER: *HEAD DOWN*.",
+   "size": 130,
+   "from": 137,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "STEP UP *TOGETHER*.",
+   "size": 140,
+   "from": 270,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *TRAP*",
+   "view": [
+    39,
+    91
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "o9": [
+     [
+      0,
+      30,
+      64
+     ],
+     [
+      18,
+      30,
+      64
+     ],
+     [
+      40,
+      30,
+      70
+     ]
+    ],
+    "b2": [
+     [
+      0,
+      61,
+      67.6
+     ],
+     [
+      18,
+      61,
+      67.6
+     ],
+     [
+      40,
+      60,
+      66
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      44,
+      74.6
+     ],
+     [
+      18,
+      44,
+      74.6
+     ],
+     [
+      40,
+      44,
+      66
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      24,
+      74.6
+     ],
+     [
+      18,
+      24,
+      74.6
+     ],
+     [
+      40,
+      24,
+      66
+     ]
+    ],
+    "b3": [
+     [
+      0,
+      7,
+      67.6
+     ],
+     [
+      18,
+      7,
+      67.6
+     ],
+     [
+      40,
+      8,
+      66
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o6"
+    ],
+    [
+     44,
+     "o6"
+    ],
+    [
+     58,
+     "o9"
+    ],
+    [
+     262,
+     "o9"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      61,
+      67.6
+     ],
+     "to": [
+      60,
+      66
+     ],
+     "at": 18,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      44,
+      74.6
+     ],
+     "to": [
+      44,
+      66
+     ],
+     "at": 18,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      24,
+      74.6
+     ],
+     "to": [
+      24,
+      66
+     ],
+     "at": 18,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      7,
+      67.6
+     ],
+     "to": [
+      8,
+      66
+     ],
+     "at": 18,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      30,
+      64
+     ],
+     "to": [
+      30,
+      70
+     ],
+     "at": 18,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      42,
+      55.599999999999994
+     ],
+     "to": [
+      30.6,
+      70.6
+     ],
+     "at": 44,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "STEP!",
+     "at": 22,
+     "color": "#F5C518"
+    },
+    {
+     "text": "OFFSIDE",
+     "at": 48,
+     "color": "#FF4D4F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 392,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONE LATE = *THROUGH ON GOAL*.",
+   "size": 104,
+   "from": 545,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "OFFSIDES WON / SEASON",
+   "bars": [
+    {
+     "label": "Deep line",
+     "a": 22,
+     "max": 100,
+     "unit": ""
+    },
+    {
+     "label": "High organised line",
+     "a": 71,
+     "max": 100,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 677,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONE *VOICE*.",
+   "size": 180,
+   "sub": "The centre-back controls it",
+   "from": 838,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Head down, step up, together. One voice, one line.",
+   "from": 966,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1098,
+   "seg": "S9"
+  }
+ ]
+}

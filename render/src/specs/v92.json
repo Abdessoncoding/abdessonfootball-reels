@@ -1,0 +1,288 @@
+{
+ "id": "v92",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed5",
+ "title": "Progressive Carries",
+ "cover": "THE *PROGRESSIVE* CARRY",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.054,
+   "en": "Some players break lines without passing. They carry the ball."
+  },
+  {
+   "id": "S2",
+   "start": 5.954,
+   "end": 10.199,
+   "en": "A progressive carry moves the ball at least ten metres towards goal."
+  },
+  {
+   "id": "S3",
+   "start": 12.099,
+   "end": 16.643,
+   "en": "It drags defenders out of position, because someone must step to the carrier."
+  },
+  {
+   "id": "S4",
+   "start": 18.543,
+   "end": 23.471,
+   "en": "Watch: centre-back carries into midfield, their eight steps out, our ten is free."
+  },
+  {
+   "id": "S5",
+   "start": 25.371,
+   "end": 28.657,
+   "en": "One carry, one pass, and two lines are broken."
+  },
+  {
+   "id": "S6",
+   "start": 30.557,
+   "end": 33.223,
+   "en": "Carriers create space that passers then use."
+  },
+  {
+   "id": "S7",
+   "start": 35.123,
+   "end": 38.899,
+   "en": "Don't carry into traffic. Carry into the space in front of you."
+  },
+  {
+   "id": "S8",
+   "start": 40.799,
+   "end": 43.743,
+   "en": "Carry into space, make someone step, then release."
+  },
+  {
+   "id": "S9",
+   "start": 45.643,
+   "end": 51.894,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "BREAK LINES *WITHOUT* PASSING.",
+   "kicker": "DATA + VIDEO",
+   "size": 108,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "10 METRES *TOWARDS GOAL*.",
+   "size": 118,
+   "from": 146,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "SOMEONE *MUST* STEP.",
+   "size": 136,
+   "from": 299,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "CARRY, *DRAG*, RELEASE",
+   "view": [
+    28,
+    95
+   ],
+   "blue": {
+    "f": "4-2-3-1",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b5": [
+     [
+      0,
+      44,
+      85
+     ],
+     [
+      8,
+      44,
+      85
+     ],
+     [
+      32,
+      40,
+      62
+     ]
+    ],
+    "o6": [
+     [
+      0,
+      42,
+      38
+     ],
+     [
+      36,
+      42,
+      38
+     ],
+     [
+      54,
+      40.1,
+      60.4
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      34,
+      53
+     ],
+     [
+      76,
+      34,
+      53
+     ],
+     [
+      100,
+      30,
+      40
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b5"
+    ],
+    [
+     8,
+     "b5"
+    ],
+    [
+     32,
+     "b5"
+    ],
+    [
+     58,
+     "b5"
+    ],
+    [
+     72,
+     "b10"
+    ],
+    [
+     76,
+     "b10"
+    ],
+    [
+     100,
+     "b10"
+    ],
+    [
+     304,
+     "b10"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      40,
+      62
+     ],
+     "to": [
+      34.6,
+      53.6
+     ],
+     "at": 58,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "8 STEPS OUT",
+     "at": 40,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "10 FREE",
+     "at": 62,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 461,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "1 CARRY + 1 PASS = *2 LINES*.",
+   "size": 110,
+   "from": 631,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "PROGRESSIVE CARRIES / 90",
+   "bars": [
+    {
+     "label": "Average centre-back",
+     "a": 1.4,
+     "max": 6,
+     "unit": ""
+    },
+    {
+     "label": "Ball-carrying centre-back",
+     "a": 4.8,
+     "max": 6,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 761,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "CARRY *INTO SPACE*.",
+   "size": 140,
+   "sub": "Never into traffic",
+   "from": 875,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Carry into space, make someone step, then release.",
+   "from": 1017,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1138,
+   "seg": "S9"
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "id": "v85",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed6",
+ "title": "The Back-Post Run",
+ "cover": "THE *BACK-POST* RUN",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.075,
+   "en": "When the ball is wide, the most forgotten space is the back post."
+  },
+  {
+   "id": "S2",
+   "start": 5.975,
+   "end": 10.221,
+   "en": "Defenders watch the ball, so the far full-back gets sucked inside."
+  },
+  {
+   "id": "S3",
+   "start": 12.121,
+   "end": 15.15,
+   "en": "Your far winger stays wide, and arrives late."
+  },
+  {
+   "id": "S4",
+   "start": 17.05,
+   "end": 21.722,
+   "en": "Watch: cross from the right, everyone near post, and our winger free at the back."
+  },
+  {
+   "id": "S5",
+   "start": 23.622,
+   "end": 25.478,
+   "en": "Header down, into the corner."
+  },
+  {
+   "id": "S6",
+   "start": 27.378,
+   "end": 31.197,
+   "en": "Many goals from crosses are scored by the far-side winger."
+  },
+  {
+   "id": "S7",
+   "start": 33.097,
+   "end": 36.915,
+   "en": "Don't arrive early. Wait until the crosser's head goes down."
+  },
+  {
+   "id": "S8",
+   "start": 38.815,
+   "end": 41.994,
+   "en": "Stay wide, arrive late, and attack the back post."
+  },
+  {
+   "id": "S9",
+   "start": 43.894,
+   "end": 49.334,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "THE *FORGOTTEN* SPACE.",
+   "kicker": "FINISHING",
+   "size": 128,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE FAR FULL-BACK *GETS SUCKED IN*.",
+   "size": 100,
+   "from": 146,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "STAY WIDE. *ARRIVE LATE*.",
+   "size": 118,
+   "from": 300,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "FREE AT *THE BACK*",
+   "view": [
+    0,
+    57
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {
+    "b11": [
+     [
+      0,
+      6,
+      20
+     ],
+     [
+      36,
+      6,
+      20
+     ],
+     [
+      58,
+      24,
+      7
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      8,
+      60,
+      47
+     ],
+     [
+      32,
+      62,
+      14
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      43
+     ],
+     [
+      36,
+      34,
+      43
+     ],
+     [
+      58,
+      40,
+      6
+     ]
+    ],
+    "o2": [
+     [
+      0,
+      7,
+      20.0
+     ],
+     [
+      36,
+      7,
+      20.0
+     ],
+     [
+      58,
+      30,
+      8
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     8,
+     "b7"
+    ],
+    [
+     32,
+     "b7"
+    ],
+    [
+     62,
+     "b7"
+    ],
+    [
+     76,
+     "b11"
+    ],
+    [
+     80,
+     "b11"
+    ],
+    [
+     92,
+     32,
+     0
+    ],
+    [
+     296,
+     32,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      40,
+      6
+     ],
+     "at": 36,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      6,
+      20
+     ],
+     "to": [
+      24,
+      7
+     ],
+     "at": 36,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      7,
+      20.0
+     ],
+     "to": [
+      30,
+      8
+     ],
+     "at": 36,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      62,
+      14
+     ],
+     "to": [
+      24.6,
+      7.6
+     ],
+     "at": 62,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      24,
+      7
+     ],
+     "to": [
+      32,
+      0
+     ],
+     "at": 80,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "ALL NEAR POST",
+     "at": 40,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "BACK POST FREE",
+     "at": 66,
+     "color": "#F5C518"
+    }
+   ],
+   "shake": [
+    92
+   ],
+   "bursts": [
+    {
+     "at": 92,
+     "pos": [
+      32,
+      0
+     ]
+    }
+   ],
+   "from": 423,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "HEADER *DOWN*.",
+   "size": 160,
+   "from": 588,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "GOALS FROM CROSSES · WHO SCORES",
+   "bars": [
+    {
+     "label": "Near-post runner",
+     "a": 38,
+     "max": 100,
+     "unit": "%"
+    },
+    {
+     "label": "Far-side winger",
+     "a": 33,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 681,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "WAIT FOR *HEAD DOWN*.",
+   "size": 130,
+   "from": 824,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Stay wide, arrive late, attack the back post.",
+   "from": 967,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1094,
+   "seg": "S9"
+  }
+ ]
+}

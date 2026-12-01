@@ -1,0 +1,310 @@
+{
+ "id": "v87",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed4",
+ "title": "Through-Ball Timing",
+ "cover": "THE THROUGH BALL: *TIMING*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.371,
+   "en": "A perfect pass at the wrong moment is a bad pass."
+  },
+  {
+   "id": "S2",
+   "start": 5.271,
+   "end": 10.05,
+   "en": "Too early, and the runner is offside. Too late, and the defender recovers."
+  },
+  {
+   "id": "S3",
+   "start": 11.95,
+   "end": 15.875,
+   "en": "The right moment: the runner is level, and already accelerating."
+  },
+  {
+   "id": "S4",
+   "start": 17.775,
+   "end": 22.533,
+   "en": "Watch: the ten waits half a second, the runner hits full speed, then the pass."
+  },
+  {
+   "id": "S5",
+   "start": 24.433,
+   "end": 28.657,
+   "en": "Runner in behind, onside, with the defender a yard behind."
+  },
+  {
+   "id": "S6",
+   "start": 30.557,
+   "end": 35.741,
+   "en": "Elite passers release the ball later than amateurs. Patience creates the angle."
+  },
+  {
+   "id": "S7",
+   "start": 37.641,
+   "end": 41.438,
+   "en": "Weight matters too: into the runner's path, never to his feet."
+  },
+  {
+   "id": "S8",
+   "start": 43.338,
+   "end": 46.645,
+   "en": "Wait for the acceleration, then pass into his path."
+  },
+  {
+   "id": "S9",
+   "start": 48.545,
+   "end": 54.795,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "PERFECT PASS. *WRONG* MOMENT.",
+   "kicker": "PASSING",
+   "size": 112,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "EARLY = *OFFSIDE*. LATE = *CAUGHT*.",
+   "size": 100,
+   "from": 129,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "LEVEL + *ACCELERATING*.",
+   "size": 120,
+   "from": 296,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "HALF A SECOND *LATER*",
+   "view": [
+    0,
+    52
+   ],
+   "blue": {
+    "f": "4-2-3-1",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b10": [
+     [
+      0,
+      36,
+      38
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      41
+     ],
+     [
+      8,
+      34,
+      41
+     ],
+     [
+      30,
+      32,
+      22
+     ],
+     [
+      50,
+      32,
+      22
+     ],
+     [
+      72,
+      30,
+      10
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b10"
+    ],
+    [
+     76,
+     "b10"
+    ],
+    [
+     90,
+     "b9"
+    ],
+    [
+     94,
+     "b9"
+    ],
+    [
+     106,
+     34,
+     0
+    ],
+    [
+     310,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      41
+     ],
+     "to": [
+      32,
+      22
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      32,
+      22
+     ],
+     "to": [
+      30,
+      10
+     ],
+     "at": 50,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      36,
+      38
+     ],
+     "to": [
+      30.6,
+      10.6
+     ],
+     "at": 76,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      30,
+      10
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 94,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "WAIT…",
+     "at": 38,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "NOW",
+     "at": 80,
+     "color": "#F5C518"
+    }
+   ],
+   "ramp": [
+    [
+     0,
+     0
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     94,
+     58
+    ],
+    [
+     600,
+     564
+    ]
+   ],
+   "shake": [
+    106
+   ],
+   "bursts": [
+    {
+     "at": 106,
+     "pos": [
+      34,
+      0
+     ]
+    }
+   ],
+   "from": 441,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONSIDE. *ONE YARD* CLEAR.",
+   "size": 116,
+   "from": 608,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "PATIENCE *CREATES* THE ANGLE.",
+   "size": 110,
+   "from": 761,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "INTO *HIS PATH*.",
+   "size": 150,
+   "sub": "Never to his feet",
+   "from": 938,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Wait for the acceleration, then pass into his path.",
+   "from": 1080,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1211,
+   "seg": "S9"
+  }
+ ]
+}

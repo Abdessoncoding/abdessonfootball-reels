@@ -1,0 +1,170 @@
+{
+ "id": "v93",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed4",
+ "title": "Shot Quality vs Volume",
+ "cover": "20 SHOTS. *ZERO* GOALS?",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.841,
+   "en": "Twenty shots and no goals. Unlucky? Or bad shots?"
+  },
+  {
+   "id": "S2",
+   "start": 5.671,
+   "end": 12.092,
+   "en": "Count the xG per shot. Twenty shots at point zero four is less than one expected goal."
+  },
+  {
+   "id": "S3",
+   "start": 13.922,
+   "end": 17.591,
+   "en": "The other team had five shots, all from inside the box."
+  },
+  {
+   "id": "S4",
+   "start": 19.421,
+   "end": 22.045,
+   "en": "Their xG per shot was three times higher."
+  },
+  {
+   "id": "S5",
+   "start": 23.875,
+   "end": 28.035,
+   "en": "The lesson: one more pass is often worth more than one more shot."
+  },
+  {
+   "id": "S6",
+   "start": 29.865,
+   "end": 35.433,
+   "en": "Shots from outside the box rarely go in. Shots from the six-yard box often do."
+  },
+  {
+   "id": "S7",
+   "start": 37.263,
+   "end": 42.511,
+   "en": "Track xG per shot, not shot count. It tells you about your chance creation."
+  },
+  {
+   "id": "S8",
+   "start": 44.341,
+   "end": 47.519,
+   "en": "Fewer, better shots. Work the ball into the box."
+  },
+  {
+   "id": "S9",
+   "start": 49.349,
+   "end": 55.6,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "20 SHOTS. *0* GOALS.",
+   "kicker": "DATA",
+   "size": 140,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "0.04 × 20 = *0.8* xG.",
+   "size": 128,
+   "from": 139,
+   "seg": "S2"
+  },
+  {
+   "type": "stats",
+   "header": "SAME MATCH",
+   "bars": [
+    {
+     "label": "Team A · shots",
+     "a": 20,
+     "max": 20,
+     "unit": ""
+    },
+    {
+     "label": "Team B · shots",
+     "a": 5,
+     "max": 20,
+     "unit": ""
+    },
+    {
+     "label": "Team A · xG per shot",
+     "a": 0.04,
+     "max": 0.2,
+     "unit": ""
+    },
+    {
+     "label": "Team B · xG per shot",
+     "a": 0.14,
+     "max": 0.2,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 345,
+   "seg": "S3"
+  },
+  {
+   "type": "kinetic",
+   "big": "*3×* BETTER CHANCES.",
+   "size": 140,
+   "from": 483,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONE MORE *PASS*.",
+   "size": 150,
+   "from": 594,
+   "seg": "S5"
+  },
+  {
+   "type": "goal",
+   "header": "WHERE SHOTS *GO IN*",
+   "sub": "conversion by shot zone",
+   "cells": [
+    [
+     4,
+     6,
+     4
+    ],
+    [
+     12,
+     30,
+     12
+    ]
+   ],
+   "from": 744,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "TRACK *xG PER SHOT*.",
+   "size": 130,
+   "from": 929,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Fewer, better shots. Work the ball into the box.",
+   "from": 1106,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1231,
+   "seg": "S9"
+  }
+ ]
+}

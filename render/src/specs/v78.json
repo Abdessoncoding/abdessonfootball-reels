@@ -1,0 +1,433 @@
+{
+ "id": "v78",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed1",
+ "title": "The Wide Rotation",
+ "cover": "THE WIDE *ROTATION*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.182,
+   "en": "Three players, one wing, and the defenders don't know who to mark."
+  },
+  {
+   "id": "S2",
+   "start": 6.081,
+   "end": 11.244,
+   "en": "The winger comes inside. The full-back goes outside. The eight runs behind."
+  },
+  {
+   "id": "S3",
+   "start": 13.143,
+   "end": 16.962,
+   "en": "Every defender follows his man, and someone ends up free."
+  },
+  {
+   "id": "S4",
+   "start": 18.861,
+   "end": 23.874,
+   "en": "Watch: winger drops, their full-back follows, and our eight runs into the space."
+  },
+  {
+   "id": "S5",
+   "start": 25.774,
+   "end": 28.867,
+   "en": "Pass in behind, and the eight is at the byline."
+  },
+  {
+   "id": "S6",
+   "start": 30.766,
+   "end": 35.481,
+   "en": "Rotations break man-marking because they swap jobs, not positions."
+  },
+  {
+   "id": "S7",
+   "start": 37.38,
+   "end": 41.071,
+   "en": "Rotate with purpose. Every move must drag a defender."
+  },
+  {
+   "id": "S8",
+   "start": 42.97,
+   "end": 47.386,
+   "en": "Inside, outside, behind. Rotate and somebody is always free."
+  },
+  {
+   "id": "S9",
+   "start": 49.285,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "3 PLAYERS. *WHO* DO YOU MARK?",
+   "kicker": "ATTACKING PATTERN",
+   "size": 110,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "IN · OUT · *BEHIND*",
+   "size": 140,
+   "from": 149,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "SOMEONE *ENDS UP* FREE.",
+   "size": 124,
+   "from": 326,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *ROTATION*",
+   "view": [
+    10,
+    90
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      8,
+      60,
+      47
+     ],
+     [
+      30,
+      52,
+      46
+     ]
+    ],
+    "b2": [
+     [
+      0,
+      61,
+      80
+     ],
+     [
+      8,
+      61,
+      80
+     ],
+     [
+      30,
+      64,
+      40
+     ]
+    ],
+    "o2": [
+     [
+      0,
+      7,
+      24
+     ],
+     [
+      34,
+      7,
+      24
+     ],
+     [
+      52,
+      50.6,
+      45.3
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      63
+     ],
+     [
+      56,
+      46,
+      63
+     ],
+     [
+      78,
+      58,
+      20
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     82,
+     "b7"
+    ],
+    [
+     96,
+     "b8"
+    ],
+    [
+     300,
+     "b8"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      60,
+      47
+     ],
+     "to": [
+      52,
+      46
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      61,
+      80
+     ],
+     "to": [
+      64,
+      40
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      46,
+      63
+     ],
+     "to": [
+      58,
+      20
+     ],
+     "at": 56,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      52,
+      46
+     ],
+     "to": [
+      58.6,
+      20.6
+     ],
+     "at": 82,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "FB FOLLOWS",
+     "at": 38,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "8 IN BEHIND",
+     "at": 60,
+     "color": "#F5C518"
+    }
+   ],
+   "pens": [
+    {
+     "id": "b8",
+     "at": 88
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 469,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "AT THE *BYLINE*",
+   "view": [
+    0,
+    53
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b8": [
+     [
+      0,
+      58,
+      20
+     ],
+     [
+      8,
+      58,
+      20
+     ],
+     [
+      32,
+      62,
+      8
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b8"
+    ],
+    [
+     8,
+     "b8"
+    ],
+    [
+     32,
+     "b8"
+    ],
+    [
+     36,
+     "b8"
+    ],
+    [
+     50,
+     "b9"
+    ],
+    [
+     54,
+     "b9"
+    ],
+    [
+     66,
+     34,
+     0
+    ],
+    [
+     270,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      62,
+      8
+     ],
+     "to": [
+      34.6,
+      43.6
+     ],
+     "at": 36,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 54,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "shake": [
+    66
+   ],
+   "bursts": [
+    {
+     "at": 66,
+     "pos": [
+      34,
+      0
+     ]
+    }
+   ],
+   "from": 641,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "SWAP *JOBS*, NOT POSITIONS.",
+   "size": 110,
+   "from": 766,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "EVERY MOVE *DRAGS* SOMEONE.",
+   "size": 110,
+   "from": 932,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Inside, outside, behind. Rotate and somebody is always free.",
+   "from": 1071,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1229,
+   "seg": "S9"
+  }
+ ]
+}

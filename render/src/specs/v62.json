@@ -1,0 +1,393 @@
+{
+ "id": "v62",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed5",
+ "title": "The Goalkeeper's Throw",
+ "cover": "THE KEEPER'S *THROW*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.606,
+   "en": "The fastest counter-attack starts with the goalkeeper's hands."
+  },
+  {
+   "id": "S2",
+   "start": 5.506,
+   "end": 9.111,
+   "en": "He catches a cross. Their whole team is still in our box."
+  },
+  {
+   "id": "S3",
+   "start": 11.011,
+   "end": 14.382,
+   "en": "A quick throw to the wide player skips their entire press."
+  },
+  {
+   "id": "S4",
+   "start": 16.282,
+   "end": 20.89,
+   "en": "Watch: catch, look, throw, and our winger is running into open grass."
+  },
+  {
+   "id": "S5",
+   "start": 22.79,
+   "end": 25.457,
+   "en": "Three passes later, we are at their box."
+  },
+  {
+   "id": "S6",
+   "start": 27.357,
+   "end": 31.261,
+   "en": "A throw is more accurate than a kick, and it gets there faster."
+  },
+  {
+   "id": "S7",
+   "start": 33.161,
+   "end": 37.065,
+   "en": "Wingers: the moment the keeper catches it, spin and go wide."
+  },
+  {
+   "id": "S8",
+   "start": 38.965,
+   "end": 42.165,
+   "en": "Catch, look, throw. Your keeper starts the counter."
+  },
+  {
+   "id": "S9",
+   "start": 44.065,
+   "end": 49.505,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "THE FASTEST *COUNTER*?",
+   "kicker": "GOALKEEPING",
+   "size": 120,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "THEIR TEAM IS *IN OUR BOX*.",
+   "size": 112,
+   "from": 135,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "SKIP *THE PRESS*.",
+   "size": 150,
+   "from": 272,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "CATCH · *THROW* · GO",
+   "view": [
+    36,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "low",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "b11": [
+     [
+      0,
+      8,
+      61.2
+     ],
+     [
+      8,
+      8,
+      61.2
+     ],
+     [
+      30,
+      4,
+      66
+     ],
+     [
+      52,
+      4,
+      66
+     ],
+     [
+      76,
+      6,
+      46
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b1"
+    ],
+    [
+     34,
+     "b1"
+    ],
+    [
+     48,
+     "b11"
+    ],
+    [
+     52,
+     "b11"
+    ],
+    [
+     76,
+     "b11"
+    ],
+    [
+     80,
+     "b11"
+    ],
+    [
+     94,
+     "b9"
+    ],
+    [
+     298,
+     "b9"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      8,
+      61.2
+     ],
+     "to": [
+      4,
+      66
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      102
+     ],
+     "to": [
+      4.6,
+      66.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      6,
+      46
+     ],
+     "to": [
+      34.6,
+      59.00000000000001
+     ],
+     "at": 80,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "THROW",
+     "at": 38,
+     "color": "#F5C518"
+    },
+    {
+     "text": "OPEN GRASS",
+     "at": 56,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 404,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "THREE PASSES *LATER*",
+   "view": [
+    0,
+    57
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      26,
+      60,
+      47
+     ],
+     [
+      50,
+      56,
+      20
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b9"
+    ],
+    [
+     8,
+     "b9"
+    ],
+    [
+     22,
+     "b7"
+    ],
+    [
+     26,
+     "b7"
+    ],
+    [
+     50,
+     "b7"
+    ],
+    [
+     54,
+     "b7"
+    ],
+    [
+     66,
+     34,
+     0
+    ],
+    [
+     270,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      60.6,
+      47.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      56,
+      20
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 54,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "AT THEIR BOX",
+     "at": 30,
+     "color": "#F5C518"
+    }
+   ],
+   "shake": [
+    66
+   ],
+   "bursts": [
+    {
+     "at": 66,
+     "pos": [
+      34,
+      0
+     ]
+    }
+   ],
+   "from": 567,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "ACCURATE. *FAST*.",
+   "size": 150,
+   "sub": "A throw beats a kick",
+   "from": 681,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "WINGERS: *SPIN* AND GO.",
+   "size": 118,
+   "from": 826,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Catch, look, throw. Your keeper starts the counter.",
+   "from": 971,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1099,
+   "seg": "S9"
+  }
+ ]
+}

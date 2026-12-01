@@ -1,0 +1,312 @@
+{
+ "id": "v113",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed2",
+ "title": "Pin the Full-Backs",
+ "cover": "*PIN* THE FULL-BACKS",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 5.163,
+   "en": "Your winger doesn't need the ball to be useful. He needs to stand in the right place."
+  },
+  {
+   "id": "S2",
+   "start": 7.063,
+   "end": 10.498,
+   "en": "Stay high and wide, and their full-back cannot leave him."
+  },
+  {
+   "id": "S3",
+   "start": 12.398,
+   "end": 14.979,
+   "en": "That means one less defender in the middle."
+  },
+  {
+   "id": "S4",
+   "start": 16.879,
+   "end": 21.018,
+   "en": "Watch: both wingers on the touchlines, their back four can't narrow."
+  },
+  {
+   "id": "S5",
+   "start": 22.918,
+   "end": 26.353,
+   "en": "Our ten finds space between full-back and centre-back."
+  },
+  {
+   "id": "S6",
+   "start": 28.253,
+   "end": 33.373,
+   "en": "Pinning players without the ball is one of the most valuable things a winger does."
+  },
+  {
+   "id": "S7",
+   "start": 35.273,
+   "end": 38.622,
+   "en": "If the winger comes short for the ball, the pin is gone."
+  },
+  {
+   "id": "S8",
+   "start": 40.522,
+   "end": 43.317,
+   "en": "Stay high, stay wide, and freeze their full-back."
+  },
+  {
+   "id": "S9",
+   "start": 45.217,
+   "end": 50.657,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "NO BALL. *STILL USEFUL*.",
+   "kicker": "POSITIONAL PLAY",
+   "size": 124,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "HIGH + WIDE = *PINNED*.",
+   "size": 128,
+   "from": 174,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONE LESS *IN THE MIDDLE*.",
+   "size": 124,
+   "from": 307,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "PINNED",
+   "view": [
+    14,
+    81
+   ],
+   "blue": {
+    "f": "4-2-3-1",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b11": [
+     [
+      0,
+      10,
+      55
+     ],
+     [
+      8,
+      10,
+      55
+     ],
+     [
+      30,
+      4,
+      24
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      58,
+      55
+     ],
+     [
+      8,
+      58,
+      55
+     ],
+     [
+      30,
+      64,
+      24
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      34,
+      53
+     ],
+     [
+      34,
+      34,
+      53
+     ],
+     [
+      56,
+      22,
+      30
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     60,
+     "b6"
+    ],
+    [
+     74,
+     "b10"
+    ],
+    [
+     278,
+     "b10"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      10,
+      55
+     ],
+     "to": [
+      4,
+      24
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      58,
+      55
+     ],
+     "to": [
+      64,
+      24
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      53
+     ],
+     "to": [
+      22,
+      30
+     ],
+     "at": 34,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      26,
+      71
+     ],
+     "to": [
+      22.6,
+      30.6
+     ],
+     "at": 60,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "CAN'T NARROW",
+     "at": 38,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "SPACE FOR THE 10",
+     "at": 64,
+     "color": "#F5C518"
+    }
+   ],
+   "pens": [
+    {
+     "id": "o2",
+     "at": 14
+    },
+    {
+     "id": "o3",
+     "at": 14
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 419,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "BETWEEN FB *AND CB*.",
+   "size": 134,
+   "from": 570,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE MOST *UNDERRATED* JOB.",
+   "size": 118,
+   "from": 703,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "COME SHORT = *PIN GONE*.",
+   "size": 124,
+   "from": 879,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Stay high, stay wide, and freeze their full-back.",
+   "from": 1010,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1127,
+   "seg": "S9"
+  }
+ ]
+}

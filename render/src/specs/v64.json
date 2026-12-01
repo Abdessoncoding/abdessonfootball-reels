@@ -1,0 +1,272 @@
+{
+ "id": "v64",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed3",
+ "title": "The Six's Body Shape",
+ "cover": "THE SIX'S *BODY* SHAPE",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 2.326,
+   "en": "Watch the six's hips, not his feet."
+  },
+  {
+   "id": "S2",
+   "start": 4.226,
+   "end": 7.106,
+   "en": "Square to the passer, and he can only play back."
+  },
+  {
+   "id": "S3",
+   "start": 9.006,
+   "end": 12.974,
+   "en": "Half-turned, he sees both sides of the pitch before the ball arrives."
+  },
+  {
+   "id": "S4",
+   "start": 14.874,
+   "end": 19.674,
+   "en": "Here: open body, receive across the body, and switch the play in one touch."
+  },
+  {
+   "id": "S5",
+   "start": 21.574,
+   "end": 23.75,
+   "en": "The press arrives a second too late."
+  },
+  {
+   "id": "S6",
+   "start": 25.65,
+   "end": 30.855,
+   "en": "The best sixes play most of their passes forward or sideways, rarely backwards."
+  },
+  {
+   "id": "S7",
+   "start": 32.755,
+   "end": 35.721,
+   "en": "Open the hips towards the side you want to play."
+  },
+  {
+   "id": "S8",
+   "start": 37.621,
+   "end": 40.885,
+   "en": "Hips open, receive across the body, and play forward."
+  },
+  {
+   "id": "S9",
+   "start": 42.785,
+   "end": 49.035,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "WATCH *THE HIPS*.",
+   "kicker": "PLAYER DETAIL",
+   "size": 150,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "SQUARE = *BACK* ONLY.",
+   "size": 128,
+   "from": 103,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "HALF-TURNED = *BOTH* SIDES.",
+   "size": 116,
+   "from": 222,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "RECEIVE *ACROSS* THE BODY",
+   "view": [
+    44,
+    96
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b2": [
+     [
+      0,
+      61,
+      80
+     ],
+     [
+      44,
+      61,
+      80
+     ],
+     [
+      68,
+      64,
+      54
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b4"
+    ],
+    [
+     8,
+     "b4"
+    ],
+    [
+     22,
+     "b6"
+    ],
+    [
+     26,
+     "b6"
+    ],
+    [
+     40,
+     "b2"
+    ],
+    [
+     44,
+     "b2"
+    ],
+    [
+     68,
+     "b2"
+    ],
+    [
+     272,
+     "b2"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      24,
+      85
+     ],
+     "to": [
+      34.6,
+      72.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      72
+     ],
+     "to": [
+      61.6,
+      80.6
+     ],
+     "at": 26,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "OPEN HIPS",
+     "at": 12,
+     "color": "#F5C518"
+    },
+    {
+     "text": "SWITCH IN 1 TOUCH",
+     "at": 30,
+     "color": "#3BD16F"
+    }
+   ],
+   "pens": [
+    {
+     "id": "b6",
+     "at": 14
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 369,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "PRESS: *1 SECOND* LATE.",
+   "size": 120,
+   "from": 536,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "PASS DIRECTION · ELITE SIX",
+   "bars": [
+    {
+     "label": "Forward or sideways",
+     "a": 84,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    },
+    {
+     "label": "Backwards",
+     "a": 16,
+     "max": 100,
+     "unit": "%"
+    }
+   ],
+   "from": 638,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "OPEN TO *WHERE* YOU PLAY.",
+   "size": 110,
+   "from": 816,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Hips open, receive across the body, play forward.",
+   "from": 938,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1067,
+   "seg": "S9"
+  }
+ ]
+}

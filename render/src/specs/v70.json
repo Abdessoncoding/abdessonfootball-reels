@@ -1,0 +1,284 @@
+{
+ "id": "v70",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed3",
+ "title": "1v1 Defending: Show Him Outside",
+ "cover": "1v1: SHOW HIM *OUTSIDE*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 2.923,
+   "en": "One-on-one on the wing. Where do you send him?"
+  },
+  {
+   "id": "S2",
+   "start": 4.823,
+   "end": 9.943,
+   "en": "Inside is the goal and your teammates' blind spot. Outside is the touchline."
+  },
+  {
+   "id": "S3",
+   "start": 11.843,
+   "end": 16.473,
+   "en": "Stand half-turned, inside foot forward, and give him only the outside."
+  },
+  {
+   "id": "S4",
+   "start": 18.373,
+   "end": 22.831,
+   "en": "Watch: defender angles his body, the winger is forced down the line."
+  },
+  {
+   "id": "S5",
+   "start": 24.731,
+   "end": 28.294,
+   "en": "Down the line, the touchline helps you. Wait, then tackle."
+  },
+  {
+   "id": "S6",
+   "start": 30.194,
+   "end": 34.311,
+   "en": "Wingers who cut inside shoot far more. Take that option away."
+  },
+  {
+   "id": "S7",
+   "start": 36.211,
+   "end": 40.499,
+   "en": "Don't dive in. Stay on your feet until he touches the ball too far."
+  },
+  {
+   "id": "S8",
+   "start": 42.399,
+   "end": 46.602,
+   "en": "Angle your body, show him outside, and tackle when he over-touches."
+  },
+  {
+   "id": "S9",
+   "start": 48.502,
+   "end": 53.942,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "WHERE DO YOU *SEND* HIM?",
+   "kicker": "DEFENDING 1v1",
+   "size": 114,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "INSIDE = *GOAL*.",
+   "size": 150,
+   "from": 118,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "HALF-TURNED. *INSIDE* FOOT UP.",
+   "size": 104,
+   "from": 293,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "SHOW HIM *THE LINE*",
+   "view": [
+    45,
+    97
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "o7": [
+     [
+      0,
+      54,
+      60
+     ],
+     [
+      8,
+      54,
+      60
+     ],
+     [
+      32,
+      58,
+      70
+     ],
+     [
+      62,
+      58,
+      70
+     ],
+     [
+      86,
+      64,
+      82
+     ]
+    ],
+    "b2": [
+     [
+      0,
+      61,
+      80
+     ],
+     [
+      36,
+      61,
+      80
+     ],
+     [
+      58,
+      60,
+      76
+     ],
+     [
+      90,
+      60,
+      76
+     ],
+     [
+      108,
+      63.1,
+      80.7
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o7"
+    ],
+    [
+     8,
+     "o7"
+    ],
+    [
+     32,
+     "o7"
+    ],
+    [
+     62,
+     "o7"
+    ],
+    [
+     86,
+     "o7"
+    ],
+    [
+     312,
+     "o7"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      61,
+      80
+     ],
+     "to": [
+      60,
+      76
+     ],
+     "at": 36,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    }
+   ],
+   "chips": [
+    {
+     "text": "NO WAY INSIDE",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "TACKLE",
+     "at": 94,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 456,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE TOUCHLINE *HELPS* YOU.",
+   "size": 114,
+   "from": 615,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "SHOTS AFTER A 1v1",
+   "bars": [
+    {
+     "label": "Allowed inside",
+     "a": 42,
+     "max": 100,
+     "unit": "%"
+    },
+    {
+     "label": "Forced outside",
+     "a": 15,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 752,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "STAY *ON YOUR FEET*.",
+   "size": 124,
+   "from": 902,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Angle your body, show him outside, tackle when he over-touches.",
+   "from": 1057,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1210,
+   "seg": "S9"
+  }
+ ]
+}

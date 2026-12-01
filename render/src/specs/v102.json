@@ -1,0 +1,277 @@
+{
+ "id": "v102",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed1",
+ "title": "Keeper 1v1: Make It Small",
+ "cover": "KEEPER 1v1: MAKE THE GOAL *SMALL*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.265,
+   "en": "Striker through on goal. What does the keeper do?"
+  },
+  {
+   "id": "S2",
+   "start": 5.165,
+   "end": 8.877,
+   "en": "Close the distance while the ball is away from the striker's foot."
+  },
+  {
+   "id": "S3",
+   "start": 10.777,
+   "end": 14.147,
+   "en": "Stop when he's about to shoot. Set your feet, stay big."
+  },
+  {
+   "id": "S4",
+   "start": 16.047,
+   "end": 21.338,
+   "en": "Watch: keeper rushes on the heavy touch, then sets, and the shot hits his body."
+  },
+  {
+   "id": "S5",
+   "start": 23.238,
+   "end": 25.606,
+   "en": "The angle got smaller with every step."
+  },
+  {
+   "id": "S6",
+   "start": 27.506,
+   "end": 32.541,
+   "en": "Keepers who set before the shot save far more one-on-ones than those still moving."
+  },
+  {
+   "id": "S7",
+   "start": 34.441,
+   "end": 37.854,
+   "en": "Don't go down early. The striker is waiting for it."
+  },
+  {
+   "id": "S8",
+   "start": 39.754,
+   "end": 42.613,
+   "en": "Rush on the touch, set on the shot, stay big."
+  },
+  {
+   "id": "S9",
+   "start": 44.513,
+   "end": 49.953,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "THROUGH ON GOAL. *NOW WHAT*?",
+   "kicker": "GOALKEEPING",
+   "size": 114,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "MOVE WHEN *THE BALL* IS AWAY.",
+   "size": 110,
+   "from": 126,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "*SET* BEFORE THE SHOT.",
+   "size": 134,
+   "from": 266,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "SMALLER *EVERY STEP*",
+   "view": [
+    53,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "o9": [
+     [
+      0,
+      34,
+      74
+     ],
+     [
+      8,
+      34,
+      74
+     ],
+     [
+      32,
+      34,
+      88
+     ]
+    ],
+    "b1": [
+     [
+      0,
+      34,
+      101
+     ],
+     [
+      8,
+      34,
+      101
+     ],
+     [
+      30,
+      34,
+      93
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o9"
+    ],
+    [
+     8,
+     "o9"
+    ],
+    [
+     32,
+     "o9"
+    ],
+    [
+     36,
+     "o9"
+    ],
+    [
+     48,
+     36,
+     94
+    ],
+    [
+     262,
+     36,
+     94
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      101
+     ],
+     "to": [
+      34,
+      93
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      88
+     ],
+     "to": [
+      36,
+      94
+     ],
+     "at": 36,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "RUSH",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "SAVED",
+     "at": 40,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    58
+   ],
+   "bursts": [
+    {
+     "at": 58,
+     "pos": [
+      36,
+      94
+     ]
+    }
+   ],
+   "from": 398,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE ANGLE *SHRINKS*.",
+   "size": 140,
+   "from": 578,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "1v1 SAVE RATE",
+   "bars": [
+    {
+     "label": "Still moving at the shot",
+     "a": 22,
+     "max": 50,
+     "unit": "%"
+    },
+    {
+     "label": "Set at the shot",
+     "a": 38,
+     "max": 50,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 685,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "DON'T *GO DOWN* EARLY.",
+   "size": 126,
+   "from": 858,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Rush on the touch, set on the shot, stay big.",
+   "from": 991,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1110,
+   "seg": "S9"
+  }
+ ]
+}

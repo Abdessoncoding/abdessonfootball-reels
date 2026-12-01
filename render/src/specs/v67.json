@@ -1,0 +1,326 @@
+{
+ "id": "v67",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed6",
+ "title": "Defending the Switch",
+ "cover": "DEFEND THE *SWITCH*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.459,
+   "en": "A switch of play is only dangerous if your team is slow to shift."
+  },
+  {
+   "id": "S2",
+   "start": 6.353,
+   "end": 11.687,
+   "en": "The ball flies for two seconds. In those two seconds, the whole back line must move."
+  },
+  {
+   "id": "S3",
+   "start": 13.581,
+   "end": 18.85,
+   "en": "The far full-back steps out. The centre-backs slide. The far winger runs back."
+  },
+  {
+   "id": "S4",
+   "start": 20.744,
+   "end": 25.672,
+   "en": "Watch: long switch, our full-back already moving while the ball is in the air."
+  },
+  {
+   "id": "S5",
+   "start": 27.566,
+   "end": 31.534,
+   "en": "By the time it lands, the winger has nobody to beat one-on-one."
+  },
+  {
+   "id": "S6",
+   "start": 33.428,
+   "end": 37.95,
+   "en": "Teams that shift on the flight of the ball rarely concede from switches."
+  },
+  {
+   "id": "S7",
+   "start": 39.844,
+   "end": 43.45,
+   "en": "Shout early. The far side must hear it before the pass."
+  },
+  {
+   "id": "S8",
+   "start": 45.343,
+   "end": 48.266,
+   "en": "Move on the flight of the ball, not after it lands."
+  },
+  {
+   "id": "S9",
+   "start": 50.16,
+   "end": 55.6,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "A SWITCH IS ONLY *DANGEROUS* IF YOU'RE SLOW.",
+   "kicker": "DEFENDING",
+   "size": 96,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "*2* SECONDS IN THE AIR.",
+   "size": 128,
+   "from": 156,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "STEP OUT · *SLIDE* · RUN BACK",
+   "size": 104,
+   "from": 337,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "MOVE ON *THE FLIGHT*",
+   "view": [
+    37,
+    95
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "b2": [
+     [
+      0,
+      61,
+      80
+     ],
+     [
+      8,
+      61,
+      80
+     ],
+     [
+      30,
+      58,
+      66
+     ],
+     [
+      34,
+      58,
+      66
+     ],
+     [
+      52,
+      59.4,
+      62.7
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      44,
+      85
+     ],
+     [
+      8,
+      44,
+      85
+     ],
+     [
+      30,
+      40,
+      80
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      8,
+      60,
+      47
+     ],
+     [
+      30,
+      56,
+      58
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o8"
+    ],
+    [
+     8,
+     "o8"
+    ],
+    [
+     22,
+     "o11"
+    ],
+    [
+     256,
+     "o11"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      61,
+      80
+     ],
+     "to": [
+      58,
+      66
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      44,
+      85
+     ],
+     "to": [
+      40,
+      80
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      60,
+      47
+     ],
+     "to": [
+      56,
+      58
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      26,
+      55.599999999999994
+     ],
+     "to": [
+      60.6,
+      61.8
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "BALL IN THE AIR",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "ALREADY THERE",
+     "at": 38,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 516,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "NOBODY TO *BEAT*.",
+   "size": 140,
+   "from": 686,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "SWITCHES → SHOT CONCEDED",
+   "bars": [
+    {
+     "label": "Shift after landing",
+     "a": 28,
+     "max": 50,
+     "unit": "%"
+    },
+    {
+     "label": "Shift on the flight",
+     "a": 9,
+     "max": 50,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 833,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "SHOUT *EARLY*.",
+   "size": 170,
+   "from": 993,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Move on the flight of the ball, not after it lands.",
+   "from": 1131,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1251,
+   "seg": "S9"
+  }
+ ]
+}

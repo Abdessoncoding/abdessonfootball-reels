@@ -1,0 +1,333 @@
+{
+ "id": "v105",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed4",
+ "title": "Pressing the Goalkeeper",
+ "cover": "PRESS THE *GOALKEEPER*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.225,
+   "en": "When the ball goes back to their keeper, most teams relax. Don't."
+  },
+  {
+   "id": "S2",
+   "start": 6.125,
+   "end": 9.751,
+   "en": "The keeper is the weakest passer on their team, usually."
+  },
+  {
+   "id": "S3",
+   "start": 11.651,
+   "end": 15.235,
+   "en": "Press him on a curve, so one centre-back is in your shadow."
+  },
+  {
+   "id": "S4",
+   "start": 17.135,
+   "end": 23.066,
+   "en": "Watch: back pass to the keeper, our nine curves, the other forwards push onto their full-backs."
+  },
+  {
+   "id": "S5",
+   "start": 24.966,
+   "end": 28.038,
+   "en": "The keeper has one option left: long and rushed."
+  },
+  {
+   "id": "S6",
+   "start": 29.938,
+   "end": 32.989,
+   "en": "Pressing the keeper forces far more long balls."
+  },
+  {
+   "id": "S7",
+   "start": 34.889,
+   "end": 37.897,
+   "en": "Don't run straight at him. He'll just pass around you."
+  },
+  {
+   "id": "S8",
+   "start": 39.797,
+   "end": 43.018,
+   "en": "Back to the keeper? Curve the press and force him long."
+  },
+  {
+   "id": "S9",
+   "start": 44.918,
+   "end": 50.358,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "BACK TO THE KEEPER? *DON'T RELAX*.",
+   "kicker": "PRESSING",
+   "size": 104,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE *WEAKEST* PASSER.",
+   "size": 130,
+   "from": 150,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "CURVE. *SHADOW* A CB.",
+   "size": 130,
+   "from": 288,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "FORCE *HIM LONG*",
+   "view": [
+    0,
+    52
+   ],
+   "blue": {
+    "f": "4-2-3-1",
+    "block": "high",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      34,
+      13
+     ],
+     [
+      26,
+      34,
+      13
+     ],
+     [
+      48,
+      30,
+      8
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      10,
+      32.60000000000001
+     ],
+     [
+      26,
+      10,
+      32.60000000000001
+     ],
+     [
+      44,
+      7.5,
+      25.5
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      58,
+      32.60000000000001
+     ],
+     [
+      26,
+      58,
+      32.60000000000001
+     ],
+     [
+      44,
+      60.5,
+      25.5
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      34,
+      29.80000000000001
+     ],
+     [
+      26,
+      34,
+      29.80000000000001
+     ],
+     [
+      44,
+      25.1,
+      20.2
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o5"
+    ],
+    [
+     8,
+     "o5"
+    ],
+    [
+     22,
+     "o1"
+    ],
+    [
+     52,
+     "o1"
+    ],
+    [
+     64,
+     34,
+     52
+    ],
+    [
+     268,
+     34,
+     52
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      24,
+      19
+     ],
+     "to": [
+      34.6,
+      5.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      13
+     ],
+     "to": [
+      30,
+      8
+     ],
+     "at": 26,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      5
+     ],
+     "to": [
+      34,
+      52
+     ],
+     "at": 52,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "BACK PASS",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "LONG & RUSHED",
+     "at": 56,
+     "color": "#F5C518"
+    }
+   ],
+   "shadows": [
+    {
+     "from": "b9",
+     "to": "o4",
+     "at": 26
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 425,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONE OPTION: *LONG*.",
+   "size": 140,
+   "from": 621,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "GOALKEEPER LONG BALLS",
+   "bars": [
+    {
+     "label": "Not pressed",
+     "a": 38,
+     "max": 100,
+     "unit": "%"
+    },
+    {
+     "label": "Pressed on a curve",
+     "a": 71,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 745,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "STRAIGHT = *HE PASSES AROUND*.",
+   "size": 104,
+   "from": 869,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Back to the keeper? Curve the press and force him long.",
+   "from": 992,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1120,
+   "seg": "S9"
+  }
+ ]
+}

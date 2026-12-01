@@ -1,0 +1,427 @@
+{
+ "id": "v53",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed2",
+ "title": "The False Nine",
+ "cover": "THE *FALSE* NINE",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 2.689,
+   "en": "What if your striker never stays up front?"
+  },
+  {
+   "id": "S2",
+   "start": 4.589,
+   "end": 9.154,
+   "en": "The false nine drops into midfield. Now the centre-backs have a problem."
+  },
+  {
+   "id": "S3",
+   "start": 11.054,
+   "end": 15.449,
+   "en": "Follow him, and a hole opens behind. Stay, and he turns free."
+  },
+  {
+   "id": "S4",
+   "start": 17.349,
+   "end": 21.786,
+   "en": "Watch: our nine drops, their centre-back follows, and the space appears."
+  },
+  {
+   "id": "S5",
+   "start": 23.686,
+   "end": 27.483,
+   "en": "The winger cuts into that space, and one pass puts him through."
+  },
+  {
+   "id": "S6",
+   "start": 29.383,
+   "end": 33.479,
+   "en": "With a false nine, the team gets one extra man in midfield."
+  },
+  {
+   "id": "S7",
+   "start": 35.379,
+   "end": 38.729,
+   "en": "It only works if the wingers attack the space he leaves."
+  },
+  {
+   "id": "S8",
+   "start": 40.629,
+   "end": 44.063,
+   "en": "Drop the nine, drag the centre-back, and send the winger through."
+  },
+  {
+   "id": "S9",
+   "start": 45.963,
+   "end": 52.278,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "YOUR 9 *NEVER* STAYS UP.",
+   "kicker": "ROLE GUIDE",
+   "size": 116,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE CBs HAVE A *PROBLEM*.",
+   "size": 116,
+   "from": 112,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "FOLLOW = *HOLE*. STAY = *FREE*.",
+   "size": 108,
+   "from": 273,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE 9 *DROPS*",
+   "view": [
+    9,
+    73
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      34,
+      43
+     ],
+     [
+      8,
+      34,
+      43
+     ],
+     [
+      30,
+      34,
+      40
+     ]
+    ],
+    "o4": [
+     [
+      0,
+      44,
+      19
+     ],
+     [
+      34,
+      44,
+      19
+     ],
+     [
+      52,
+      34.7,
+      38.6
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b8"
+    ],
+    [
+     56,
+     "b8"
+    ],
+    [
+     70,
+     "b9"
+    ],
+    [
+     274,
+     "b9"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      34,
+      40
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      46,
+      63
+     ],
+     "to": [
+      34.6,
+      40.6
+     ],
+     "at": 56,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "CB FOLLOWS",
+     "at": 38,
+     "color": "#FF4D4F"
+    }
+   ],
+   "pens": [
+    {
+     "id": "o4",
+     "at": 40
+    }
+   ],
+   "zones": [
+    {
+     "x": 30,
+     "y": 12,
+     "w": 22,
+     "h": 12,
+     "label": "HOLE",
+     "at": 56,
+     "color": "#F5C518",
+     "fill": 0.18
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 431,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "WINGER *INTO THE HOLE*",
+   "view": [
+    0,
+    57
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      8,
+      60,
+      47
+     ],
+     [
+      30,
+      46,
+      16
+     ],
+     [
+      52,
+      46,
+      16
+     ],
+     [
+      76,
+      40,
+      8
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b9"
+    ],
+    [
+     34,
+     "b9"
+    ],
+    [
+     48,
+     "b7"
+    ],
+    [
+     52,
+     "b7"
+    ],
+    [
+     76,
+     "b7"
+    ],
+    [
+     80,
+     "b7"
+    ],
+    [
+     92,
+     34,
+     0
+    ],
+    [
+     296,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      60,
+      47
+     ],
+     "to": [
+      46,
+      16
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      46.6,
+      16.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      40,
+      8
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 80,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "THROUGH",
+     "at": 38,
+     "color": "#F5C518"
+    },
+    {
+     "text": "GOAL",
+     "at": 84,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    92
+   ],
+   "bursts": [
+    {
+     "at": 92,
+     "pos": [
+      34,
+      0
+     ]
+    }
+   ],
+   "from": 589,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "PLAYERS IN MIDFIELD",
+   "bars": [
+    {
+     "label": "Classic 9",
+     "a": 3,
+     "max": 5,
+     "unit": ""
+    },
+    {
+     "label": "False 9",
+     "a": 4,
+     "max": 5,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 732,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "WINGERS *MUST* ATTACK THE SPACE.",
+   "size": 100,
+   "from": 881,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Drop the nine, drag the centre-back, send the winger through.",
+   "from": 1013,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1146,
+   "seg": "S9"
+  }
+ ]
+}

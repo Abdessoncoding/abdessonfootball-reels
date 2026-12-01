@@ -71,7 +71,7 @@ export const Radar: React.FC<{s: Any}> = ({s}) => {
         {s.b && <polygon points={poly(s.b.vals, pb)} fill={C.orange} fillOpacity={0.22} stroke={C.orange} strokeWidth={5} />}
         {s.axes.map((a: string, i: number) => {
           const [x, y] = pt(i, 1.2);
-          return <text key={a} x={x} y={y + 10} textAnchor="middle" fontFamily="Inter" fontWeight={800} fontSize={28} fill={s.hl === i ? C.yellow : C.text}>{a}</text>;
+          return <text key={a} x={x} y={y + 10} textAnchor="middle" fontFamily="Inter, Cairo" fontWeight={800} fontSize={28} fill={s.hl === i ? C.yellow : C.text}>{a}</text>;
         })}
         {s.a.vals.map((v: number, i: number) => { const [x, y] = pt(i, (v / 100) * pa); return <circle key={i} cx={x} cy={y} r={8} fill={C.cyan} />; })}
       </svg>
@@ -117,7 +117,7 @@ export const Network: React.FC<{s: Any}> = ({s}) => {
           return (
             <g key={id} opacity={t}>
               <circle cx={n[0] * k} cy={n[1] * k} r={(10 + n[2] / 6) * t} fill={key ? C.yellow : C.blue} stroke="#fff" strokeWidth={3} />
-              <text x={n[0] * k} y={n[1] * k + 8} textAnchor="middle" fontFamily="Inter" fontWeight={800} fontSize={22} fill={key ? C.navy900 : '#fff'}>{id}</text>
+              <text x={n[0] * k} y={n[1] * k + 8} textAnchor="middle" fontFamily="Inter, Cairo" fontWeight={800} fontSize={22} fill={key ? C.navy900 : '#fff'}>{id}</text>
             </g>
           );
         })}
@@ -189,7 +189,7 @@ export const GoalFrame: React.FC<{s: Any}> = ({s}) => {
           return (
             <g key={`${r}${c}`}>
               <rect x={x + 4} y={y + 4} width={gw / 3 - 8} height={gh / 2 - 8} rx={8} fill={hot ? C.yellow : C.red} fillOpacity={(0.12 + 0.6 * (v / mx)) * t} />
-              <text x={x + gw / 6} y={y + gh / 4 + 18} textAnchor="middle" fontFamily="Montserrat" fontWeight={800} fontSize={52} fill={hot ? C.yellow : C.text} opacity={t}>{Math.round(v * t)}%</text>
+              <text x={x + gw / 6} y={y + gh / 4 + 18} textAnchor="middle" fontFamily="Montserrat, Cairo" fontWeight={800} fontSize={52} fill={hot ? C.yellow : C.text} opacity={t}>{Math.round(v * t)}%</text>
             </g>
           );
         }))}

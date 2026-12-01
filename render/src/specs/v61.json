@@ -1,0 +1,331 @@
+{
+ "id": "v61",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed6",
+ "title": "Defending the Near Post",
+ "cover": "DEFEND THE *NEAR POST*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.011,
+   "en": "Most corner goals come from one small area. The near post."
+  },
+  {
+   "id": "S2",
+   "start": 5.911,
+   "end": 9.794,
+   "en": "If the first ball is won there, the whole defence is in trouble."
+  },
+  {
+   "id": "S3",
+   "start": 11.694,
+   "end": 15.747,
+   "en": "So put your best header at the near post, in a zone, not on a man."
+  },
+  {
+   "id": "S4",
+   "start": 17.647,
+   "end": 21.999,
+   "en": "Watch: driven corner, our zonal defender attacks the ball first."
+  },
+  {
+   "id": "S5",
+   "start": 23.899,
+   "end": 27.014,
+   "en": "Clear, wide and high. Never back into the middle."
+  },
+  {
+   "id": "S6",
+   "start": 28.914,
+   "end": 33.394,
+   "en": "Teams with a near-post zonal player concede fewer goals from corners."
+  },
+  {
+   "id": "S7",
+   "start": 35.294,
+   "end": 39.774,
+   "en": "He must attack the ball, not wait for it. Step forward on the delivery."
+  },
+  {
+   "id": "S8",
+   "start": 41.674,
+   "end": 45.343,
+   "en": "Best header at the near post, attack the ball, clear it wide."
+  },
+  {
+   "id": "S9",
+   "start": 47.243,
+   "end": 53.558,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "ONE AREA. *MOST* CORNER GOALS.",
+   "kicker": "DEFENDING SET PIECES",
+   "size": 104,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "WIN *THE FIRST* BALL.",
+   "size": 130,
+   "from": 145,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "ZONE, *NOT* A MAN.",
+   "size": 136,
+   "sub": "Your best header guards it",
+   "from": 289,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "ATTACK *THE BALL*",
+   "view": [
+    0,
+    52
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "o7": [
+     [
+      0,
+      66,
+      1
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      37,
+      6
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      33,
+      7
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      30,
+      8
+     ]
+    ],
+    "b1": [
+     [
+      0,
+      34,
+      2
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      40,
+      12
+     ],
+     [
+      8,
+      40,
+      12
+     ],
+     [
+      30,
+      38,
+      6
+     ]
+    ],
+    "o10": [
+     [
+      0,
+      30,
+      12
+     ]
+    ],
+    "o5": [
+     [
+      0,
+      34,
+      14
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o7"
+    ],
+    [
+     34,
+     "o7"
+    ],
+    [
+     48,
+     "b5"
+    ],
+    [
+     52,
+     "b5"
+    ],
+    [
+     64,
+     62,
+     22
+    ],
+    [
+     268,
+     62,
+     22
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      40,
+      12
+     ],
+     "to": [
+      38,
+      6
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      66,
+      1
+     ],
+     "to": [
+      37.6,
+      6.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      37,
+      6
+     ],
+     "to": [
+      62,
+      22
+     ],
+     "at": 52,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "FIRST CONTACT",
+     "at": 38,
+     "color": "#3BD16F"
+    },
+    {
+     "text": "CLEAR WIDE",
+     "at": 56,
+     "color": "#F5C518"
+    }
+   ],
+   "pens": [
+    {
+     "id": "b5",
+     "at": 40
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 438,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "WIDE · HIGH · *NEVER* MIDDLE.",
+   "size": 104,
+   "from": 594,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "GOALS CONCEDED FROM CORNERS / SEASON",
+   "bars": [
+    {
+     "label": "No near-post zone",
+     "a": 9,
+     "max": 12,
+     "unit": ""
+    },
+    {
+     "label": "Near-post zone",
+     "a": 5,
+     "max": 12,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 720,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "STEP *INTO* THE DELIVERY.",
+   "size": 118,
+   "from": 879,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Best header at the near post. Attack the ball. Clear it wide.",
+   "from": 1039,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1178,
+   "seg": "S9"
+  }
+ ]
+}

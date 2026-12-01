@@ -1,0 +1,376 @@
+{
+ "id": "v86",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed5",
+ "title": "Counter: Run the Channels",
+ "cover": "COUNTER: RUN *THE CHANNELS*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.606,
+   "en": "On the counter, the worst run is straight at the centre-backs."
+  },
+  {
+   "id": "S2",
+   "start": 5.506,
+   "end": 9.367,
+   "en": "Run into the channels, the gaps between centre-back and full-back."
+  },
+  {
+   "id": "S3",
+   "start": 11.267,
+   "end": 14.553,
+   "en": "Now every defender has to turn sideways and decide."
+  },
+  {
+   "id": "S4",
+   "start": 16.453,
+   "end": 21.679,
+   "en": "Watch: we win the ball, two runners split into the channels, the carrier goes central."
+  },
+  {
+   "id": "S5",
+   "start": 23.579,
+   "end": 26.63,
+   "en": "Three lanes, two defenders. Somebody is free."
+  },
+  {
+   "id": "S6",
+   "start": 28.53,
+   "end": 31.901,
+   "en": "Counter-attacks with three lanes produce far more shots."
+  },
+  {
+   "id": "S7",
+   "start": 33.801,
+   "end": 37.47,
+   "en": "The carrier keeps the middle. Runners keep the width of the box."
+  },
+  {
+   "id": "S8",
+   "start": 39.37,
+   "end": 43.85,
+   "en": "Carrier central, runners in the channels. Three lanes, every counter."
+  },
+  {
+   "id": "S9",
+   "start": 45.75,
+   "end": 51.19,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "NEVER RUN *AT* THE CBs.",
+   "kicker": "COUNTER-ATTACK",
+   "size": 118,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "RUN *THE CHANNELS*.",
+   "size": 140,
+   "from": 135,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "DEFENDERS *TURN* AND DECIDE.",
+   "size": 114,
+   "from": 279,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THREE *LANES*",
+   "view": [
+    0,
+    66
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "b8": [
+     [
+      0,
+      34,
+      56
+     ],
+     [
+      8,
+      34,
+      56
+     ],
+     [
+      32,
+      34,
+      40
+     ],
+     [
+      36,
+      34,
+      40
+     ],
+     [
+      60,
+      34,
+      26
+     ]
+    ],
+    "o4": [
+     [
+      0,
+      40,
+      30
+     ]
+    ],
+    "o5": [
+     [
+      0,
+      28,
+      30
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      8,
+      47
+     ],
+     [
+      8,
+      8,
+      47
+     ],
+     [
+      30,
+      16,
+      30
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      8,
+      60,
+      47
+     ],
+     [
+      30,
+      52,
+      30
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b8"
+    ],
+    [
+     8,
+     "b8"
+    ],
+    [
+     32,
+     "b8"
+    ],
+    [
+     36,
+     "b8"
+    ],
+    [
+     60,
+     "b8"
+    ],
+    [
+     64,
+     "b8"
+    ],
+    [
+     78,
+     "b7"
+    ],
+    [
+     82,
+     "b7"
+    ],
+    [
+     94,
+     38,
+     0
+    ],
+    [
+     298,
+     38,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      8,
+      47
+     ],
+     "to": [
+      16,
+      30
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      60,
+      47
+     ],
+     "to": [
+      52,
+      30
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      26
+     ],
+     "to": [
+      52.6,
+      30.6
+     ],
+     "at": 64,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      52,
+      30
+     ],
+     "to": [
+      38,
+      0
+     ],
+     "at": 82,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "3 LANES",
+     "at": 12,
+     "color": "#F5C518"
+    },
+    {
+     "text": "FREE",
+     "at": 68,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "shake": [
+    94
+   ],
+   "bursts": [
+    {
+     "at": 94,
+     "pos": [
+      38,
+      0
+     ]
+    }
+   ],
+   "from": 408,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "3 LANES. *2* DEFENDERS.",
+   "size": 128,
+   "from": 586,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "SHOTS PER COUNTER",
+   "bars": [
+    {
+     "label": "1–2 lanes",
+     "a": 0.3,
+     "max": 1,
+     "unit": ""
+    },
+    {
+     "label": "3 lanes",
+     "a": 0.7,
+     "max": 1,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 710,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "CARRIER *CENTRAL*.",
+   "size": 150,
+   "from": 842,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Carrier central, runners in the channels. Three lanes, every counter.",
+   "from": 981,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1141,
+   "seg": "S9"
+  }
+ ]
+}

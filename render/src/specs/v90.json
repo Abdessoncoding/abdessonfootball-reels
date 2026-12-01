@@ -1,0 +1,167 @@
+{
+ "id": "v90",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed1",
+ "title": "PPDA: How Hard Do They Press?",
+ "cover": "*PPDA*: HOW HARD DO THEY PRESS?",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.502,
+   "en": "One number tells you how aggressively a team presses. PPDA."
+  },
+  {
+   "id": "S2",
+   "start": 5.753,
+   "end": 12.409,
+   "en": "Passes per defensive action: how many passes the opponent makes before you win, tackle or foul."
+  },
+  {
+   "id": "S3",
+   "start": 13.661,
+   "end": 18.695,
+   "en": "Low PPDA means you press hard. High PPDA means you sit back."
+  },
+  {
+   "id": "S4",
+   "start": 19.946,
+   "end": 25.322,
+   "en": "An aggressive pressing team might allow eight passes. A deep team, fifteen or more."
+  },
+  {
+   "id": "S5",
+   "start": 26.574,
+   "end": 30.307,
+   "en": "Measure it only in the opponent's half, where pressing happens."
+  },
+  {
+   "id": "S6",
+   "start": 31.558,
+   "end": 35.441,
+   "en": "Use it to scout your next opponent: will they press you, or wait?"
+  },
+  {
+   "id": "S7",
+   "start": 36.692,
+   "end": 40.874,
+   "en": "But it doesn't say if the pressing works. Combine it with turnovers won."
+  },
+  {
+   "id": "S8",
+   "start": 42.125,
+   "end": 48.098,
+   "en": "Low PPDA, hard press. High PPDA, deep block. Know before kick-off."
+  },
+  {
+   "id": "S9",
+   "start": 49.349,
+   "end": 55.6,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "ONE NUMBER. *HOW HARD*?",
+   "kicker": "DATA",
+   "size": 124,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "PASSES ÷ *DEFENSIVE ACTIONS*",
+   "size": 100,
+   "from": 141,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "LOW = *PRESS*. HIGH = *SIT*.",
+   "size": 112,
+   "from": 339,
+   "seg": "S3"
+  },
+  {
+   "type": "stats",
+   "header": "PPDA · LOWER = MORE PRESSING",
+   "bars": [
+    {
+     "label": "Pressing team",
+     "a": 8,
+     "max": 20,
+     "unit": ""
+    },
+    {
+     "label": "Mid-block team",
+     "a": 12,
+     "max": 20,
+     "unit": ""
+    },
+    {
+     "label": "Deep block team",
+     "a": 17,
+     "max": 20,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 496,
+   "seg": "S4"
+  },
+  {
+   "type": "heatmap",
+   "header": "MEASURE IT *HERE*",
+   "maps": [
+    {
+     "label": "OPPONENT'S HALF ONLY",
+     "dir": true,
+     "color": "#F5C518",
+     "blobs": [
+      [
+       34,
+       26,
+       30,
+       20
+      ]
+     ]
+    }
+   ],
+   "from": 661,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "PRESS YOU? *OR WAIT*?",
+   "size": 124,
+   "from": 786,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "+ TURNOVERS *WON*.",
+   "size": 136,
+   "sub": "PPDA alone doesn't show success",
+   "from": 914,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Low PPDA, hard press. High PPDA, deep block. Know before kick-off.",
+   "from": 1050,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1231,
+   "seg": "S9"
+  }
+ ]
+}

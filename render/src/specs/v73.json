@@ -1,0 +1,342 @@
+{
+ "id": "v73",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed6",
+ "title": "The Decoy Run",
+ "cover": "THE *DECOY* RUN",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 2.966,
+   "en": "Some of the best runs never receive the ball."
+  },
+  {
+   "id": "S2",
+   "start": 4.866,
+   "end": 9.645,
+   "en": "The decoy run drags a defender away to create space for someone else."
+  },
+  {
+   "id": "S3",
+   "start": 11.545,
+   "end": 14.339,
+   "en": "The runner knows he won't get it. That's the point."
+  },
+  {
+   "id": "S4",
+   "start": 16.239,
+   "end": 22.191,
+   "en": "Watch: our nine runs to the near post, the centre-back follows, and the far side opens."
+  },
+  {
+   "id": "S5",
+   "start": 24.091,
+   "end": 27.313,
+   "en": "The ten arrives into the space the nine created."
+  },
+  {
+   "id": "S6",
+   "start": 29.213,
+   "end": 33.394,
+   "en": "Analysts count decoy runs because the stats sheet never shows them."
+  },
+  {
+   "id": "S7",
+   "start": 35.294,
+   "end": 39.155,
+   "en": "The decoy must look real. A lazy run drags nobody."
+  },
+  {
+   "id": "S8",
+   "start": 41.055,
+   "end": 45.279,
+   "en": "Run hard, drag a defender, and create the goal for someone else."
+  },
+  {
+   "id": "S9",
+   "start": 47.179,
+   "end": 53.43,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "THE BEST RUNS *NEVER* GET THE BALL.",
+   "kicker": "MOVEMENT",
+   "size": 100,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "DRAG A *DEFENDER*.",
+   "size": 140,
+   "from": 119,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "HE WON'T GET IT. *THAT'S* THE POINT.",
+   "size": 104,
+   "from": 286,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *DECOY*",
+   "view": [
+    0,
+    63
+   ],
+   "blue": {
+    "f": "4-2-3-1",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      60,
+      18
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      41
+     ],
+     [
+      8,
+      34,
+      41
+     ],
+     [
+      30,
+      42,
+      8
+     ]
+    ],
+    "o4": [
+     [
+      0,
+      44,
+      19
+     ],
+     [
+      8,
+      44,
+      19
+     ],
+     [
+      30,
+      42,
+      10
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      34,
+      53
+     ],
+     [
+      34,
+      34,
+      53
+     ],
+     [
+      56,
+      28,
+      14
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     60,
+     "b7"
+    ],
+    [
+     74,
+     "b10"
+    ],
+    [
+     78,
+     "b10"
+    ],
+    [
+     90,
+     32,
+     0
+    ],
+    [
+     294,
+     32,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      41
+     ],
+     "to": [
+      42,
+      8
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      44,
+      19
+     ],
+     "to": [
+      42,
+      10
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      53
+     ],
+     "to": [
+      28,
+      14
+     ],
+     "at": 34,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      60,
+      18
+     ],
+     "to": [
+      28.6,
+      14.6
+     ],
+     "at": 60,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      28,
+      14
+     ],
+     "to": [
+      32,
+      0
+     ],
+     "at": 78,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "CB FOLLOWS",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "SPACE FOR THE 10",
+     "at": 64,
+     "color": "#F5C518"
+    }
+   ],
+   "zones": [
+    {
+     "x": 22,
+     "y": 8,
+     "w": 16,
+     "h": 10,
+     "label": "",
+     "at": 34,
+     "color": "#F5C518",
+     "fill": 0.18
+    }
+   ],
+   "shake": [
+    90
+   ],
+   "bursts": [
+    {
+     "at": 90,
+     "pos": [
+      32,
+      0
+     ]
+    }
+   ],
+   "from": 403,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE 10 *ARRIVES*.",
+   "size": 150,
+   "from": 599,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "STATS *NEVER* SHOW IT.",
+   "size": 126,
+   "from": 727,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "A LAZY RUN *DRAGS NOBODY*.",
+   "size": 110,
+   "from": 879,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Run hard, drag a defender, create the goal for someone else.",
+   "from": 1023,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1176,
+   "seg": "S9"
+  }
+ ]
+}

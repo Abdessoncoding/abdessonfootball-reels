@@ -1,0 +1,276 @@
+{
+ "id": "v68",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed5",
+ "title": "Back Three vs Two Strikers",
+ "cover": "BACK 3 vs *2 STRIKERS*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.734,
+   "en": "Two strikers against your back three. Who's the spare man?"
+  },
+  {
+   "id": "S2",
+   "start": 5.634,
+   "end": 9.282,
+   "en": "Two centre-backs mark the strikers. The third one is free."
+  },
+  {
+   "id": "S3",
+   "start": 11.182,
+   "end": 15.321,
+   "en": "That free defender can cover, or step into midfield with the ball."
+  },
+  {
+   "id": "S4",
+   "start": 17.221,
+   "end": 21.167,
+   "en": "Watch: middle centre-back carries forward, nobody presses him."
+  },
+  {
+   "id": "S5",
+   "start": 23.067,
+   "end": 27.462,
+   "en": "Now it's eleven versus ten in midfield. He finds the free eight."
+  },
+  {
+   "id": "S6",
+   "start": 29.362,
+   "end": 32.861,
+   "en": "A spare man at the back is the safest way to build up."
+  },
+  {
+   "id": "S7",
+   "start": 34.761,
+   "end": 38.387,
+   "en": "If the opponent adds a third presser, go long behind him."
+  },
+  {
+   "id": "S8",
+   "start": 40.287,
+   "end": 43.807,
+   "en": "Mark two, keep one spare, and let the spare man step in."
+  },
+  {
+   "id": "S9",
+   "start": 45.707,
+   "end": 52.022,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "WHO'S *THE SPARE* MAN?",
+   "kicker": "SYSTEMS",
+   "size": 124,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "2 MARK. *1* IS FREE.",
+   "size": 136,
+   "from": 138,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "COVER OR *STEP IN*.",
+   "size": 134,
+   "from": 277,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE CB *STEPS IN*",
+   "view": [
+    40,
+    97
+   ],
+   "blue": {
+    "f": "3-4-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b5": [
+     [
+      0,
+      34,
+      87
+     ],
+     [
+      8,
+      34,
+      87
+     ],
+     [
+      32,
+      34,
+      66
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      42,
+      67
+     ],
+     [
+      54,
+      42,
+      67
+     ],
+     [
+      78,
+      40,
+      50
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b5"
+    ],
+    [
+     8,
+     "b5"
+    ],
+    [
+     32,
+     "b5"
+    ],
+    [
+     36,
+     "b5"
+    ],
+    [
+     50,
+     "b8"
+    ],
+    [
+     54,
+     "b8"
+    ],
+    [
+     78,
+     "b8"
+    ],
+    [
+     282,
+     "b8"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      66
+     ],
+     "to": [
+      42.6,
+      67.6
+     ],
+     "at": 36,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "NOBODY PRESSES HIM",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "FREE 8",
+     "at": 40,
+     "color": "#F5C518"
+    }
+   ],
+   "pens": [
+    {
+     "id": "b5",
+     "at": 14
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 428,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "+1 *IN MIDFIELD*.",
+   "size": 140,
+   "from": 574,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "BUILD-UPS REACHING MIDFIELD",
+   "bars": [
+    {
+     "label": "Back 2 vs 2 strikers",
+     "a": 41,
+     "max": 100,
+     "unit": "%"
+    },
+    {
+     "label": "Back 3 vs 2 strikers",
+     "a": 68,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 731,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "3 PRESS? *GO LONG*.",
+   "size": 140,
+   "from": 866,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Mark two, keep one spare, and let the spare man step in.",
+   "from": 1004,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1140,
+   "seg": "S9"
+  }
+ ]
+}

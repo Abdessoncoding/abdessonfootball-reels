@@ -1,0 +1,387 @@
+{
+ "id": "v74",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed5",
+ "title": "Width and Depth",
+ "cover": "*STRETCH* THE PITCH",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.329,
+   "en": "Want space in the middle? Put players on the edges."
+  },
+  {
+   "id": "S2",
+   "start": 5.229,
+   "end": 8.855,
+   "en": "Two wingers touching the touchlines stretch the back four wide."
+  },
+  {
+   "id": "S3",
+   "start": 10.755,
+   "end": 14.041,
+   "en": "A striker on the last line pushes the defence deep."
+  },
+  {
+   "id": "S4",
+   "start": 15.941,
+   "end": 20.527,
+   "en": "Watch: the defence spreads to cover the width, and gaps open in the centre."
+  },
+  {
+   "id": "S5",
+   "start": 22.427,
+   "end": 25.414,
+   "en": "Our ten receives in the gap with time to turn."
+  },
+  {
+   "id": "S6",
+   "start": 27.314,
+   "end": 30.514,
+   "en": "Teams with width create bigger gaps between defenders."
+  },
+  {
+   "id": "S7",
+   "start": 32.414,
+   "end": 36.702,
+   "en": "Wide players: chalk on your boots. Don't drift inside too early."
+  },
+  {
+   "id": "S8",
+   "start": 38.602,
+   "end": 43.402,
+   "en": "Width and depth outside, space inside. Stretch first, then play through."
+  },
+  {
+   "id": "S9",
+   "start": 45.302,
+   "end": 50.742,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "SPACE IN THE MIDDLE? *GO WIDE*.",
+   "kicker": "PRINCIPLES",
+   "size": 108,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "WINGERS *ON* THE LINE.",
+   "size": 128,
+   "from": 128,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE 9 *PINS* THEM DEEP.",
+   "size": 124,
+   "from": 266,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "GAPS *OPEN*",
+   "view": [
+    12,
+    81
+   ],
+   "blue": {
+    "f": "4-2-3-1",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b11": [
+     [
+      0,
+      10,
+      55
+     ],
+     [
+      8,
+      10,
+      55
+     ],
+     [
+      30,
+      3,
+      30
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      58,
+      55
+     ],
+     [
+      8,
+      58,
+      55
+     ],
+     [
+      30,
+      65,
+      30
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      41
+     ],
+     [
+      8,
+      34,
+      41
+     ],
+     [
+      30,
+      34,
+      22
+     ]
+    ],
+    "o2": [
+     [
+      0,
+      7,
+      24
+     ],
+     [
+      34,
+      7,
+      24
+     ],
+     [
+      56,
+      10,
+      22
+     ]
+    ],
+    "o3": [
+     [
+      0,
+      61,
+      24
+     ],
+     [
+      34,
+      61,
+      24
+     ],
+     [
+      56,
+      58,
+      22
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     60,
+     "b6"
+    ],
+    [
+     74,
+     "b10"
+    ],
+    [
+     278,
+     "b10"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      10,
+      55
+     ],
+     "to": [
+      3,
+      30
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      58,
+      55
+     ],
+     "to": [
+      65,
+      30
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      41
+     ],
+     "to": [
+      34,
+      22
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      7,
+      24
+     ],
+     "to": [
+      10,
+      22
+     ],
+     "at": 34,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      61,
+      24
+     ],
+     "to": [
+      58,
+      22
+     ],
+     "at": 34,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      26,
+      71
+     ],
+     "to": [
+      34.6,
+      53.6
+     ],
+     "at": 60,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "WIDTH",
+     "at": 12,
+     "color": "#F5C518"
+    },
+    {
+     "text": "GAP",
+     "at": 38,
+     "color": "#22D3EE"
+    }
+   ],
+   "gaps": [
+    {
+     "a": "o5",
+     "b": "o2",
+     "at": 34
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 396,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "TIME *TO TURN*.",
+   "size": 150,
+   "from": 558,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "AVERAGE GAP BETWEEN DEFENDERS",
+   "bars": [
+    {
+     "label": "Narrow attack",
+     "a": 8,
+     "max": 16,
+     "unit": " m"
+    },
+    {
+     "label": "Wide attack",
+     "a": 13,
+     "max": 16,
+     "unit": " m",
+     "hl": true
+    }
+   ],
+   "from": 680,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "CHALK *ON YOUR BOOTS*.",
+   "size": 118,
+   "from": 807,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Width and depth outside, space inside. Stretch first, then play through.",
+   "from": 962,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1130,
+   "seg": "S9"
+  }
+ ]
+}

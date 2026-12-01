@@ -1,0 +1,287 @@
+{
+ "id": "v106",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed3",
+ "title": "Wingers Who Track Back",
+ "cover": "WINGERS WHO *TRACK BACK*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.609,
+   "en": "A winger who doesn't defend leaves his full-back in a two-versus-one."
+  },
+  {
+   "id": "S2",
+   "start": 6.509,
+   "end": 10.221,
+   "en": "When their full-back overlaps, our winger must follow him."
+  },
+  {
+   "id": "S3",
+   "start": 12.121,
+   "end": 13.742,
+   "en": "Not the ball. The runner."
+  },
+  {
+   "id": "S4",
+   "start": 15.642,
+   "end": 20.293,
+   "en": "Watch: their full-back sprints, our winger tracks all the way to the byline."
+  },
+  {
+   "id": "S5",
+   "start": 22.193,
+   "end": 24.838,
+   "en": "Two against two. The cross is blocked."
+  },
+  {
+   "id": "S6",
+   "start": 26.738,
+   "end": 29.618,
+   "en": "Many goals come from overlaps nobody tracked."
+  },
+  {
+   "id": "S7",
+   "start": 31.518,
+   "end": 35.678,
+   "en": "Track the run, then counter. You'll be first to the ball when we win it."
+  },
+  {
+   "id": "S8",
+   "start": 37.578,
+   "end": 41.077,
+   "en": "Follow the runner, not the ball. Then go the other way."
+  },
+  {
+   "id": "S9",
+   "start": 42.977,
+   "end": 48.417,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "NO DEFENDING = *2 v 1*.",
+   "kicker": "DEFENSIVE ROLES",
+   "size": 124,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "FOLLOW *THE OVERLAP*.",
+   "size": 134,
+   "from": 160,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "NOT THE BALL. *THE RUNNER*.",
+   "size": 114,
+   "from": 300,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "TRACK *TO THE BYLINE*",
+   "view": [
+    26,
+    98
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "o11": [
+     [
+      0,
+      16,
+      72
+     ]
+    ],
+    "o3": [
+     [
+      0,
+      61,
+      36.0
+     ],
+     [
+      8,
+      61,
+      36.0
+     ],
+     [
+      30,
+      8,
+      88
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      8,
+      47
+     ],
+     [
+      8,
+      8,
+      47
+     ],
+     [
+      30,
+      10,
+      86
+     ],
+     [
+      52,
+      10,
+      86
+     ],
+     [
+      70,
+      9.1,
+      86.9
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o11"
+    ],
+    [
+     34,
+     "o11"
+    ],
+    [
+     48,
+     "o3"
+    ],
+    [
+     274,
+     "o3"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      61,
+      36.0
+     ],
+     "to": [
+      8,
+      88
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      8,
+      47
+     ],
+     "to": [
+      10,
+      86
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      16,
+      72
+     ],
+     "to": [
+      8.6,
+      88.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "TRACKED",
+     "at": 12,
+     "color": "#F5C518"
+    },
+    {
+     "text": "CROSS BLOCKED",
+     "at": 56,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 388,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "2 v 2. *BLOCKED*.",
+   "size": 150,
+   "from": 552,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "UNTRACKED OVERLAPS *= GOALS*.",
+   "size": 110,
+   "from": 665,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "TRACK. *THEN COUNTER*.",
+   "size": 134,
+   "from": 785,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Follow the runner, not the ball. Then go the other way.",
+   "from": 936,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1071,
+   "seg": "S9"
+  }
+ ]
+}

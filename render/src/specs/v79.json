@@ -1,0 +1,337 @@
+{
+ "id": "v79",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed6",
+ "title": "Target Man and Runners",
+ "cover": "TARGET MAN *+ RUNNERS*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.331,
+   "en": "The long ball isn't lazy if you have a plan for the second touch."
+  },
+  {
+   "id": "S2",
+   "start": 6.231,
+   "end": 9.069,
+   "en": "The target man wins the header. That's step one."
+  },
+  {
+   "id": "S3",
+   "start": 10.969,
+   "end": 14.723,
+   "en": "Two runners must already be moving past him. That's step two."
+  },
+  {
+   "id": "S4",
+   "start": 16.623,
+   "end": 20.911,
+   "en": "Watch: long ball, flick-on, and the runner is behind the defence."
+  },
+  {
+   "id": "S5",
+   "start": 22.811,
+   "end": 26.31,
+   "en": "No midfield build-up needed. Three touches to goal."
+  },
+  {
+   "id": "S6",
+   "start": 28.21,
+   "end": 32.157,
+   "en": "Direct play works when runners arrive before the header, not after."
+  },
+  {
+   "id": "S7",
+   "start": 34.057,
+   "end": 38.515,
+   "en": "Without runners, the target man is alone, and the ball comes straight back."
+  },
+  {
+   "id": "S8",
+   "start": 40.415,
+   "end": 43.722,
+   "en": "Win the header, run before it lands, and attack the flick."
+  },
+  {
+   "id": "S9",
+   "start": 45.622,
+   "end": 51.937,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "LONG BALL ≠ *LAZY*.",
+   "kicker": "DIRECT PLAY",
+   "size": 136,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "STEP 1: *WIN* THE HEADER.",
+   "size": 118,
+   "from": 153,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "STEP 2: *RUNNERS* ALREADY GOING.",
+   "size": 104,
+   "from": 271,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *FLICK-ON*",
+   "view": [
+    0,
+    95
+   ],
+   "blue": {
+    "f": "4-2-3-1",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      34,
+      34
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      34,
+      53
+     ],
+     [
+      8,
+      34,
+      53
+     ],
+     [
+      30,
+      28,
+      20
+     ],
+     [
+      52,
+      28,
+      20
+     ],
+     [
+      76,
+      30,
+      8
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      10,
+      55
+     ],
+     [
+      8,
+      10,
+      55
+     ],
+     [
+      30,
+      18,
+      22
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b5"
+    ],
+    [
+     8,
+     "b5"
+    ],
+    [
+     22,
+     "b9"
+    ],
+    [
+     34,
+     "b9"
+    ],
+    [
+     48,
+     "b10"
+    ],
+    [
+     52,
+     "b10"
+    ],
+    [
+     76,
+     "b10"
+    ],
+    [
+     80,
+     "b10"
+    ],
+    [
+     92,
+     34,
+     0
+    ],
+    [
+     296,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      53
+     ],
+     "to": [
+      28,
+      20
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      10,
+      55
+     ],
+     "to": [
+      18,
+      22
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      44,
+      85
+     ],
+     "to": [
+      34.6,
+      34.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      34
+     ],
+     "to": [
+      28.6,
+      20.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      30,
+      8
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 80,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "HEADER WON",
+     "at": 12,
+     "color": "#F5C518"
+    },
+    {
+     "text": "RUNNER BEHIND",
+     "at": 38,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    92
+   ],
+   "bursts": [
+    {
+     "at": 92,
+     "pos": [
+      34,
+      0
+     ]
+    }
+   ],
+   "from": 413,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "3 TOUCHES *TO GOAL*.",
+   "size": 136,
+   "from": 567,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "RUN *BEFORE* THE HEADER.",
+   "size": 118,
+   "from": 702,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "NO RUNNERS = *BALL COMES BACK*.",
+   "size": 104,
+   "from": 848,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Win the header, run before it lands, attack the flick.",
+   "from": 1007,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1138,
+   "seg": "S9"
+  }
+ ]
+}

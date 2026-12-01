@@ -1,0 +1,384 @@
+{
+ "id": "v80",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed5",
+ "title": "Defending Long Balls",
+ "cover": "DEFEND THE *LONG BALL*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.457,
+   "en": "The opponent goes long every time. How do you kill it?"
+  },
+  {
+   "id": "S2",
+   "start": 5.357,
+   "end": 9.197,
+   "en": "One centre-back attacks the header. The other drops behind him."
+  },
+  {
+   "id": "S3",
+   "start": 11.097,
+   "end": 15.214,
+   "en": "The full-backs tuck in, and the midfield squeezes back towards the ball."
+  },
+  {
+   "id": "S4",
+   "start": 17.114,
+   "end": 21.679,
+   "en": "Watch: our centre-back wins it, and three players are around the drop zone."
+  },
+  {
+   "id": "S5",
+   "start": 23.579,
+   "end": 26.907,
+   "en": "The second ball is ours, and they have nobody left."
+  },
+  {
+   "id": "S6",
+   "start": 28.807,
+   "end": 33.415,
+   "en": "The team with more players around the landing zone wins most second balls."
+  },
+  {
+   "id": "S7",
+   "start": 35.315,
+   "end": 39.454,
+   "en": "Never let both centre-backs jump. One attacks, one covers."
+  },
+  {
+   "id": "S8",
+   "start": 41.354,
+   "end": 45.429,
+   "en": "One attacks, one covers, everyone squeezes the landing zone."
+  },
+  {
+   "id": "S9",
+   "start": 47.329,
+   "end": 52.769,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "THEY GO *LONG*. EVERY TIME.",
+   "kicker": "DEFENDING",
+   "size": 114,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONE *ATTACKS*. ONE *DROPS*.",
+   "size": 118,
+   "from": 131,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "SQUEEZE *THE DROP ZONE*.",
+   "size": 118,
+   "from": 274,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "WIN *THE SECOND* BALL",
+   "view": [
+    48,
+    100
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "o9": [
+     [
+      0,
+      36,
+      70
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      44,
+      85
+     ],
+     [
+      8,
+      44,
+      85
+     ],
+     [
+      30,
+      36,
+      72
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      24,
+      85
+     ],
+     [
+      8,
+      24,
+      85
+     ],
+     [
+      30,
+      30,
+      80
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      34,
+      72
+     ],
+     [
+      8,
+      34,
+      72
+     ],
+     [
+      30,
+      34,
+      62
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      63
+     ],
+     [
+      8,
+      46,
+      63
+     ],
+     [
+      30,
+      42,
+      64
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o4"
+    ],
+    [
+     8,
+     "o4"
+    ],
+    [
+     20,
+     34,
+     70
+    ],
+    [
+     34,
+     "b5"
+    ],
+    [
+     48,
+     "b6"
+    ],
+    [
+     252,
+     "b6"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      44,
+      85
+     ],
+     "to": [
+      36,
+      72
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      24,
+      85
+     ],
+     "to": [
+      30,
+      80
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      72
+     ],
+     "to": [
+      34,
+      62
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      46,
+      63
+     ],
+     "to": [
+      42,
+      64
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      44,
+      19
+     ],
+     "to": [
+      34,
+      70
+     ],
+     "at": 8,
+     "color": "#FF4D4F",
+     "frames": 8
+    },
+    {
+     "from": [
+      36,
+      72
+     ],
+     "to": [
+      34.6,
+      62.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "3 AROUND IT",
+     "at": 38,
+     "color": "#3BD16F"
+    }
+   ],
+   "zones": [
+    {
+     "x": 24,
+     "y": 58,
+     "w": 22,
+     "h": 16,
+     "label": "DROP ZONE",
+     "at": 8,
+     "color": "#F5C518",
+     "fill": 0.18
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 425,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "THEY HAVE *NOBODY* LEFT.",
+   "size": 124,
+   "from": 586,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "SECOND BALLS WON",
+   "bars": [
+    {
+     "label": "Outnumbered at landing",
+     "a": 34,
+     "max": 100,
+     "unit": "%"
+    },
+    {
+     "label": "Overload at landing",
+     "a": 66,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 717,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "NEVER *BOTH* CBs.",
+   "size": 140,
+   "from": 880,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "One attacks, one covers, everyone squeezes the landing zone.",
+   "from": 1031,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1180,
+   "seg": "S9"
+  }
+ ]
+}

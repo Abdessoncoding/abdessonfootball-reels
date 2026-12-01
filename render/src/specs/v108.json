@@ -1,0 +1,296 @@
+{
+ "id": "v108",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed1",
+ "title": "Follow Every Shot",
+ "cover": "FOLLOW *EVERY* SHOT",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.545,
+   "en": "The easiest goals in football are rebounds. Most players watch them."
+  },
+  {
+   "id": "S2",
+   "start": 6.445,
+   "end": 10.519,
+   "en": "When a teammate shoots, the strikers should already be running at the keeper."
+  },
+  {
+   "id": "S3",
+   "start": 12.419,
+   "end": 16.686,
+   "en": "Keepers parry shots straight back into the danger zone all the time."
+  },
+  {
+   "id": "S4",
+   "start": 18.586,
+   "end": 23.109,
+   "en": "Watch: shot from distance, keeper parries, and our nine is already there."
+  },
+  {
+   "id": "S5",
+   "start": 25.009,
+   "end": 26.95,
+   "en": "Tap-in. Nobody else moved."
+  },
+  {
+   "id": "S6",
+   "start": 28.85,
+   "end": 32.37,
+   "en": "A good share of goals come from second chances in the box."
+  },
+  {
+   "id": "S7",
+   "start": 34.27,
+   "end": 38.366,
+   "en": "Make it a habit in training: every shot, two players follow it in."
+  },
+  {
+   "id": "S8",
+   "start": 40.266,
+   "end": 43.679,
+   "en": "Shot taken? Run at the keeper. The rebound is yours."
+  },
+  {
+   "id": "S9",
+   "start": 45.579,
+   "end": 51.019,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "THE EASIEST GOALS. *MOST WATCH*.",
+   "kicker": "FINISHING",
+   "size": 108,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "SHOT? *RUN* AT THE KEEPER.",
+   "size": 118,
+   "from": 158,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "PARRIES COME *BACK*.",
+   "size": 134,
+   "from": 307,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "ALREADY *THERE*",
+   "view": [
+    0,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {
+    "b8": [
+     [
+      0,
+      40,
+      26
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      30,
+      16
+     ],
+     [
+      8,
+      30,
+      16
+     ],
+     [
+      30,
+      36,
+      8
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b8"
+    ],
+    [
+     8,
+     "b8"
+    ],
+    [
+     20,
+     36,
+     4
+    ],
+    [
+     34,
+     "b1"
+    ],
+    [
+     48,
+     "b9"
+    ],
+    [
+     52,
+     "b9"
+    ],
+    [
+     64,
+     33,
+     0
+    ],
+    [
+     268,
+     33,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      30,
+      16
+     ],
+     "to": [
+      36,
+      8
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      40,
+      26
+     ],
+     "to": [
+      36,
+      4
+     ],
+     "at": 8,
+     "color": "#FF4D4F",
+     "frames": 8
+    },
+    {
+     "from": [
+      34,
+      100
+     ],
+     "to": [
+      36.6,
+      8.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      36,
+      8
+     ],
+     "to": [
+      33,
+      0
+     ],
+     "at": 52,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "FOLLOW IN",
+     "at": 12,
+     "color": "#F5C518"
+    },
+    {
+     "text": "TAP-IN",
+     "at": 56,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    64
+   ],
+   "bursts": [
+    {
+     "at": 64,
+     "pos": [
+      33,
+      0
+     ]
+    }
+   ],
+   "from": 462,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "NOBODY *ELSE* MOVED.",
+   "size": 136,
+   "from": 622,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "GOALS FROM SECOND CHANCES",
+   "bars": [
+    {
+     "label": "Of all open-play goals",
+     "a": 16,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 718,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "EVERY SHOT: *2 FOLLOW*.",
+   "size": 124,
+   "from": 854,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Shot taken? Run at the keeper. The rebound is yours.",
+   "from": 1004,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1136,
+   "seg": "S9"
+  }
+ ]
+}

@@ -1,0 +1,287 @@
+{
+ "id": "v114",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed1",
+ "title": "The First Touch",
+ "cover": "YOUR FIRST TOUCH IS *A PASS*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.246,
+   "en": "Your first touch decides your next action before you even look up."
+  },
+  {
+   "id": "S2",
+   "start": 6.146,
+   "end": 10.647,
+   "en": "A touch under your body stops you. A touch into space moves you forward."
+  },
+  {
+   "id": "S3",
+   "start": 12.547,
+   "end": 16.281,
+   "en": "The best players take the ball away from pressure with one touch."
+  },
+  {
+   "id": "S4",
+   "start": 18.181,
+   "end": 23.13,
+   "en": "Watch: defender behind, first touch across the body, and he's already past."
+  },
+  {
+   "id": "S5",
+   "start": 25.03,
+   "end": 27.206,
+   "en": "No second touch needed to escape."
+  },
+  {
+   "id": "S6",
+   "start": 29.106,
+   "end": 32.498,
+   "en": "Directional first touches save time in tight spaces."
+  },
+  {
+   "id": "S7",
+   "start": 34.398,
+   "end": 38.494,
+   "en": "Decide the direction before the ball arrives. Then touch into it."
+  },
+  {
+   "id": "S8",
+   "start": 40.394,
+   "end": 44.447,
+   "en": "Touch away from pressure, into space, and you've already won time."
+  },
+  {
+   "id": "S9",
+   "start": 46.347,
+   "end": 51.787,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "THE TOUCH *DECIDES* THE NEXT ACTION.",
+   "kicker": "TECHNIQUE",
+   "size": 104,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "UNDER YOU = *STOP*.",
+   "size": 136,
+   "from": 151,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "INTO SPACE = *GO*.",
+   "size": 140,
+   "from": 311,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "ONE TOUCH. *PAST HIM*.",
+   "view": [
+    28,
+    82
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "o6": [
+     [
+      0,
+      42,
+      38
+     ],
+     [
+      26,
+      42,
+      38
+     ],
+     [
+      44,
+      45.7,
+      61.4
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      63
+     ],
+     [
+      48,
+      46,
+      63
+     ],
+     [
+      72,
+      52,
+      50
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     8,
+     "b6"
+    ],
+    [
+     22,
+     "b8"
+    ],
+    [
+     48,
+     "b8"
+    ],
+    [
+     72,
+     "b8"
+    ],
+    [
+     76,
+     "b8"
+    ],
+    [
+     90,
+     "b7"
+    ],
+    [
+     294,
+     "b7"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      72
+     ],
+     "to": [
+      46.6,
+      63.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      52,
+      50
+     ],
+     "to": [
+      60.6,
+      47.6
+     ],
+     "at": 76,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "PRESSURE",
+     "at": 30,
+     "color": "#FF4D4F"
+    },
+    {
+     "text": "ESCAPED",
+     "at": 52,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "ramp": [
+    [
+     0,
+     0
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     86,
+     50
+    ],
+    [
+     600,
+     564
+    ]
+   ],
+   "from": 452,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "NO *SECOND* TOUCH.",
+   "size": 140,
+   "from": 623,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "*TIME* IN TIGHT SPACES.",
+   "size": 128,
+   "from": 725,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "DECIDE *BEFORE* IT ARRIVES.",
+   "size": 118,
+   "from": 857,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Touch away from pressure, into space, and you've already won time.",
+   "from": 1007,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1156,
+   "seg": "S9"
+  }
+ ]
+}

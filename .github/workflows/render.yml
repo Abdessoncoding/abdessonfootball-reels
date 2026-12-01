@@ -18,7 +18,7 @@ jobs:
           python3 - <<'P' >> $GITHUB_OUTPUT
           import json
           ids=[l.strip() for l in open('render/queue.txt') if l.strip() and not l.startswith('#')]
-          b=[' '.join(ids[i:i+3]) for i in range(0,len(ids),3)]
+          b=ids
           print('batches='+json.dumps(b))
           P
       - env: { GH_TOKEN: '${{ github.token }}' }

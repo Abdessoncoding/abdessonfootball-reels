@@ -1,0 +1,312 @@
+{
+ "id": "v57",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed4",
+ "title": "Low Cross or High Cross?",
+ "cover": "LOW CROSS OR *HIGH* CROSS?",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.435,
+   "en": "Same position. Two crosses. Very different results."
+  },
+  {
+   "id": "S2",
+   "start": 5.055,
+   "end": 9.577,
+   "en": "The high cross gives the keeper and the centre-backs time to attack the ball."
+  },
+  {
+   "id": "S3",
+   "start": 11.197,
+   "end": 16.679,
+   "en": "The low cross arrives fast, between keeper and defenders, where nobody wants to touch it."
+  },
+  {
+   "id": "S4",
+   "start": 18.298,
+   "end": 24.058,
+   "en": "Watch: driven low across the six-yard box, and our striker only has to arrive."
+  },
+  {
+   "id": "S5",
+   "start": 25.678,
+   "end": 29.091,
+   "en": "Defenders have to turn and run towards their own goal."
+  },
+  {
+   "id": "S6",
+   "start": 30.71,
+   "end": 35.361,
+   "en": "Low crosses into the box are converted far more often than high ones."
+  },
+  {
+   "id": "S7",
+   "start": 36.98,
+   "end": 40.586,
+   "en": "Unless you have a big target man, keep it low and hard."
+  },
+  {
+   "id": "S8",
+   "start": 42.205,
+   "end": 47.666,
+   "en": "Low and hard between keeper and defenders. Make them defend facing their own goal."
+  },
+  {
+   "id": "S9",
+   "start": 49.285,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "SAME SPOT. *TWO* CROSSES.",
+   "kicker": "FINAL THIRD",
+   "size": 114,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "HIGH = *TIME* TO DEFEND.",
+   "size": 120,
+   "from": 123,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "LOW = *NOBODY* WANTS IT.",
+   "size": 120,
+   "from": 277,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "LOW AND *HARD*",
+   "view": [
+    0,
+    57
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      8,
+      60,
+      47
+     ],
+     [
+      32,
+      62,
+      12
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      43
+     ],
+     [
+      36,
+      34,
+      43
+     ],
+     [
+      58,
+      34,
+      6
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     8,
+     "b7"
+    ],
+    [
+     32,
+     "b7"
+    ],
+    [
+     62,
+     "b7"
+    ],
+    [
+     76,
+     "b9"
+    ],
+    [
+     80,
+     "b9"
+    ],
+    [
+     92,
+     34,
+     0
+    ],
+    [
+     296,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      34,
+      6
+     ],
+     "at": 36,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      62,
+      12
+     ],
+     "to": [
+      34.6,
+      6.6
+     ],
+     "at": 62,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      6
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 80,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "BETWEEN KEEPER & CBs",
+     "at": 66,
+     "color": "#F5C518"
+    },
+    {
+     "text": "TAP-IN",
+     "at": 84,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "shake": [
+    92
+   ],
+   "bursts": [
+    {
+     "at": 92,
+     "pos": [
+      34,
+      0
+     ]
+    }
+   ],
+   "from": 454,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "DEFENDERS FACE *THEIR GOAL*.",
+   "size": 110,
+   "from": 639,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "CROSS CONVERSION",
+   "bars": [
+    {
+     "label": "High cross",
+     "a": 3,
+     "max": 12,
+     "unit": "%"
+    },
+    {
+     "label": "Low cross",
+     "a": 8,
+     "max": 12,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 765,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "NO TARGET MAN? *KEEP IT LOW*.",
+   "size": 104,
+   "from": 921,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Low and hard between keeper and defenders. Make them defend facing their own goal.",
+   "from": 1052,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1229,
+   "seg": "S9"
+  }
+ ]
+}

@@ -1,0 +1,361 @@
+{
+ "id": "v107",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed2",
+ "title": "Zone 14",
+ "cover": "*ZONE 14*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.673,
+   "en": "There's one box on the pitch where the best passes come from. Zone fourteen."
+  },
+  {
+   "id": "S2",
+   "start": 6.573,
+   "end": 10.221,
+   "en": "It's the area right outside the penalty box, in the centre."
+  },
+  {
+   "id": "S3",
+   "start": 12.121,
+   "end": 15.769,
+   "en": "From there, you can shoot, pass through, or switch to either wing."
+  },
+  {
+   "id": "S4",
+   "start": 17.669,
+   "end": 23.557,
+   "en": "Watch: our ten receives in zone fourteen, the centre-backs freeze, and the through ball goes."
+  },
+  {
+   "id": "S5",
+   "start": 25.457,
+   "end": 29.723,
+   "en": "Defenders hate it, because stepping out opens the box behind them."
+  },
+  {
+   "id": "S6",
+   "start": 31.623,
+   "end": 35.591,
+   "en": "A large share of assists come from passes played from this zone."
+  },
+  {
+   "id": "S7",
+   "start": 37.491,
+   "end": 40.99,
+   "en": "Defend it with your six. Attack it with your best passer."
+  },
+  {
+   "id": "S8",
+   "start": 42.89,
+   "end": 47.242,
+   "en": "Get your best passer into zone fourteen. Protect yours with the six."
+  },
+  {
+   "id": "S9",
+   "start": 49.142,
+   "end": 55.393,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "ONE BOX. *THE BEST* PASSES.",
+   "kicker": "PITCH ZONES",
+   "size": 116,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "heatmap",
+   "header": "ZONE *14*",
+   "maps": [
+    {
+     "label": "RIGHT OUTSIDE THE BOX",
+     "dir": true,
+     "color": "#F5C518",
+     "blobs": [
+      [
+       34,
+       22,
+       12,
+       6
+      ]
+     ]
+    }
+   ],
+   "from": 161,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "SHOOT · PASS · *SWITCH*",
+   "size": 124,
+   "from": 300,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "RECEIVE IN *ZONE 14*",
+   "view": [
+    0,
+    81
+   ],
+   "blue": {
+    "f": "4-2-3-1",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {
+    "b10": [
+     [
+      0,
+      34,
+      53
+     ],
+     [
+      8,
+      34,
+      53
+     ],
+     [
+      30,
+      34,
+      24
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      41
+     ],
+     [
+      52,
+      34,
+      41
+     ],
+     [
+      74,
+      40,
+      10
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     34,
+     "b6"
+    ],
+    [
+     48,
+     "b10"
+    ],
+    [
+     78,
+     "b10"
+    ],
+    [
+     92,
+     "b9"
+    ],
+    [
+     96,
+     "b9"
+    ],
+    [
+     108,
+     34,
+     0
+    ],
+    [
+     312,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      53
+     ],
+     "to": [
+      34,
+      24
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      26,
+      71
+     ],
+     "to": [
+      34.6,
+      24.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      41
+     ],
+     "to": [
+      40,
+      10
+     ],
+     "at": 52,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      24
+     ],
+     "to": [
+      40.6,
+      10.6
+     ],
+     "at": 78,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      40,
+      10
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 96,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "CBs FREEZE",
+     "at": 56,
+     "color": "#22D3EE"
+    }
+   ],
+   "zones": [
+    {
+     "x": 24,
+     "y": 18,
+     "w": 20,
+     "h": 10,
+     "label": "ZONE 14",
+     "at": 8,
+     "color": "#F5C518",
+     "fill": 0.18
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "shake": [
+    108
+   ],
+   "bursts": [
+    {
+     "at": 108,
+     "pos": [
+      34,
+      0
+     ]
+    }
+   ],
+   "from": 439,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "STEP OUT = *BOX OPENS*.",
+   "size": 124,
+   "from": 633,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "ASSISTS BY ZONE OF ORIGIN",
+   "bars": [
+    {
+     "label": "Wide areas",
+     "a": 46,
+     "max": 100,
+     "unit": "%"
+    },
+    {
+     "label": "Zone 14",
+     "a": 27,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 788,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "DEFEND IT *WITH YOUR 6*.",
+   "size": 124,
+   "from": 934,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Get your best passer into zone fourteen. Protect yours with the six.",
+   "from": 1069,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1226,
+   "seg": "S9"
+  }
+ ]
+}

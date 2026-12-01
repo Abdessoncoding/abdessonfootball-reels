@@ -1,0 +1,326 @@
+{
+ "id": "v76",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed3",
+ "title": "Always Make a Triangle",
+ "cover": "ALWAYS MAKE A *TRIANGLE*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.673,
+   "en": "The ball carrier should always see two passing options. That's a triangle."
+  },
+  {
+   "id": "S2",
+   "start": 6.573,
+   "end": 9.794,
+   "en": "In a straight line, one defender blocks everything."
+  },
+  {
+   "id": "S3",
+   "start": 11.694,
+   "end": 15.427,
+   "en": "In a triangle, a defender can only block one side."
+  },
+  {
+   "id": "S4",
+   "start": 17.327,
+   "end": 22.81,
+   "en": "Watch: eight, six and left-back form a triangle, and the press can't close all three."
+  },
+  {
+   "id": "S5",
+   "start": 24.71,
+   "end": 28.251,
+   "en": "Pass, move, and a new triangle forms further up."
+  },
+  {
+   "id": "S6",
+   "start": 30.151,
+   "end": 34.141,
+   "en": "Teams that keep triangles lose the ball far less under pressure."
+  },
+  {
+   "id": "S7",
+   "start": 36.041,
+   "end": 40.115,
+   "en": "After you pass, move. A triangle dies if you stand still."
+  },
+  {
+   "id": "S8",
+   "start": 42.015,
+   "end": 46.133,
+   "en": "Two options, always. Pass, move, and build the next triangle."
+  },
+  {
+   "id": "S9",
+   "start": 48.033,
+   "end": 53.473,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "ALWAYS *2* OPTIONS.",
+   "kicker": "POSSESSION",
+   "size": 136,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "A LINE: *1* DEFENDER BLOCKS ALL.",
+   "size": 104,
+   "from": 161,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "A TRIANGLE: *HE PICKS ONE*.",
+   "size": 110,
+   "from": 289,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *TRIANGLE*",
+   "view": [
+    36,
+    90
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b6": [
+     [
+      0,
+      34,
+      72
+     ],
+     [
+      26,
+      34,
+      72
+     ],
+     [
+      48,
+      26,
+      58
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      22,
+      63
+     ],
+     [
+      70,
+      22,
+      63
+     ],
+     [
+      92,
+      16,
+      46
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b3"
+    ],
+    [
+     8,
+     "b3"
+    ],
+    [
+     22,
+     "b10"
+    ],
+    [
+     52,
+     "b10"
+    ],
+    [
+     66,
+     "b6"
+    ],
+    [
+     70,
+     "b6"
+    ],
+    [
+     84,
+     "b11"
+    ],
+    [
+     296,
+     "b11"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      7,
+      80
+     ],
+     "to": [
+      22.6,
+      63.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      72
+     ],
+     "to": [
+      26,
+      58
+     ],
+     "at": 26,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      22,
+      63
+     ],
+     "to": [
+      26.6,
+      58.6
+     ],
+     "at": 52,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      22,
+      63
+     ],
+     "to": [
+      16,
+      46
+     ],
+     "at": 70,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      26,
+      58
+     ],
+     "to": [
+      8.6,
+      47.6
+     ],
+     "at": 70,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "2 OPTIONS",
+     "at": 12,
+     "color": "#F5C518"
+    },
+    {
+     "text": "NEW TRIANGLE",
+     "at": 74,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 430,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "PASS. *MOVE*. REPEAT.",
+   "size": 134,
+   "from": 615,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "BALL LOSSES UNDER PRESSURE",
+   "bars": [
+    {
+     "label": "Flat shapes",
+     "a": 31,
+     "max": 50,
+     "unit": "%"
+    },
+    {
+     "label": "Triangles",
+     "a": 17,
+     "max": 50,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 751,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "STAND STILL = *TRIANGLE DIES*.",
+   "size": 104,
+   "from": 898,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Two options, always. Pass, move, and build the next triangle.",
+   "from": 1047,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1198,
+   "seg": "S9"
+  }
+ ]
+}

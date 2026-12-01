@@ -1,0 +1,374 @@
+{
+ "id": "v112",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed3",
+ "title": "Playing With Ten Men",
+ "cover": "DOWN TO *10*: WHAT NOW?",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.798,
+   "en": "Red card. You're down to ten. Most teams panic. Don't."
+  },
+  {
+   "id": "S2",
+   "start": 5.697,
+   "end": 8.812,
+   "en": "Take one attacker off the shape, not a defender."
+  },
+  {
+   "id": "S3",
+   "start": 10.711,
+   "end": 14.402,
+   "en": "Switch to a four-four-one. Compact, two banks of four."
+  },
+  {
+   "id": "S4",
+   "start": 16.301,
+   "end": 21.144,
+   "en": "Watch: the striker stays high to hold the ball, everyone else stays compact."
+  },
+  {
+   "id": "S5",
+   "start": 23.043,
+   "end": 26.755,
+   "en": "The opponent has the ball, but no space between your lines."
+  },
+  {
+   "id": "S6",
+   "start": 28.654,
+   "end": 34.862,
+   "en": "Many teams concede more after a red card because they stay too open, not because of the numbers."
+  },
+  {
+   "id": "S7",
+   "start": 36.761,
+   "end": 41.305,
+   "en": "Use your nine as an outlet. Every ball to him is a rest for the team."
+  },
+  {
+   "id": "S8",
+   "start": 43.205,
+   "end": 47.386,
+   "en": "Drop an attacker, play four-four-one, and use the nine as the outlet."
+  },
+  {
+   "id": "S9",
+   "start": 49.285,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "RED CARD. *DON'T PANIC*.",
+   "kicker": "GAME STATE",
+   "size": 124,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "LOSE AN *ATTACKER*.",
+   "size": 134,
+   "sub": "Not a defender",
+   "from": 139,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "4-4-1. *TWO BANKS*.",
+   "size": 136,
+   "from": 265,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "COMPACT *4-4-1*",
+   "view": [
+    10,
+    85
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b8": [
+     [
+      0,
+      42,
+      75.2
+     ],
+     [
+      26,
+      42,
+      75.2
+     ],
+     [
+      48,
+      40,
+      66
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      28,
+      62.6
+     ],
+     [
+      26,
+      28,
+      62.6
+     ],
+     [
+      48,
+      28,
+      66
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o5"
+    ],
+    [
+     8,
+     "o5"
+    ],
+    [
+     22,
+     "o8"
+    ],
+    [
+     52,
+     "o8"
+    ],
+    [
+     66,
+     "o2"
+    ],
+    [
+     270,
+     "o2"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      24,
+      20
+     ],
+     "to": [
+      22.6,
+      42.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      42,
+      75.2
+     ],
+     "to": [
+      40,
+      66
+     ],
+     "at": 26,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      28,
+      62.6
+     ],
+     "to": [
+      28,
+      66
+     ],
+     "at": 26,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      22,
+      42
+     ],
+     "to": [
+      7.6,
+      25.6
+     ],
+     "at": 52,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "NO SPACE INSIDE",
+     "at": 30,
+     "color": "#22D3EE"
+    }
+   ],
+   "gaps": [
+    {
+     "a": "b8",
+     "b": "b10",
+     "at": 26
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 405,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "THE *OUTLET*",
+   "view": [
+    40,
+    98
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      40,
+      62.6
+     ],
+     [
+      26,
+      40,
+      62.6
+     ],
+     [
+      50,
+      34,
+      50
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b5"
+    ],
+    [
+     8,
+     "b5"
+    ],
+    [
+     22,
+     "b9"
+    ],
+    [
+     26,
+     "b9"
+    ],
+    [
+     50,
+     "b9"
+    ],
+    [
+     268,
+     "b9"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      44,
+      88.5
+     ],
+     "to": [
+      40.6,
+      63.2
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "REST WITH THE BALL",
+     "at": 30,
+     "color": "#3BD16F"
+    }
+   ],
+   "from": 573,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "TOO OPEN *> ONE MAN DOWN*.",
+   "size": 108,
+   "from": 713,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE 9 = *A BREATH*.",
+   "size": 140,
+   "from": 916,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Drop an attacker, play 4-4-1, use the nine as the outlet.",
+   "from": 1077,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1229,
+   "seg": "S9"
+  }
+ ]
+}

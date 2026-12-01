@@ -1,0 +1,387 @@
+{
+ "id": "v95",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed2",
+ "title": "Chasing the Game: 2-3-5",
+ "cover": "CHASING A GAME: *2-3-5*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.627,
+   "en": "One goal down, fifteen minutes left. How do you attack?"
+  },
+  {
+   "id": "S2",
+   "start": 5.527,
+   "end": 10.37,
+   "en": "Push five players onto the last line. Two wingers, two eights and the nine."
+  },
+  {
+   "id": "S3",
+   "start": 12.27,
+   "end": 16.238,
+   "en": "Behind them, three midfielders. Only two defenders stay back."
+  },
+  {
+   "id": "S4",
+   "start": 18.138,
+   "end": 23.13,
+   "en": "Five attackers against four defenders. Someone is always free in the box."
+  },
+  {
+   "id": "S5",
+   "start": 25.03,
+   "end": 29.147,
+   "en": "Watch: the ball goes wide, five runners attack five zones."
+  },
+  {
+   "id": "S6",
+   "start": 31.047,
+   "end": 35.506,
+   "en": "Risky? Yes. But losing one-nil or two-nil is the same result."
+  },
+  {
+   "id": "S7",
+   "start": 37.406,
+   "end": 41.353,
+   "en": "Keep one quick defender for the counter, and commit everyone else."
+  },
+  {
+   "id": "S8",
+   "start": 43.253,
+   "end": 47.199,
+   "en": "Five on the last line. Two at the back. Attack every zone."
+  },
+  {
+   "id": "S9",
+   "start": 49.099,
+   "end": 55.414,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "1 DOWN. *15* MINUTES.",
+   "kicker": "GAME STATE",
+   "size": 130,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "*5* ON THE LAST LINE.",
+   "size": 140,
+   "from": 135,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "3 BEHIND. *2* BACK.",
+   "size": 140,
+   "from": 304,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "FIVE *ZONES*",
+   "view": [
+    0,
+    66
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {
+    "b11": [
+     [
+      0,
+      8,
+      21.400000000000006
+     ],
+     [
+      8,
+      8,
+      21.400000000000006
+     ],
+     [
+      30,
+      6,
+      22
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      22,
+      43.800000000000004
+     ],
+     [
+      8,
+      22,
+      43.800000000000004
+     ],
+     [
+      30,
+      24,
+      14
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      15.800000000000011
+     ],
+     [
+      8,
+      34,
+      15.800000000000011
+     ],
+     [
+      30,
+      34,
+      10
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      43.800000000000004
+     ],
+     [
+      8,
+      46,
+      43.800000000000004
+     ],
+     [
+      30,
+      44,
+      14
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      60,
+      21.400000000000006
+     ],
+     [
+      8,
+      60,
+      21.400000000000006
+     ],
+     [
+      30,
+      62,
+      22
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     34,
+     "b6"
+    ],
+    [
+     48,
+     "b7"
+    ],
+    [
+     52,
+     "b7"
+    ],
+    [
+     66,
+     "b9"
+    ],
+    [
+     270,
+     "b9"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      8,
+      21.400000000000006
+     ],
+     "to": [
+      6,
+      22
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      22,
+      43.800000000000004
+     ],
+     "to": [
+      24,
+      14
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      15.800000000000011
+     ],
+     "to": [
+      34,
+      10
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      46,
+      43.800000000000004
+     ],
+     "to": [
+      44,
+      14
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      60,
+      21.400000000000006
+     ],
+     "to": [
+      62,
+      22
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      56.400000000000006
+     ],
+     "to": [
+      62.6,
+      22.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      62,
+      22
+     ],
+     "to": [
+      34.6,
+      10.6
+     ],
+     "at": 52,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "5 v 4",
+     "at": 12,
+     "color": "#F5C518"
+    },
+    {
+     "text": "SOMEONE FREE",
+     "at": 56,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 450,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "5 *RUNNERS*. 5 *ZONES*.",
+   "size": 124,
+   "from": 623,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "0–1 OR 0–2? *SAME RESULT*.",
+   "size": 110,
+   "from": 773,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "1 QUICK DEFENDER *STAYS*.",
+   "size": 114,
+   "from": 932,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Five on the last line. Two at the back. Attack every zone.",
+   "from": 1078,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1224,
+   "seg": "S9"
+  }
+ ]
+}

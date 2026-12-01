@@ -1,0 +1,383 @@
+{
+ "id": "v59",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed2",
+ "title": "The Near-Post Flick-On",
+ "cover": "THE NEAR-POST *FLICK-ON*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.798,
+   "en": "One touch at the near post, and the whole defence is beaten."
+  },
+  {
+   "id": "S2",
+   "start": 5.698,
+   "end": 10.861,
+   "en": "Most defences guard the middle of the goal. The near post is attacked by one man."
+  },
+  {
+   "id": "S3",
+   "start": 12.761,
+   "end": 16.11,
+   "en": "He doesn't try to score. He only redirects the ball."
+  },
+  {
+   "id": "S4",
+   "start": 18.01,
+   "end": 23.151,
+   "en": "Watch: driven corner, flick at the near post, and the far-post runner is alone."
+  },
+  {
+   "id": "S5",
+   "start": 25.051,
+   "end": 28.166,
+   "en": "The keeper has already moved. The goal is open."
+  },
+  {
+   "id": "S6",
+   "start": 30.066,
+   "end": 34.461,
+   "en": "It works because defenders follow the ball, not the runner behind them."
+  },
+  {
+   "id": "S7",
+   "start": 36.361,
+   "end": 41.353,
+   "en": "Practise the delivery: hard, flat and to the front edge of the six-yard box."
+  },
+  {
+   "id": "S8",
+   "start": 43.253,
+   "end": 47.093,
+   "en": "Hard to the near post, flick it on, and arrive at the back post."
+  },
+  {
+   "id": "S9",
+   "start": 48.993,
+   "end": 55.307,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "ONE TOUCH. *WHOLE* DEFENCE BEATEN.",
+   "kicker": "SET PIECES",
+   "size": 104,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "ATTACK THE *NEAR POST*.",
+   "size": 124,
+   "from": 139,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "DON'T SCORE. *REDIRECT*.",
+   "size": 124,
+   "from": 316,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *FLICK*",
+   "view": [
+    0,
+    52
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "5-4-1",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      66,
+      1
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      30,
+      14
+     ],
+     [
+      8,
+      30,
+      14
+     ],
+     [
+      30,
+      44,
+      5
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      40,
+      13
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      36,
+      12
+     ],
+     [
+      8,
+      36,
+      12
+     ],
+     [
+      30,
+      24,
+      4
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      44,
+      18
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      28,
+      18
+     ]
+    ],
+    "o4": [
+     [
+      0,
+      30,
+      7
+     ]
+    ],
+    "o5": [
+     [
+      0,
+      38,
+      7
+     ]
+    ],
+    "o2": [
+     [
+      0,
+      26,
+      4
+     ]
+    ],
+    "o3": [
+     [
+      0,
+      44,
+      5
+     ]
+    ],
+    "o6": [
+     [
+      0,
+      34,
+      10
+     ]
+    ],
+    "o8": [
+     [
+      0,
+      40,
+      11
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     34,
+     "b7"
+    ],
+    [
+     48,
+     "b5"
+    ],
+    [
+     52,
+     "b5"
+    ],
+    [
+     66,
+     "b9"
+    ],
+    [
+     70,
+     "b9"
+    ],
+    [
+     82,
+     30,
+     0
+    ],
+    [
+     286,
+     30,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      30,
+      14
+     ],
+     "to": [
+      44,
+      5
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      36,
+      12
+     ],
+     "to": [
+      24,
+      4
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      66,
+      1
+     ],
+     "to": [
+      44.6,
+      5.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      44,
+      5
+     ],
+     "to": [
+      24.6,
+      4.6
+     ],
+     "at": 52,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      24,
+      4
+     ],
+     "to": [
+      30,
+      0
+     ],
+     "at": 70,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "NEAR POST",
+     "at": 38,
+     "color": "#F5C518"
+    },
+    {
+     "text": "FAR POST ALONE",
+     "at": 56,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    82
+   ],
+   "bursts": [
+    {
+     "at": 82,
+     "pos": [
+      30,
+      0
+     ]
+    }
+   ],
+   "from": 447,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "KEEPER *ALREADY* MOVED.",
+   "size": 124,
+   "from": 623,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "THEY WATCH *THE BALL*.",
+   "size": 126,
+   "sub": "Not the runner behind them",
+   "from": 749,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "HARD · FLAT · *FRONT EDGE*",
+   "size": 110,
+   "from": 906,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Hard to the near post, flick it on, arrive at the back post.",
+   "from": 1078,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1222,
+   "seg": "S9"
+  }
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "id": "v100",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed3",
+ "title": "Beat the High Line",
+ "cover": "BEAT THE *HIGH LINE*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.246,
+   "en": "A team with a high line leaves thirty metres of grass behind it."
+  },
+  {
+   "id": "S2",
+   "start": 6.146,
+   "end": 8.877,
+   "en": "You don't need to pass through it. Pass over it."
+  },
+  {
+   "id": "S3",
+   "start": 10.777,
+   "end": 15.15,
+   "en": "A lofted ball over the line, with backspin, so it stops for the runner."
+  },
+  {
+   "id": "S4",
+   "start": 17.05,
+   "end": 21.935,
+   "en": "Watch: the line steps up, our striker turns, and the chip lands in his path."
+  },
+  {
+   "id": "S5",
+   "start": 23.835,
+   "end": 27.163,
+   "en": "One-on-one with the keeper, and no defender in sight."
+  },
+  {
+   "id": "S6",
+   "start": 29.063,
+   "end": 33.031,
+   "en": "Balls in behind against high lines create big chances quickly."
+  },
+  {
+   "id": "S7",
+   "start": 34.931,
+   "end": 38.899,
+   "en": "The runner starts behind the line and goes on the passer's backswing."
+  },
+  {
+   "id": "S8",
+   "start": 40.799,
+   "end": 43.679,
+   "en": "High line? Chip it, and run on the backswing."
+  },
+  {
+   "id": "S9",
+   "start": 45.579,
+   "end": 51.019,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "30 METRES *BEHIND* THEM.",
+   "kicker": "ATTACKING",
+   "size": 124,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "DON'T GO THROUGH. *GO OVER*.",
+   "size": 114,
+   "from": 151,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "*BACKSPIN*. IT STOPS.",
+   "size": 136,
+   "from": 266,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *CHIP*",
+   "view": [
+    0,
+    73
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      30,
+      40
+     ],
+     [
+      8,
+      30,
+      40
+     ],
+     [
+      30,
+      30,
+      22
+     ],
+     [
+      52,
+      30,
+      22
+     ],
+     [
+      76,
+      32,
+      8
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b8"
+    ],
+    [
+     34,
+     "b8"
+    ],
+    [
+     48,
+     "b9"
+    ],
+    [
+     52,
+     "b9"
+    ],
+    [
+     76,
+     "b9"
+    ],
+    [
+     80,
+     "b9"
+    ],
+    [
+     92,
+     34,
+     0
+    ],
+    [
+     296,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      30,
+      40
+     ],
+     "to": [
+      30,
+      22
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      46,
+      63
+     ],
+     "to": [
+      30.6,
+      22.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      32,
+      8
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 80,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "OVER THE LINE",
+     "at": 38,
+     "color": "#F5C518"
+    },
+    {
+     "text": "1 v 1",
+     "at": 56,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "shake": [
+    92
+   ],
+   "bursts": [
+    {
+     "at": 92,
+     "pos": [
+      34,
+      0
+     ]
+    }
+   ],
+   "from": 423,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "NO DEFENDER *IN SIGHT*.",
+   "size": 124,
+   "from": 593,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "BIG CHANCE. *FAST*.",
+   "size": 140,
+   "from": 724,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "GO ON *THE BACKSWING*.",
+   "size": 124,
+   "from": 870,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "High line? Chip it, and run on the backswing.",
+   "from": 1017,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1136,
+   "seg": "S9"
+  }
+ ]
+}

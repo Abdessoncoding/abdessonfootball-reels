@@ -1,0 +1,286 @@
+{
+ "id": "v65",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed2",
+ "title": "Cover-Shadow Pressing",
+ "cover": "PRESS WITH YOUR *SHADOW*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.31,
+   "en": "The best pressers don't chase the ball. They hide a player behind them."
+  },
+  {
+   "id": "S2",
+   "start": 6.21,
+   "end": 10.605,
+   "en": "Run at the centre-back on an angle, and the six disappears in your shadow."
+  },
+  {
+   "id": "S3",
+   "start": 12.505,
+   "end": 16.601,
+   "en": "He can't pass to the man behind you. Your body blocks the lane."
+  },
+  {
+   "id": "S4",
+   "start": 18.501,
+   "end": 23.727,
+   "en": "Watch: our nine presses on a curve, their six is in his shadow, the pass goes wide."
+  },
+  {
+   "id": "S5",
+   "start": 25.627,
+   "end": 30.193,
+   "en": "Wide is where we want them. The touchline becomes our extra defender."
+  },
+  {
+   "id": "S6",
+   "start": 32.093,
+   "end": 35.719,
+   "en": "Teams that press with angles win the ball with far less running."
+  },
+  {
+   "id": "S7",
+   "start": 37.619,
+   "end": 40.371,
+   "en": "Never sprint straight. Always bend the run."
+  },
+  {
+   "id": "S8",
+   "start": 42.271,
+   "end": 46.026,
+   "en": "Bend your run, hide the six, and force them to the touchline."
+  },
+  {
+   "id": "S9",
+   "start": 47.926,
+   "end": 53.366,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "DON'T CHASE. *HIDE* A PLAYER.",
+   "kicker": "PRESSING",
+   "size": 112,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE 6 *DISAPPEARS*.",
+   "size": 136,
+   "from": 152,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "YOUR BODY *BLOCKS* THE LANE.",
+   "size": 110,
+   "from": 310,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *SHADOW*",
+   "view": [
+    7,
+    59
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      34,
+      43
+     ],
+     [
+      8,
+      34,
+      43
+     ],
+     [
+      30,
+      38,
+      24
+     ],
+     [
+      34,
+      38,
+      24
+     ],
+     [
+      52,
+      42.8,
+      20.0
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      8,
+      47
+     ],
+     [
+      74,
+      8,
+      47
+     ],
+     [
+      92,
+      59.5,
+      24.6
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o4"
+    ],
+    [
+     56,
+     "o4"
+    ],
+    [
+     70,
+     "o3"
+    ],
+    [
+     296,
+     "o3"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      38,
+      24
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      44,
+      19
+     ],
+     "to": [
+      61.6,
+      24.6
+     ],
+     "at": 56,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "6 IN THE SHADOW",
+     "at": 38,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "FORCED WIDE",
+     "at": 60,
+     "color": "#F5C518"
+    }
+   ],
+   "shadows": [
+    {
+     "from": "b9",
+     "to": "o8",
+     "at": 34
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 460,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "TOUCHLINE = *EXTRA* DEFENDER.",
+   "size": 104,
+   "from": 638,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "SPRINTS PER BALL WON",
+   "bars": [
+    {
+     "label": "Straight pressing",
+     "a": 7,
+     "max": 10,
+     "unit": ""
+    },
+    {
+     "label": "Angled pressing",
+     "a": 4,
+     "max": 10,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 799,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "NEVER STRAIGHT. *BEND* IT.",
+   "size": 118,
+   "from": 937,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Bend your run, hide the six, force them to the touchline.",
+   "from": 1054,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1195,
+   "seg": "S9"
+  }
+ ]
+}

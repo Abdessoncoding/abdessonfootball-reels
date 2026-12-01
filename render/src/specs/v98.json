@@ -1,0 +1,308 @@
+{
+ "id": "v98",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed5",
+ "title": "Find the Opponent's Weak Link",
+ "cover": "FIND THE *WEAK LINK*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.286,
+   "en": "Every team has one player you should attack all game."
+  },
+  {
+   "id": "S2",
+   "start": 5.186,
+   "end": 10.583,
+   "en": "Look for the slowest defender, the weakest in the air, or the one who loses his man."
+  },
+  {
+   "id": "S3",
+   "start": 12.483,
+   "end": 16.387,
+   "en": "Watch their last three games, and tag every duel he loses."
+  },
+  {
+   "id": "S4",
+   "start": 18.287,
+   "end": 20.527,
+   "en": "Then build your attacks towards his side."
+  },
+  {
+   "id": "S5",
+   "start": 22.427,
+   "end": 28.123,
+   "en": "Here: their left-back loses most of his one-on-ones. Our best dribbler goes to that side."
+  },
+  {
+   "id": "S6",
+   "start": 30.023,
+   "end": 33.309,
+   "en": "Targeted attacks create more chances than balanced ones."
+  },
+  {
+   "id": "S7",
+   "start": 35.209,
+   "end": 39.155,
+   "en": "Tell your players before the game. They'll look for him automatically."
+  },
+  {
+   "id": "S8",
+   "start": 41.055,
+   "end": 44.767,
+   "en": "Find the weak link, tag his duels, and attack him all game."
+  },
+  {
+   "id": "S9",
+   "start": 46.667,
+   "end": 52.982,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "ONE PLAYER. *ATTACK HIM* ALL GAME.",
+   "kicker": "OPPOSITION ANALYSIS",
+   "size": 100,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "SLOW? WEAK IN THE AIR? *LOSES HIS MAN*?",
+   "size": 96,
+   "from": 127,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "3 GAMES. *TAG* EVERY DUEL.",
+   "size": 118,
+   "from": 309,
+   "seg": "S3"
+  },
+  {
+   "type": "versus",
+   "header": "THEIR BACK FOUR · 1v1 DEFENDING",
+   "labels": [
+    "Duels won",
+    "Times dribbled past / 90",
+    "Aerials won"
+   ],
+   "units": [
+    "%",
+    "",
+    "%"
+   ],
+   "dp": [
+    0,
+    1,
+    0
+   ],
+   "win": [
+    1,
+    1,
+    1
+   ],
+   "a": {
+    "name": "LEFT-BACK",
+    "sub": "The target",
+    "rows": [
+     41,
+     2.8,
+     38
+    ]
+   },
+   "b": {
+    "name": "RIGHT-BACK",
+    "sub": "Solid",
+    "rows": [
+     63,
+     0.9,
+     55
+    ]
+   },
+   "from": 454,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "ATTACK *HIS SIDE*",
+   "view": [
+    8,
+    82
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      26,
+      60,
+      47
+     ],
+     [
+      50,
+      56,
+      30
+     ],
+     [
+      54,
+      56,
+      30
+     ],
+     [
+      78,
+      60,
+      18
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     8,
+     "b6"
+    ],
+    [
+     22,
+     "b7"
+    ],
+    [
+     26,
+     "b7"
+    ],
+    [
+     50,
+     "b7"
+    ],
+    [
+     54,
+     "b7"
+    ],
+    [
+     78,
+     "b7"
+    ],
+    [
+     82,
+     "b7"
+    ],
+    [
+     96,
+     "b9"
+    ],
+    [
+     300,
+     "b9"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      72
+     ],
+     "to": [
+      60.6,
+      47.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      60,
+      18
+     ],
+     "to": [
+      34.6,
+      43.6
+     ],
+     "at": 82,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "THE TARGET",
+     "at": 12,
+     "color": "#FF4D4F"
+    }
+   ],
+   "pens": [
+    {
+     "id": "o3",
+     "at": 32
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 558,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "TARGETED *> BALANCED*.",
+   "size": 130,
+   "from": 748,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "TELL THEM *BEFORE* KICK-OFF.",
+   "size": 110,
+   "from": 877,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Find the weak link, tag his duels, attack him all game.",
+   "from": 1023,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1164,
+   "seg": "S9"
+  }
+ ]
+}

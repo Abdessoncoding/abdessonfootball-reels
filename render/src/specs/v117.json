@@ -1,0 +1,183 @@
+{
+ "id": "v117",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed4",
+ "title": "Sprints Beat Distance",
+ "cover": "SPRINTS BEAT *DISTANCE*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.097,
+   "en": "He ran twelve kilometres. Great game? Not necessarily."
+  },
+  {
+   "id": "S2",
+   "start": 5.997,
+   "end": 9.73,
+   "en": "Distance counts every jog. It doesn't show intensity."
+  },
+  {
+   "id": "S3",
+   "start": 11.63,
+   "end": 17.006,
+   "en": "What wins games are high-speed actions: sprints, accelerations, recoveries."
+  },
+  {
+   "id": "S4",
+   "start": 18.906,
+   "end": 24.261,
+   "en": "One player ran eleven kilometres with thirty sprints. Another, twelve with ten."
+  },
+  {
+   "id": "S5",
+   "start": 26.161,
+   "end": 27.953,
+   "en": "The first one changed the game."
+  },
+  {
+   "id": "S6",
+   "start": 29.853,
+   "end": 34.098,
+   "en": "Elite players often cover less ground but much more at high speed."
+  },
+  {
+   "id": "S7",
+   "start": 35.998,
+   "end": 40.521,
+   "en": "When you read GPS data, look at sprints and accelerations first."
+  },
+  {
+   "id": "S8",
+   "start": 42.421,
+   "end": 45.663,
+   "en": "Don't count kilometres. Count sprints that mattered."
+  },
+  {
+   "id": "S9",
+   "start": 47.563,
+   "end": 53.814,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "12 KM. *GREAT GAME*?",
+   "kicker": "PHYSICAL DATA",
+   "size": 134,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "DISTANCE COUNTS *EVERY JOG*.",
+   "size": 112,
+   "from": 147,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "SPRINTS · ACCELERATIONS · *RECOVERIES*",
+   "size": 96,
+   "from": 288,
+   "seg": "S3"
+  },
+  {
+   "type": "versus",
+   "header": "TWO MIDFIELDERS · SAME MATCH",
+   "labels": [
+    "Distance",
+    "Sprints",
+    "High-speed metres"
+   ],
+   "units": [
+    " km",
+    "",
+    " m"
+   ],
+   "dp": [
+    1,
+    0,
+    0
+   ],
+   "win": [
+    1,
+    0,
+    0
+   ],
+   "a": {
+    "name": "PLAYER A",
+    "sub": "Box-to-box",
+    "rows": [
+     11.1,
+     30,
+     980
+    ]
+   },
+   "b": {
+    "name": "PLAYER B",
+    "sub": "Covers ground",
+    "rows": [
+     12.0,
+     10,
+     410
+    ]
+   },
+   "from": 470,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "PLAYER A *CHANGED* THE GAME.",
+   "size": 114,
+   "from": 651,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "HIGH-SPEED SHARE OF DISTANCE",
+   "bars": [
+    {
+     "label": "Average player",
+     "a": 6,
+     "max": 15,
+     "unit": "%"
+    },
+    {
+     "label": "Elite player",
+     "a": 11,
+     "max": 15,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 743,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "READ SPRINTS *FIRST*.",
+   "size": 134,
+   "from": 897,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Don't count kilometres. Count sprints that mattered.",
+   "from": 1058,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1186,
+   "seg": "S9"
+  }
+ ]
+}

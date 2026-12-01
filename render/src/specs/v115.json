@@ -1,0 +1,283 @@
+{
+ "id": "v115",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed6",
+ "title": "The Weak Foot",
+ "cover": "WHY YOUR *WEAK FOOT* MATTERS",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.246,
+   "en": "A defender who knows your strong foot already knows your next move."
+  },
+  {
+   "id": "S2",
+   "start": 6.146,
+   "end": 10.541,
+   "en": "One-footed players can be shown onto the weak side. Easy to defend."
+  },
+  {
+   "id": "S3",
+   "start": 12.441,
+   "end": 15.193,
+   "en": "Two-footed players keep both directions open."
+  },
+  {
+   "id": "S4",
+   "start": 17.093,
+   "end": 22.959,
+   "en": "Watch: winger shown outside, but he crosses with his weaker foot, and the defender is late."
+  },
+  {
+   "id": "S5",
+   "start": 24.859,
+   "end": 26.822,
+   "en": "The defender's plan is broken."
+  },
+  {
+   "id": "S6",
+   "start": 28.722,
+   "end": 31.858,
+   "en": "Two-footed players complete more actions under pressure."
+  },
+  {
+   "id": "S7",
+   "start": 33.758,
+   "end": 37.918,
+   "en": "Ten minutes a day with the weaker foot. Passing first, then shooting."
+  },
+  {
+   "id": "S8",
+   "start": 39.818,
+   "end": 43.018,
+   "en": "Train the weak foot, and the defender can't predict you."
+  },
+  {
+   "id": "S9",
+   "start": 44.918,
+   "end": 50.358,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "HE KNOWS *YOUR NEXT MOVE*.",
+   "kicker": "PLAYER DEVELOPMENT",
+   "size": 114,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONE FOOT = *EASY* TO DEFEND.",
+   "size": 118,
+   "from": 151,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "TWO FEET = *TWO DIRECTIONS*.",
+   "size": 118,
+   "from": 308,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *OTHER* FOOT",
+   "view": [
+    0,
+    53
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {
+    "b11": [
+     [
+      0,
+      10,
+      34
+     ],
+     [
+      8,
+      10,
+      34
+     ],
+     [
+      32,
+      6,
+      22
+     ]
+    ],
+    "o2": [
+     [
+      0,
+      7,
+      20.0
+     ],
+     [
+      36,
+      7,
+      20.0
+     ],
+     [
+      54,
+      6.7,
+      20.6
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b11"
+    ],
+    [
+     8,
+     "b11"
+    ],
+    [
+     32,
+     "b11"
+    ],
+    [
+     58,
+     "b11"
+    ],
+    [
+     72,
+     "b9"
+    ],
+    [
+     76,
+     "b9"
+    ],
+    [
+     88,
+     34,
+     0
+    ],
+    [
+     292,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      6,
+      22
+     ],
+     "to": [
+      34.6,
+      43.6
+     ],
+     "at": 58,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 76,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "SHOWN OUTSIDE",
+     "at": 40,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "WEAK-FOOT CROSS",
+     "at": 62,
+     "color": "#F5C518"
+    }
+   ],
+   "shake": [
+    88
+   ],
+   "bursts": [
+    {
+     "at": 88,
+     "pos": [
+      34,
+      0
+     ]
+    }
+   ],
+   "from": 424,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "PLAN *BROKEN*.",
+   "size": 160,
+   "from": 618,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "ACTIONS COMPLETED UNDER PRESSURE",
+   "bars": [
+    {
+     "label": "One-footed",
+     "a": 58,
+     "max": 100,
+     "unit": "%"
+    },
+    {
+     "label": "Two-footed",
+     "a": 71,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 715,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "10 MIN *A DAY*.",
+   "size": 150,
+   "from": 841,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Train the weak foot, and the defender can't predict you.",
+   "from": 992,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1120,
+   "seg": "S9"
+  }
+ ]
+}

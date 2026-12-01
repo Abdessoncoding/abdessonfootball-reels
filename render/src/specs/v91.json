@@ -1,0 +1,167 @@
+{
+ "id": "v91",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed6",
+ "title": "Field Tilt",
+ "cover": "*FIELD TILT*: WHO REALLY DOMINATED?",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.265,
+   "en": "Possession says sixty-forty. But where was the ball?"
+  },
+  {
+   "id": "S2",
+   "start": 5.165,
+   "end": 8.407,
+   "en": "Field tilt only counts passes in the final third."
+  },
+  {
+   "id": "S3",
+   "start": 10.307,
+   "end": 15.278,
+   "en": "If you have seventy percent of final-third passes, the game is played in their half."
+  },
+  {
+   "id": "S4",
+   "start": 17.178,
+   "end": 20.591,
+   "en": "A team can have less possession and still tilt the field."
+  },
+  {
+   "id": "S5",
+   "start": 22.491,
+   "end": 26.203,
+   "en": "Direct teams often win field tilt while losing possession."
+  },
+  {
+   "id": "S6",
+   "start": 28.103,
+   "end": 32.007,
+   "en": "It tracks territory, which is closer to danger than possession."
+  },
+  {
+   "id": "S7",
+   "start": 33.907,
+   "end": 37.47,
+   "en": "Use it with shots, and you see who really controlled the game."
+  },
+  {
+   "id": "S8",
+   "start": 39.37,
+   "end": 43.786,
+   "en": "Forget possession. Count final-third passes and see who pushed the game."
+  },
+  {
+   "id": "S9",
+   "start": 45.686,
+   "end": 51.937,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "60–40. *BUT WHERE*?",
+   "kicker": "DATA",
+   "size": 140,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "FINAL THIRD *ONLY*.",
+   "size": 140,
+   "from": 126,
+   "seg": "S2"
+  },
+  {
+   "type": "heatmap",
+   "header": "WHERE THE GAME *WAS PLAYED*",
+   "maps": [
+    {
+     "label": "FINAL-THIRD PASSES",
+     "dir": true,
+     "color": "#F5C518",
+     "blobs": [
+      [
+       34,
+       18,
+       26,
+       14
+      ],
+      [
+       34,
+       30,
+       20,
+       8,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "from": 255,
+   "seg": "S3"
+  },
+  {
+   "type": "stats",
+   "header": "SAME GAME · TWO NUMBERS",
+   "bars": [
+    {
+     "label": "Possession · Team A",
+     "a": 41,
+     "max": 100,
+     "unit": "%"
+    },
+    {
+     "label": "Field tilt · Team A",
+     "a": 63,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 426,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "LESS BALL. *MORE TERRITORY*.",
+   "size": 112,
+   "from": 559,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "TERRITORY *≈ DANGER*.",
+   "size": 134,
+   "from": 700,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "+ SHOTS = *REAL CONTROL*.",
+   "size": 124,
+   "from": 845,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Forget possession. Count final-third passes and see who pushed the game.",
+   "from": 981,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1139,
+   "seg": "S9"
+  }
+ ]
+}

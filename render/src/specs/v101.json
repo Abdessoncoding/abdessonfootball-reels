@@ -1,0 +1,268 @@
+{
+ "id": "v101",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed2",
+ "title": "Keeper: Come or Stay?",
+ "cover": "KEEPER: *COME* OR STAY?",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.755,
+   "en": "Cross coming in. The keeper has half a second to decide."
+  },
+  {
+   "id": "S2",
+   "start": 5.655,
+   "end": 10.733,
+   "en": "Start position first: two steps off the line, slightly towards the back post."
+  },
+  {
+   "id": "S3",
+   "start": 12.633,
+   "end": 17.326,
+   "en": "Read the flight. Is it coming into the six-yard box? Then it's yours."
+  },
+  {
+   "id": "S4",
+   "start": 19.226,
+   "end": 24.517,
+   "en": "Watch: keeper calls early, attacks the highest point, and catches above everyone."
+  },
+  {
+   "id": "S5",
+   "start": 26.417,
+   "end": 28.806,
+   "en": "Defenders hear 'keeper' and get out of the way."
+  },
+  {
+   "id": "S6",
+   "start": 30.706,
+   "end": 35.271,
+   "en": "Keepers who command the six-yard box concede fewer goals from crosses."
+  },
+  {
+   "id": "S7",
+   "start": 37.171,
+   "end": 41.118,
+   "en": "If you come, you must arrive. Half-coming is the worst choice."
+  },
+  {
+   "id": "S8",
+   "start": 43.018,
+   "end": 46.282,
+   "en": "Start well, call early, and own the six-yard box."
+  },
+  {
+   "id": "S9",
+   "start": 48.182,
+   "end": 53.622,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "HALF A *SECOND*.",
+   "kicker": "GOALKEEPING",
+   "size": 150,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "2 STEPS OFF. *BACK-POST* SIDE.",
+   "size": 108,
+   "from": 138,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "SIX-YARD BOX? *YOURS*.",
+   "size": 128,
+   "from": 313,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "CALL. *ATTACK*. CATCH.",
+   "view": [
+    53,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "o11": [
+     [
+      0,
+      8,
+      86
+     ]
+    ],
+    "b1": [
+     [
+      0,
+      34,
+      99
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      30,
+      96
+     ]
+    ],
+    "o10": [
+     [
+      0,
+      38,
+      95
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      32,
+      94
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      38,
+      93
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o11"
+    ],
+    [
+     8,
+     "o11"
+    ],
+    [
+     22,
+     "b1"
+    ],
+    [
+     238,
+     "b1"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      8,
+      86
+     ],
+     "to": [
+      34.6,
+      99.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "KEEPER!",
+     "at": 12,
+     "color": "#F5C518"
+    },
+    {
+     "text": "HIGHEST POINT",
+     "at": 30,
+     "color": "#3BD16F"
+    }
+   ],
+   "pens": [
+    {
+     "id": "b1",
+     "at": 14
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 478,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "THEY HEAR *'KEEPER'*.",
+   "size": 136,
+   "from": 657,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "GOALS FROM CROSSES / SEASON",
+   "bars": [
+    {
+     "label": "Keeper stays on line",
+     "a": 8,
+     "max": 12,
+     "unit": ""
+    },
+    {
+     "label": "Keeper commands box",
+     "a": 4,
+     "max": 12,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 765,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "HALF-COMING = *WORST*.",
+   "size": 128,
+   "from": 926,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Start well, call early, own the six-yard box.",
+   "from": 1072,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1202,
+   "seg": "S9"
+  }
+ ]
+}

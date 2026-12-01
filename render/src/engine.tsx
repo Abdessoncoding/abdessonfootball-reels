@@ -17,6 +17,7 @@ const FORMS: Record<string, [number, number, number][]> = {
   '3-4-3': [[1, 34, 4], [4, 22, 20], [5, 34, 18], [6, 46, 20], [2, 62, 40], [8, 42, 38], [10, 26, 38], [3, 6, 40], [7, 56, 58], [9, 34, 64], [11, 12, 58]],
   '5-4-1': [[1, 34, 4], [2, 63, 22], [5, 46, 17], [4, 34, 15], [6, 22, 17], [3, 5, 22], [7, 58, 34], [8, 42, 31], [10, 26, 31], [11, 10, 34], [9, 34, 48]],
   '4-1-4-1': [[1, 34, 4], [2, 61, 24], [5, 44, 19], [4, 24, 19], [3, 7, 24], [6, 34, 30], [7, 60, 42], [8, 44, 42], [10, 24, 42], [11, 8, 42], [9, 34, 58]],
+  '5-3-2': [[1, 34, 4], [2, 63, 22], [5, 46, 17], [4, 34, 15], [6, 22, 17], [3, 5, 22], [8, 46, 34], [7, 34, 30], [10, 22, 34], [9, 42, 50], [11, 26, 50]],
 };
 const blockDepth = (d: number, num: number, block: string) => {
   if (num === 1) return block === 'high' ? 10 : block === 'low' ? 3 : 5;
@@ -203,7 +204,7 @@ export const Board: React.FC<{s: Any}> = ({s}) => {
             return (
               <g key={i} opacity={out}>
                 <rect x={zx + (z.w * k * (1 - t)) / 2} y={zy + (z.h * k * (1 - t)) / 2} width={z.w * k * t} height={z.h * k * t} fill={col} fillOpacity={z.fill ?? 0.3} stroke={col} strokeWidth={3} strokeDasharray={z.dashed ? '10 7' : undefined} rx={6} />
-                {z.label && t > 0.9 && <text x={zx + z.w * k - 10} y={zy + 30} textAnchor="end" fontFamily="Montserrat" fontWeight={800} fontSize={26} fill={col === C.yellow ? C.yellow : col}>{z.label}</text>}
+                {z.label && t > 0.9 && <text x={zx + z.w * k - 10} y={zy + 30} textAnchor="end" fontFamily="Montserrat, Cairo" fontWeight={800} fontSize={26} fill={col === C.yellow ? C.yellow : col}>{z.label}</text>}
               </g>
             );
           })}
@@ -217,7 +218,7 @@ export const Board: React.FC<{s: Any}> = ({s}) => {
             return (
               <g key={i} opacity={out}>
                 <line x1={0} x2={Wd * t} y1={py} y2={py} stroke={l.color ?? C.yellow} strokeWidth={4} strokeDasharray="14 8" />
-                {l.label && <text x={12} y={py - 10} fontFamily="Inter" fontWeight={800} fontSize={22} fill={l.color ?? C.yellow}>{l.label}</text>}
+                {l.label && <text x={12} y={py - 10} fontFamily="Inter, Cairo" fontWeight={800} fontSize={22} fill={l.color ?? C.yellow}>{l.label}</text>}
               </g>
             );
           })}
@@ -233,7 +234,7 @@ export const Board: React.FC<{s: Any}> = ({s}) => {
             return (
               <g key={i} opacity={out}>
                 <line x1={a[0]} y1={a[1]} x2={e[0]} y2={e[1]} stroke={col} strokeWidth={5} strokeDasharray="4 9" strokeLinecap="round" />
-                {l.blocked && t > 0.95 && <text x={mid[0]} y={mid[1] + 14} textAnchor="middle" fontFamily="Inter" fontWeight={900} fontSize={42} fill={C.red}>✕</text>}
+                {l.blocked && t > 0.95 && <text x={mid[0]} y={mid[1] + 14} textAnchor="middle" fontFamily="Inter, Cairo" fontWeight={900} fontSize={42} fill={C.red}>✕</text>}
               </g>
             );
           })}
@@ -268,7 +269,7 @@ export const Board: React.FC<{s: Any}> = ({s}) => {
               <g key={i} opacity={t * out}>
                 <line x1={a[0]} y1={a[1]} x2={b[0]} y2={b[1]} stroke={col} strokeWidth={3} />
                 <rect x={mid[0] - 50} y={mid[1] - 46} width={100} height={36} rx={8} fill={C.navy900} stroke={col} strokeWidth={2} />
-                <text x={mid[0]} y={mid[1] - 20} textAnchor="middle" fontFamily="Inter" fontWeight={800} fontSize={24} fill={col}>{m.toFixed(0)} m</text>
+                <text x={mid[0]} y={mid[1] - 20} textAnchor="middle" fontFamily="Inter, Cairo" fontWeight={800} fontSize={24} fill={col}>{m.toFixed(0)} m</text>
               </g>
             );
           })}
@@ -302,7 +303,7 @@ export const Board: React.FC<{s: Any}> = ({s}) => {
             return (
               <g key={id} opacity={dim}>
                 <circle cx={x} cy={y} r={r} fill={us ? C.blue : C.orange} stroke={us ? C.white : C.navy900} strokeWidth={2.5} />
-                <text x={x} y={y + r * 0.4} textAnchor="middle" fontFamily="Inter" fontWeight={800} fontSize={r * 1.1} fill={us ? C.white : C.navy900}>{id.slice(1)}</text>
+                <text x={x} y={y + r * 0.4} textAnchor="middle" fontFamily="Inter, Cairo" fontWeight={800} fontSize={r * 1.1} fill={us ? C.white : C.navy900}>{id.slice(1)}</text>
               </g>
             );
           })}
@@ -339,9 +340,9 @@ export const Board: React.FC<{s: Any}> = ({s}) => {
               </g>
             );
           })}
-          {offTop > 0 && <g><rect x={Wd / 2 - 70} y={6} width={140} height={30} rx={8} fill="rgba(4,11,28,0.85)" stroke={C.slate} strokeWidth={2} /><text x={Wd / 2} y={27} textAnchor="middle" fontFamily="Inter" fontWeight={800} fontSize={18} fill={C.muted}>↑ {offTop} off-board</text></g>}
-          {offBot > 0 && <g><rect x={Wd / 2 - 70} y={Hd - 36} width={140} height={30} rx={8} fill="rgba(4,11,28,0.85)" stroke={C.slate} strokeWidth={2} /><text x={Wd / 2} y={Hd - 15} textAnchor="middle" fontFamily="Inter" fontWeight={800} fontSize={18} fill={C.muted}>↓ {offBot} off-board</text></g>}
-          {s.blue && s.orange && <text x={10} y={Hd - 12} fontFamily="Inter" fontWeight={700} fontSize={17} fill={C.muted}>11 v 11</text>}
+          {offTop > 0 && <g><rect x={Wd / 2 - 70} y={6} width={140} height={30} rx={8} fill="rgba(4,11,28,0.85)" stroke={C.slate} strokeWidth={2} /><text x={Wd / 2} y={27} textAnchor="middle" fontFamily="Inter, Cairo" fontWeight={800} fontSize={18} fill={C.muted}>↑ {offTop} off-board</text></g>}
+          {offBot > 0 && <g><rect x={Wd / 2 - 70} y={Hd - 36} width={140} height={30} rx={8} fill="rgba(4,11,28,0.85)" stroke={C.slate} strokeWidth={2} /><text x={Wd / 2} y={Hd - 15} textAnchor="middle" fontFamily="Inter, Cairo" fontWeight={800} fontSize={18} fill={C.muted}>↓ {offBot} off-board</text></g>}
+          {s.blue && s.orange && <text x={10} y={Hd - 12} fontFamily="Inter, Cairo" fontWeight={700} fontSize={17} fill={C.muted}>11 v 11</text>}
         </svg>
         {freeze && <AbsoluteFill style={{background: 'rgba(4,11,28,0.25)', border: `6px solid ${C.yellow}`, borderRadius: 10}} />}
       </div>
@@ -498,7 +499,7 @@ export const Heatmap: React.FC<{s: Any}> = ({s}) => {
                   <radialGradient id={id}><stop offset="0%" stopColor={C.red} stopOpacity={0.95} /><stop offset="45%" stopColor={C.yellow} stopOpacity={0.6} /><stop offset="100%" stopColor={C.yellow} stopOpacity={0} /></radialGradient>
                 </defs>
                 {m.blobs.map((b: number[], i: number) => <ellipse key={i} cx={b[0] * k} cy={b[1] * k} rx={b[2] * k * t} ry={(b[3] ?? b[2]) * k * t} fill={`url(#${id})`} opacity={b[4] ?? 0.9} />)}
-                {m.dir && <text x={68 * k - 10} y={30} textAnchor="end" fontFamily="Inter" fontWeight={800} fontSize={18} fill={C.muted}>attacking ↑</text>}
+                {m.dir && <text x={68 * k - 10} y={30} textAnchor="end" fontFamily="Inter, Cairo" fontWeight={800} fontSize={18} fill={C.muted}>attacking ↑</text>}
               </MiniPitch>
               <div style={{marginTop: 12, fontFamily: F.head, fontWeight: 800, fontSize: 34, color: m.color ?? C.text, opacity: m.revealAt != null ? interpolate(f, [m.revealAt, m.revealAt + 5], [0, 1], clamp) : 1}}>{m.label}</div>
             </div>
@@ -533,8 +534,8 @@ export const ShotMap: React.FC<{s: Any}> = ({s}) => {
             return (
               <g key={i}>
                 <circle cx={sh.x * k} cy={sh.y * k} r={r} fill={sh.goal ? col : 'none'} fillOpacity={sh.goal ? 0.9 : 0} stroke={sh.miss ? C.red : col} strokeWidth={sh.big ? 5 : 3} />
-                {sh.label && t > 0.9 && <text x={sh.x * k} y={sh.y * k - r - 8} textAnchor="middle" fontFamily="Inter" fontWeight={800} fontSize={26} fill={C.yellow}>{sh.label}</text>}
-                {sh.goal && t > 0.9 && <text x={sh.x * k} y={sh.y * k + 8} textAnchor="middle" fontFamily="Inter" fontWeight={900} fontSize={20} fill="#fff">GOAL</text>}
+                {sh.label && t > 0.9 && <text x={sh.x * k} y={sh.y * k - r - 8} textAnchor="middle" fontFamily="Inter, Cairo" fontWeight={800} fontSize={26} fill={C.yellow}>{sh.label}</text>}
+                {sh.goal && t > 0.9 && <text x={sh.x * k} y={sh.y * k + 8} textAnchor="middle" fontFamily="Inter, Cairo" fontWeight={900} fontSize={20} fill="#fff">GOAL</text>}
               </g>
             );
           })}

@@ -1,0 +1,277 @@
+{
+ "id": "v99",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed4",
+ "title": "The 10 as First Defender",
+ "cover": "THE 10: YOUR *FIRST DEFENDER*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.673,
+   "en": "Your number ten doesn't rest when you lose the ball. He starts the defence."
+  },
+  {
+   "id": "S2",
+   "start": 6.573,
+   "end": 9.239,
+   "en": "His job: block the pass into their six."
+  },
+  {
+   "id": "S3",
+   "start": 11.139,
+   "end": 15.022,
+   "en": "If the six can't receive, their build-up goes wide or long."
+  },
+  {
+   "id": "S4",
+   "start": 16.922,
+   "end": 21.978,
+   "en": "Watch: our ten stands in front of their six, the centre-back has no central pass."
+  },
+  {
+   "id": "S5",
+   "start": 23.878,
+   "end": 27.057,
+   "en": "He plays wide, and our winger jumps. Trap set."
+  },
+  {
+   "id": "S6",
+   "start": 28.957,
+   "end": 33.117,
+   "en": "Blocking the six removes most of the opponent's central progressions."
+  },
+  {
+   "id": "S7",
+   "start": 35.017,
+   "end": 39.07,
+   "en": "Stay goal-side and in the lane. You don't need to tackle anyone."
+  },
+  {
+   "id": "S8",
+   "start": 40.97,
+   "end": 44.639,
+   "en": "Ten blocks the six, the ball goes wide, the trap closes."
+  },
+  {
+   "id": "S9",
+   "start": 46.539,
+   "end": 51.979,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "THE 10 *STARTS* THE DEFENCE.",
+   "kicker": "PRESSING ROLES",
+   "size": 110,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "BLOCK *THE SIX*.",
+   "size": 150,
+   "from": 161,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "NO SIX = *WIDE OR LONG*.",
+   "size": 124,
+   "from": 275,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *BLOCK*",
+   "view": [
+    9,
+    65
+   ],
+   "blue": {
+    "f": "4-2-3-1",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-1-4-1",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b10": [
+     [
+      0,
+      34,
+      53
+     ],
+     [
+      8,
+      34,
+      53
+     ],
+     [
+      30,
+      34,
+      32
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      58,
+      55
+     ],
+     [
+      52,
+      58,
+      55
+     ],
+     [
+      70,
+      60.8,
+      25.6
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o4"
+    ],
+    [
+     34,
+     "o4"
+    ],
+    [
+     48,
+     "o3"
+    ],
+    [
+     274,
+     "o3"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      53
+     ],
+     "to": [
+      34,
+      32
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      44,
+      19
+     ],
+     "to": [
+      61.6,
+      24.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "6 BLOCKED",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "TRAP",
+     "at": 56,
+     "color": "#F5C518"
+    }
+   ],
+   "shadows": [
+    {
+     "from": "b10",
+     "to": "o6",
+     "at": 8
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 420,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "WIDE. *TRAP SET*.",
+   "size": 150,
+   "from": 594,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "CENTRAL PROGRESSIONS ALLOWED",
+   "bars": [
+    {
+     "label": "Six left free",
+     "a": 14,
+     "max": 20,
+     "unit": ""
+    },
+    {
+     "label": "Six blocked",
+     "a": 5,
+     "max": 20,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 721,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "STAY *IN THE LANE*.",
+   "size": 136,
+   "sub": "No tackle needed",
+   "from": 872,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Ten blocks the six, the ball goes wide, the trap closes.",
+   "from": 1021,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1160,
+   "seg": "S9"
+  }
+ ]
+}

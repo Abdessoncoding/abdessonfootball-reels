@@ -1,0 +1,427 @@
+{
+ "id": "v69",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed4",
+ "title": "The 2v1 on the Wing",
+ "cover": "THE *2v1* ON THE WING",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.225,
+   "en": "Two attackers, one defender. This should be a cross every time."
+  },
+  {
+   "id": "S2",
+   "start": 6.125,
+   "end": 9.773,
+   "en": "The ball carrier runs at the full-back. That's the whole secret."
+  },
+  {
+   "id": "S3",
+   "start": 11.673,
+   "end": 16.11,
+   "en": "If the defender stays, pass to the overlap. If he leaves, keep going."
+  },
+  {
+   "id": "S4",
+   "start": 18.01,
+   "end": 22.938,
+   "en": "Watch: winger drives inside, full-back follows, and the overlap is free."
+  },
+  {
+   "id": "S5",
+   "start": 24.838,
+   "end": 28.763,
+   "en": "Byline, cross, and the defender is still looking at the winger."
+  },
+  {
+   "id": "S6",
+   "start": 30.663,
+   "end": 34.546,
+   "en": "Fix the defender first, then release. Never pass too early."
+  },
+  {
+   "id": "S7",
+   "start": 36.446,
+   "end": 40.307,
+   "en": "Pass too early and he simply slides across to the receiver."
+  },
+  {
+   "id": "S8",
+   "start": 42.207,
+   "end": 45.279,
+   "en": "Drive at him, fix him, release at the right moment."
+  },
+  {
+   "id": "S9",
+   "start": 47.179,
+   "end": 52.619,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "2 v 1. *EVERY* TIME.",
+   "kicker": "ATTACKING",
+   "size": 140,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "RUN *AT* HIM.",
+   "size": 170,
+   "from": 150,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "STAYS? PASS. *LEAVES*? GO.",
+   "size": 110,
+   "from": 289,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "FIX, *THEN* RELEASE",
+   "view": [
+    0,
+    90
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "o2": [
+     [
+      0,
+      54,
+      22
+     ],
+     [
+      36,
+      54,
+      22
+     ],
+     [
+      54,
+      52.7,
+      24.6
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      8,
+      60,
+      47
+     ],
+     [
+      32,
+      52,
+      26
+     ]
+    ],
+    "b2": [
+     [
+      0,
+      61,
+      80
+     ],
+     [
+      8,
+      61,
+      80
+     ],
+     [
+      30,
+      64,
+      30
+     ],
+     [
+      76,
+      64,
+      30
+     ],
+     [
+      100,
+      63,
+      10
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     8,
+     "b7"
+    ],
+    [
+     32,
+     "b7"
+    ],
+    [
+     58,
+     "b7"
+    ],
+    [
+     72,
+     "b2"
+    ],
+    [
+     76,
+     "b2"
+    ],
+    [
+     100,
+     "b2"
+    ],
+    [
+     304,
+     "b2"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      61,
+      80
+     ],
+     "to": [
+      64,
+      30
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      52,
+      26
+     ],
+     "to": [
+      64.6,
+      30.6
+     ],
+     "at": 58,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "FULL-BACK FIXED",
+     "at": 40,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "OVERLAP FREE",
+     "at": 62,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 447,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "CROSS *ON ARRIVAL*",
+   "view": [
+    0,
+    53
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b2": [
+     [
+      0,
+      63,
+      10
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      43
+     ],
+     [
+      8,
+      34,
+      43
+     ],
+     [
+      30,
+      36,
+      6
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b2"
+    ],
+    [
+     34,
+     "b2"
+    ],
+    [
+     48,
+     "b9"
+    ],
+    [
+     52,
+     "b9"
+    ],
+    [
+     64,
+     34,
+     0
+    ],
+    [
+     268,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      36,
+      6
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      63,
+      10
+     ],
+     "to": [
+      36.6,
+      6.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      36,
+      6
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 52,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "GOAL",
+     "at": 56,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    64
+   ],
+   "bursts": [
+    {
+     "at": 64,
+     "pos": [
+      34,
+      0
+     ]
+    }
+   ],
+   "from": 618,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "TOO EARLY = *HE SLIDES*.",
+   "size": 118,
+   "from": 764,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "FIX · *RELEASE*.",
+   "size": 160,
+   "from": 908,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Drive at him, fix him, release at the right moment.",
+   "from": 1052,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1176,
+   "seg": "S9"
+  }
+ ]
+}

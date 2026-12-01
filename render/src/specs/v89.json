@@ -1,0 +1,260 @@
+{
+ "id": "v89",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed2",
+ "title": "Expected Threat (xT)",
+ "cover": "*xT*: EXPECTED THREAT",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.139,
+   "en": "xG measures shots. But what about the pass before the shot?"
+  },
+  {
+   "id": "S2",
+   "start": 5.625,
+   "end": 9.167,
+   "en": "Expected threat gives every area of the pitch a value."
+  },
+  {
+   "id": "S3",
+   "start": 10.653,
+   "end": 15.303,
+   "en": "Moving the ball from a low-value zone to a high-value zone adds threat."
+  },
+  {
+   "id": "S4",
+   "start": 16.789,
+   "end": 23.616,
+   "en": "A pass from midfield into the zone in front of the box adds a lot. A sideways pass adds almost nothing."
+  },
+  {
+   "id": "S5",
+   "start": 25.102,
+   "end": 29.731,
+   "en": "That's why a line-breaking pass can matter more than a shot from thirty metres."
+  },
+  {
+   "id": "S6",
+   "start": 31.217,
+   "end": 36.358,
+   "en": "With xT, you can rank players who never score but always move the ball forward."
+  },
+  {
+   "id": "S7",
+   "start": 37.844,
+   "end": 41.791,
+   "en": "Use it to find your best progressor, not just your top scorer."
+  },
+  {
+   "id": "S8",
+   "start": 43.277,
+   "end": 47.863,
+   "en": "xT shows who moves the ball into danger. Rank them, then pick them."
+  },
+  {
+   "id": "S9",
+   "start": 49.349,
+   "end": 55.6,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "xG = SHOTS. *WHAT ABOUT* THE PASS?",
+   "kicker": "DATA",
+   "size": 104,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "EVERY ZONE *HAS A VALUE*.",
+   "size": 120,
+   "from": 138,
+   "seg": "S2"
+  },
+  {
+   "type": "heatmap",
+   "header": "WHERE THREAT *LIVES*",
+   "maps": [
+    {
+     "label": "xT VALUE BY ZONE",
+     "dir": true,
+     "color": "#F5C518",
+     "blobs": [
+      [
+       34,
+       14,
+       14,
+       10
+      ],
+      [
+       34,
+       26,
+       18,
+       10,
+       0.7
+      ],
+      [
+       14,
+       22,
+       8,
+       8,
+       0.5
+      ],
+      [
+       54,
+       22,
+       8,
+       8,
+       0.5
+      ]
+     ]
+    }
+   ],
+   "from": 263,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "A PASS THAT *ADDS* xT",
+   "view": [
+    30,
+    82
+   ],
+   "blue": {
+    "f": "4-2-3-1",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {},
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     8,
+     "b6"
+    ],
+    [
+     22,
+     "b10"
+    ],
+    [
+     26,
+     "b10"
+    ],
+    [
+     40,
+     "b9"
+    ],
+    [
+     244,
+     "b9"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      26,
+      71
+     ],
+     "to": [
+      34.6,
+      53.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      53
+     ],
+     "to": [
+      34.6,
+      41.6
+     ],
+     "at": 26,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "+0.02",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "+0.11",
+     "at": 30,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 417,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "A PASS > *A LONG SHOT*.",
+   "size": 128,
+   "from": 625,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "xT ADDED / 90 · TWO MIDFIELDERS",
+   "bars": [
+    {
+     "label": "Player A · 2 goals",
+     "a": 0.42,
+     "max": 0.5,
+     "unit": ""
+    },
+    {
+     "label": "Player B · 0 goals",
+     "a": 0.31,
+     "max": 0.5,
+     "unit": ""
+    }
+   ],
+   "from": 777,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "FIND YOUR *PROGRESSOR*.",
+   "size": 120,
+   "from": 943,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "xT shows who moves the ball into danger. Rank them, then pick them.",
+   "from": 1079,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1231,
+   "seg": "S9"
+  }
+ ]
+}

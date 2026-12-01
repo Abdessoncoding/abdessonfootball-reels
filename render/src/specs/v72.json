@@ -1,0 +1,291 @@
+{
+ "id": "v72",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed1",
+ "title": "The Diagonal Run",
+ "cover": "THE *DIAGONAL* RUN",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.886,
+   "en": "A straight run behind is easy to defend. A diagonal one is not."
+  },
+  {
+   "id": "S2",
+   "start": 6.786,
+   "end": 10.413,
+   "en": "Run from wide into the centre, behind the full-back's back."
+  },
+  {
+   "id": "S3",
+   "start": 12.313,
+   "end": 16.75,
+   "en": "The full-back must turn his head. The centre-back must decide who takes you."
+  },
+  {
+   "id": "S4",
+   "start": 18.65,
+   "end": 24.367,
+   "en": "Watch: winger runs diagonal, the pass goes over, and he's one-on-one with the keeper."
+  },
+  {
+   "id": "S5",
+   "start": 26.267,
+   "end": 29.169,
+   "en": "Nobody tracked him because nobody owned him."
+  },
+  {
+   "id": "S6",
+   "start": 31.069,
+   "end": 34.759,
+   "en": "Diagonal runs create confusion between two defenders."
+  },
+  {
+   "id": "S7",
+   "start": 36.659,
+   "end": 39.817,
+   "en": "Time it with the passer's head: when he looks up, you go."
+  },
+  {
+   "id": "S8",
+   "start": 41.717,
+   "end": 45.77,
+   "en": "Run diagonal, between two defenders, when the passer looks up."
+  },
+  {
+   "id": "S9",
+   "start": 47.67,
+   "end": 53.11,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "STRAIGHT = *EASY* TO DEFEND.",
+   "kicker": "MOVEMENT",
+   "size": 112,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "WIDE → *CENTRE*.",
+   "size": 150,
+   "from": 167,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "WHO TAKES *YOU*?",
+   "size": 150,
+   "from": 305,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *DIAGONAL*",
+   "view": [
+    0,
+    73
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b11": [
+     [
+      0,
+      8,
+      47
+     ],
+     [
+      8,
+      8,
+      47
+     ],
+     [
+      30,
+      26,
+      12
+     ],
+     [
+      52,
+      26,
+      12
+     ],
+     [
+      76,
+      30,
+      6
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b8"
+    ],
+    [
+     34,
+     "b8"
+    ],
+    [
+     48,
+     "b11"
+    ],
+    [
+     52,
+     "b11"
+    ],
+    [
+     76,
+     "b11"
+    ],
+    [
+     80,
+     "b11"
+    ],
+    [
+     92,
+     34,
+     0
+    ],
+    [
+     296,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      8,
+      47
+     ],
+     "to": [
+      26,
+      12
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      46,
+      63
+     ],
+     "to": [
+      26.6,
+      12.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      30,
+      6
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 80,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "BETWEEN FB & CB",
+     "at": 12,
+     "color": "#F5C518"
+    },
+    {
+     "text": "1 v 1 KEEPER",
+     "at": 56,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "shake": [
+    92
+   ],
+   "bursts": [
+    {
+     "at": 92,
+     "pos": [
+      34,
+      0
+     ]
+    }
+   ],
+   "from": 463,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "NOBODY *OWNED* HIM.",
+   "size": 134,
+   "from": 654,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "2 DEFENDERS. *1 RUNNER*.",
+   "size": 120,
+   "from": 774,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "HE LOOKS UP. *YOU GO*.",
+   "size": 124,
+   "from": 913,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Run diagonal, between two defenders, when the passer looks up.",
+   "from": 1040,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1189,
+   "seg": "S9"
+  }
+ ]
+}

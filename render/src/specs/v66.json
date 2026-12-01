@@ -1,0 +1,445 @@
+{
+ "id": "v66",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed1",
+ "title": "The Compact Mid-Block",
+ "cover": "THE COMPACT *MID-BLOCK*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.097,
+   "en": "You don't need to press high to win the ball. You need to be compact."
+  },
+  {
+   "id": "S2",
+   "start": 5.997,
+   "end": 11.351,
+   "en": "The mid-block waits around halfway, with all ten players inside thirty-five metres."
+  },
+  {
+   "id": "S3",
+   "start": 13.251,
+   "end": 17.475,
+   "en": "The gaps between players are so small that no pass can split them."
+  },
+  {
+   "id": "S4",
+   "start": 19.375,
+   "end": 24.581,
+   "en": "Watch: they pass sideways, we slide together, and the only option is backwards."
+  },
+  {
+   "id": "S5",
+   "start": 26.481,
+   "end": 30.193,
+   "en": "When the ball goes to the touchline, we jump. Two against one."
+  },
+  {
+   "id": "S6",
+   "start": 32.093,
+   "end": 35.911,
+   "en": "Compact teams concede far fewer shots from central areas."
+  },
+  {
+   "id": "S7",
+   "start": 37.811,
+   "end": 41.267,
+   "en": "If one player steps out of line, the whole block breaks."
+  },
+  {
+   "id": "S8",
+   "start": 43.167,
+   "end": 47.242,
+   "en": "Stay compact, slide together, and jump when the ball goes wide."
+  },
+  {
+   "id": "S9",
+   "start": 49.142,
+   "end": 54.582,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "NO HIGH PRESS? *BE COMPACT*.",
+   "kicker": "DEFENDING",
+   "size": 108,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "10 PLAYERS. *35* METRES.",
+   "size": 124,
+   "from": 147,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "NO PASS *SPLITS* US.",
+   "size": 134,
+   "from": 328,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "SLIDE *TOGETHER*",
+   "view": [
+    19,
+    82
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "b10": [
+     [
+      0,
+      22,
+      63
+     ],
+     [
+      26,
+      22,
+      63
+     ],
+     [
+      48,
+      30,
+      60
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      63
+     ],
+     [
+      26,
+      46,
+      63
+     ],
+     [
+      48,
+      44,
+      58
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      34,
+      72
+     ],
+     [
+      26,
+      34,
+      72
+     ],
+     [
+      48,
+      36,
+      66
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o5"
+    ],
+    [
+     8,
+     "o5"
+    ],
+    [
+     22,
+     "o4"
+    ],
+    [
+     52,
+     "o4"
+    ],
+    [
+     66,
+     "o3"
+    ],
+    [
+     270,
+     "o3"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      24,
+      29.0
+     ],
+     "to": [
+      44.6,
+      29.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      22,
+      63
+     ],
+     "to": [
+      30,
+      60
+     ],
+     "at": 26,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      46,
+      63
+     ],
+     "to": [
+      44,
+      58
+     ],
+     "at": 26,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      72
+     ],
+     "to": [
+      36,
+      66
+     ],
+     "at": 26,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      44,
+      29.0
+     ],
+     "to": [
+      61.6,
+      36.6
+     ],
+     "at": 52,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "SIDEWAYS ONLY",
+     "at": 30,
+     "color": "#22D3EE"
+    }
+   ],
+   "gaps": [
+    {
+     "a": "b10",
+     "b": "b8",
+     "at": 26
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 481,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "BALL WIDE = *JUMP*",
+   "view": [
+    26,
+    90
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      8,
+      60,
+      47
+     ],
+     [
+      26,
+      60.9,
+      37.6
+     ]
+    ],
+    "b2": [
+     [
+      0,
+      61,
+      80
+     ],
+     [
+      8,
+      61,
+      80
+     ],
+     [
+      26,
+      61.0,
+      37.6
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o3"
+    ],
+    [
+     30,
+     "o3"
+    ],
+    [
+     44,
+     "b7"
+    ],
+    [
+     248,
+     "b7"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      61,
+      36.0
+     ],
+     "to": [
+      61.5,
+      38.2
+     ],
+     "at": 30,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "2 v 1",
+     "at": 12,
+     "color": "#F5C518"
+    },
+    {
+     "text": "WON",
+     "at": 34,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    44
+   ],
+   "bursts": [
+    {
+     "at": 44,
+     "pos": [
+      61.5,
+      38.2
+     ]
+    }
+   ],
+   "from": 659,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "CENTRAL SHOTS CONCEDED / GAME",
+   "bars": [
+    {
+     "label": "Stretched",
+     "a": 8,
+     "max": 10,
+     "unit": ""
+    },
+    {
+     "label": "Compact",
+     "a": 4,
+     "max": 10,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 799,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONE STEPS OUT. *ALL* BREAK.",
+   "size": 110,
+   "from": 942,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Stay compact, slide together, jump when the ball goes wide.",
+   "from": 1076,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1226,
+   "seg": "S9"
+  }
+ ]
+}

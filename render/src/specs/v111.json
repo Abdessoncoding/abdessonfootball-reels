@@ -1,0 +1,338 @@
+{
+ "id": "v111",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed4",
+ "title": "Slow, Then Fast",
+ "cover": "SLOW, *THEN* FAST",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.225,
+   "en": "The best attacks have two speeds. Slow, then suddenly fast."
+  },
+  {
+   "id": "S2",
+   "start": 6.125,
+   "end": 9.773,
+   "en": "Slow passing pulls the opponent forward and makes them press."
+  },
+  {
+   "id": "S3",
+   "start": 11.673,
+   "end": 14.382,
+   "en": "The moment they commit, the tempo explodes."
+  },
+  {
+   "id": "S4",
+   "start": 16.282,
+   "end": 22.362,
+   "en": "Watch: four slow passes at the back, their midfield steps up, then one-touch through the lines."
+  },
+  {
+   "id": "S5",
+   "start": 24.262,
+   "end": 26.929,
+   "en": "Three fast passes, and we're at their box."
+  },
+  {
+   "id": "S6",
+   "start": 28.829,
+   "end": 33.266,
+   "en": "Teams that change tempo create more chances than teams at one speed."
+  },
+  {
+   "id": "S7",
+   "start": 35.166,
+   "end": 37.171,
+   "en": "Slow isn't lazy. It's bait."
+  },
+  {
+   "id": "S8",
+   "start": 39.071,
+   "end": 41.866,
+   "en": "Slow to pull them in, fast to go through them."
+  },
+  {
+   "id": "S9",
+   "start": 43.766,
+   "end": 49.206,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "TWO SPEEDS. *SLOW*, THEN FAST.",
+   "kicker": "RHYTHM",
+   "size": 114,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "SLOW = *BAIT*.",
+   "size": 170,
+   "from": 150,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "THEY COMMIT. *EXPLODE*.",
+   "size": 128,
+   "from": 289,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *TEMPO* SWITCH",
+   "view": [
+    20,
+    92
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "o9": [
+     [
+      0,
+      28,
+      56
+     ],
+     [
+      44,
+      28,
+      56
+     ],
+     [
+      62,
+      24.2,
+      83.4
+     ]
+    ],
+    "o6": [
+     [
+      0,
+      42,
+      38
+     ],
+     [
+      44,
+      42,
+      38
+     ],
+     [
+      62,
+      34.4,
+      70.4
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b4"
+    ],
+    [
+     8,
+     "b4"
+    ],
+    [
+     22,
+     "b5"
+    ],
+    [
+     26,
+     "b5"
+    ],
+    [
+     40,
+     "b4"
+    ],
+    [
+     66,
+     "b4"
+    ],
+    [
+     80,
+     "b10"
+    ],
+    [
+     84,
+     "b10"
+    ],
+    [
+     98,
+     "b9"
+    ],
+    [
+     102,
+     "b9"
+    ],
+    [
+     116,
+     "b7"
+    ],
+    [
+     320,
+     "b7"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      24,
+      85
+     ],
+     "to": [
+      44.6,
+      85.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      44,
+      85
+     ],
+     "to": [
+      24.6,
+      85.6
+     ],
+     "at": 26,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      24,
+      85
+     ],
+     "to": [
+      22.6,
+      63.6
+     ],
+     "at": 66,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      22,
+      63
+     ],
+     "to": [
+      34.6,
+      43.6
+     ],
+     "at": 84,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      60.6,
+      47.6
+     ],
+     "at": 102,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "SLOW…",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "FAST!",
+     "at": 70,
+     "color": "#F5C518"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 404,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "3 PASSES. *THEIR BOX*.",
+   "size": 130,
+   "from": 604,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "CHANCES PER GAME",
+   "bars": [
+    {
+     "label": "One tempo",
+     "a": 9,
+     "max": 16,
+     "unit": ""
+    },
+    {
+     "label": "Tempo changes",
+     "a": 13,
+     "max": 16,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 718,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "SLOW ISN'T LAZY. *IT'S BAIT*.",
+   "size": 110,
+   "from": 876,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Slow to pull them in, fast to go through them.",
+   "from": 974,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1091,
+   "seg": "S9"
+  }
+ ]
+}

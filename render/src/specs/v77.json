@@ -1,0 +1,141 @@
+{
+ "id": "v77",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed2",
+ "title": "Why Every Team Plays Rondos",
+ "cover": "WHY EVERY TEAM PLAYS *RONDOS*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.801,
+   "en": "Five against two in a small square. It looks like a warm-up. It isn't."
+  },
+  {
+   "id": "S2",
+   "start": 6.701,
+   "end": 11.415,
+   "en": "The rondo trains the three skills of every pass: angle, timing, touch."
+  },
+  {
+   "id": "S3",
+   "start": 13.315,
+   "end": 17.177,
+   "en": "Receivers learn to open their body before the ball arrives."
+  },
+  {
+   "id": "S4",
+   "start": 19.077,
+   "end": 22.703,
+   "en": "Defenders learn to press together and block the split pass."
+  },
+  {
+   "id": "S5",
+   "start": 24.603,
+   "end": 29.361,
+   "en": "Ten minutes a day equals thousands of passes under pressure every season."
+  },
+  {
+   "id": "S6",
+   "start": 31.261,
+   "end": 35.25,
+   "en": "Make it harder: two touches, then one touch, then a smaller square."
+  },
+  {
+   "id": "S7",
+   "start": 37.15,
+   "end": 40.329,
+   "en": "Count the split passes. That's your progression stat."
+  },
+  {
+   "id": "S8",
+   "start": 42.229,
+   "end": 45.706,
+   "en": "Small square, one touch, count the splits. Every day."
+  },
+  {
+   "id": "S9",
+   "start": 47.606,
+   "end": 53.046,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "5 v 2. *NOT* A WARM-UP.",
+   "kicker": "TRAINING",
+   "size": 124,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "ANGLE · TIMING · *TOUCH*",
+   "size": 110,
+   "from": 165,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "OPEN *BEFORE* IT ARRIVES.",
+   "size": 118,
+   "from": 330,
+   "seg": "S3"
+  },
+  {
+   "type": "kinetic",
+   "big": "PRESS *TOGETHER*.",
+   "size": 140,
+   "sub": "Block the split pass",
+   "from": 474,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "10 MIN/DAY = *THOUSANDS* OF PASSES.",
+   "size": 96,
+   "count": {
+    "from": 0,
+    "to": 4800,
+    "dur": 40,
+    "top": 900,
+    "suffix": " / season",
+    "size": 140
+   },
+   "from": 612,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "2 TOUCH → *1 TOUCH* → SMALLER",
+   "size": 96,
+   "from": 779,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "COUNT *THE SPLITS*.",
+   "size": 140,
+   "from": 926,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Small square, one touch, count the splits. Every day.",
+   "from": 1053,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1187,
+   "seg": "S9"
+  }
+ ]
+}

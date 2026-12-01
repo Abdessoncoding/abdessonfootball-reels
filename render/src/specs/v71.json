@@ -1,0 +1,285 @@
+{
+ "id": "v71",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed2",
+ "title": "Beat Your Man: Change of Pace",
+ "cover": "BEAT HIM WITH *PACE CHANGE*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.798,
+   "en": "You don't need tricks to beat a defender. You need two speeds."
+  },
+  {
+   "id": "S2",
+   "start": 5.698,
+   "end": 9.431,
+   "en": "Walk him. Slow, slow, and the defender relaxes his feet."
+  },
+  {
+   "id": "S3",
+   "start": 11.331,
+   "end": 15.15,
+   "en": "Then explode. One touch past him, and he's on the wrong foot."
+  },
+  {
+   "id": "S4",
+   "start": 17.05,
+   "end": 21.423,
+   "en": "Watch: winger slows down, defender stops, one push and he's gone."
+  },
+  {
+   "id": "S5",
+   "start": 23.323,
+   "end": 26.459,
+   "en": "The defender can't recover. He has to turn first."
+  },
+  {
+   "id": "S6",
+   "start": 28.359,
+   "end": 32.647,
+   "en": "Most successful dribbles come from a change of pace, not a skill move."
+  },
+  {
+   "id": "S7",
+   "start": 34.547,
+   "end": 38.963,
+   "en": "Push the ball far enough to sprint, but not so far that he steals it."
+  },
+  {
+   "id": "S8",
+   "start": 40.863,
+   "end": 44.234,
+   "en": "Slow, slow, explode. Make him stop, then go."
+  },
+  {
+   "id": "S9",
+   "start": 46.134,
+   "end": 51.574,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "NO TRICKS. *TWO SPEEDS*.",
+   "kicker": "ATTACKING 1v1",
+   "size": 116,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "SLOW. *SLOW*.",
+   "size": 170,
+   "sub": "The defender relaxes",
+   "from": 139,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "*EXPLODE*.",
+   "size": 220,
+   "from": 280,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "STOP, *THEN* GO",
+   "view": [
+    4,
+    57
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b11": [
+     [
+      0,
+      8,
+      47
+     ],
+     [
+      8,
+      8,
+      47
+     ],
+     [
+      32,
+      10,
+      34
+     ],
+     [
+      76,
+      10,
+      34
+     ],
+     [
+      100,
+      14,
+      14
+     ]
+    ],
+    "o2": [
+     [
+      0,
+      7,
+      24
+     ],
+     [
+      36,
+      7,
+      24
+     ],
+     [
+      58,
+      10,
+      28
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b11"
+    ],
+    [
+     8,
+     "b11"
+    ],
+    [
+     32,
+     "b11"
+    ],
+    [
+     76,
+     "b11"
+    ],
+    [
+     100,
+     "b11"
+    ],
+    [
+     304,
+     "b11"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      7,
+      24
+     ],
+     "to": [
+      10,
+      28
+     ],
+     "at": 36,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    }
+   ],
+   "chips": [
+    {
+     "text": "SLOW",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "GO!",
+     "at": 80,
+     "color": "#F5C518"
+    }
+   ],
+   "pens": [
+    {
+     "id": "o2",
+     "at": 68
+    }
+   ],
+   "ramp": [
+    [
+     0,
+     0
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     96,
+     60
+    ],
+    [
+     600,
+     564
+    ]
+   ],
+   "from": 423,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "HE HAS TO *TURN* FIRST.",
+   "size": 124,
+   "from": 580,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "SUCCESSFUL DRIBBLES BY TYPE",
+   "bars": [
+    {
+     "label": "Skill move",
+     "a": 31,
+     "max": 100,
+     "unit": "%"
+    },
+    {
+     "label": "Change of pace",
+     "a": 58,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 706,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "FAR ENOUGH. *NOT* TOO FAR.",
+   "size": 110,
+   "from": 861,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Slow, slow, explode. Make him stop, then go.",
+   "from": 1019,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1150,
+   "seg": "S9"
+  }
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "id": "v110",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed5",
+ "title": "The Kick-Off Routine",
+ "cover": "THE *KICK-OFF* ROUTINE",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.822,
+   "en": "Most teams waste the kick-off. Play it back, then go long. Ball lost."
+  },
+  {
+   "id": "S2",
+   "start": 6.722,
+   "end": 10.626,
+   "en": "A kick-off is a set piece. You choose the starting positions."
+  },
+  {
+   "id": "S3",
+   "start": 12.526,
+   "end": 15.683,
+   "en": "Push five players onto their back line before the whistle."
+  },
+  {
+   "id": "S4",
+   "start": 17.583,
+   "end": 22.746,
+   "en": "Watch: back to the six, long diagonal to the winger, flick into the striker's run."
+  },
+  {
+   "id": "S5",
+   "start": 24.646,
+   "end": 26.865,
+   "en": "Seven seconds, and you're in their box."
+  },
+  {
+   "id": "S6",
+   "start": 28.765,
+   "end": 33.074,
+   "en": "The first attack sets the tone. Make them defend in the first minute."
+  },
+  {
+   "id": "S7",
+   "start": 34.974,
+   "end": 38.942,
+   "en": "If they press the kick-off, the diagonal is even more open."
+  },
+  {
+   "id": "S8",
+   "start": 40.842,
+   "end": 45.045,
+   "en": "Five on their line, one long diagonal, attack in seven seconds."
+  },
+  {
+   "id": "S9",
+   "start": 46.945,
+   "end": 53.259,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "BACK, LONG, *LOST*.",
+   "kicker": "SET PIECES",
+   "size": 136,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "A KICK-OFF IS *A SET PIECE*.",
+   "size": 110,
+   "from": 165,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "*5* ON THEIR LINE.",
+   "size": 150,
+   "from": 310,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "SEVEN *SECONDS*",
+   "view": [
+    0,
+    70
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      34,
+      53
+     ],
+     [
+      44,
+      34,
+      53
+     ],
+     [
+      66,
+      22,
+      24
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      34,
+      62
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      6,
+      52
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      62,
+      52
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      24,
+      53
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      44,
+      53
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b9"
+    ],
+    [
+     8,
+     "b9"
+    ],
+    [
+     22,
+     "b6"
+    ],
+    [
+     26,
+     "b6"
+    ],
+    [
+     40,
+     "b11"
+    ],
+    [
+     44,
+     "b11"
+    ],
+    [
+     58,
+     "b9"
+    ],
+    [
+     70,
+     "b9"
+    ],
+    [
+     82,
+     34,
+     0
+    ],
+    [
+     286,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      53
+     ],
+     "to": [
+      34.6,
+      62.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      62
+     ],
+     "to": [
+      6.6,
+      52.6
+     ],
+     "at": 26,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      53
+     ],
+     "to": [
+      22,
+      24
+     ],
+     "at": 44,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      6,
+      52
+     ],
+     "to": [
+      22.6,
+      24.6
+     ],
+     "at": 44,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      22,
+      24
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 70,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "DIAGONAL",
+     "at": 30,
+     "color": "#F5C518"
+    },
+    {
+     "text": "IN THE BOX",
+     "at": 74,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    82
+   ],
+   "bursts": [
+    {
+     "at": 82,
+     "pos": [
+      34,
+      0
+     ]
+    }
+   ],
+   "from": 437,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "DEFEND IN *MINUTE ONE*.",
+   "size": 124,
+   "from": 613,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "THEY PRESS? *MORE OPEN*.",
+   "size": 124,
+   "from": 716,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "5 · DIAGONAL · *7 SECONDS*",
+   "size": 110,
+   "from": 871,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Five on their line, one long diagonal, attack in seven seconds.",
+   "from": 1018,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1171,
+   "seg": "S9"
+  }
+ ]
+}
