@@ -1,0 +1,548 @@
+{
+ "id": "v35",
+ "title": "Single Six or Double Pivot?",
+ "cover": "ONE SIX OR *TWO*?",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.139,
+   "en": "One holding midfielder, or two? It changes your whole team.",
+   "ar": "لاعب ارتكاز واحد أم اثنان؟ القرار يغيّر فريقك كله."
+  },
+  {
+   "id": "S2",
+   "start": 5.513,
+   "end": 10.356,
+   "en": "A single pivot: one six. More players forward, but he can get outnumbered.",
+   "ar": "ارتكاز واحد: لاعب رقم ستة وحده. لاعبون أكثر في الأمام، لكنه قد يُحاصر عدديًا."
+  },
+  {
+   "id": "S3",
+   "start": 11.73,
+   "end": 17.938,
+   "en": "A double pivot: two sixes side by side. Safer build-up, stronger when you lose the ball.",
+   "ar": "ارتكاز مزدوج: لاعبان جنبًا إلى جنب. بناء أكثر أمانًا، وصلابة أكبر عند فقدان الكرة."
+  },
+  {
+   "id": "S4",
+   "start": 19.312,
+   "end": 25.37,
+   "en": "Lose the ball against two strikers: one six is two-versus-one. Two sixes stay level.",
+   "ar": "افقد الكرة أمام مهاجمين اثنين: لاعب ارتكاز واحد يصبح اثنين ضد واحد، واثنان يبقيان متكافئين."
+  },
+  {
+   "id": "S5",
+   "start": 26.744,
+   "end": 31.502,
+   "en": "The trade-off in numbers: fewer counters conceded, but one less attacker.",
+   "ar": "المقايضة بالأرقام: مرتدات أقل ضدك، لكن مهاجم أقل."
+  },
+  {
+   "id": "S6",
+   "start": 32.876,
+   "end": 37.228,
+   "en": "So choose by opponent. Two strikers who drop in? Two sixes.",
+   "ar": "إذن اختر حسب الخصم: مهاجمان ينزلان إلى الوسط؟ لاعبا ارتكاز."
+  },
+  {
+   "id": "S7",
+   "start": 38.602,
+   "end": 43.743,
+   "en": "Top teams switch during the game: the full-back steps inside to make a second pivot.",
+   "ar": "الفرق الكبرى تبدّل خلال المباراة: الظهير يدخل إلى العمق ليصنع ارتكازًا ثانيًا."
+  },
+  {
+   "id": "S8",
+   "start": 45.117,
+   "end": 48.786,
+   "en": "Match the number of sixes to the number of strikers who press you.",
+   "ar": "اجعل عدد لاعبي الارتكاز مساويًا لعدد المهاجمين الذين يضغطون عليك."
+  },
+  {
+   "id": "S9",
+   "start": 50.16,
+   "end": 55.6,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football.",
+   "ar": "تريد تطبيق هذا مع فريقك؟ احجز جلسة تدريب عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "ONE SIX OR *TWO*?",
+   "kicker": "MIDFIELD STRUCTURE",
+   "size": 150,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "*SINGLE* PIVOT",
+   "view": [
+    30,
+    100
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "moves": {
+    "o9": [
+     [
+      0,
+      28,
+      56
+     ],
+     [
+      30,
+      30,
+      68
+     ]
+    ],
+    "o10": [
+     [
+      0,
+      40,
+      56
+     ],
+     [
+      30,
+      38,
+      68
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b5"
+    ],
+    [
+     60,
+     "b5"
+    ]
+   ],
+   "pens": [
+    {
+     "id": "b6",
+     "at": 10
+    }
+   ],
+   "zones": [
+    {
+     "x": 24,
+     "y": 62,
+     "w": 20,
+     "h": 12,
+     "at": 34,
+     "label": "2 v 1"
+    }
+   ],
+   "from": 135,
+   "seg": "S2"
+  },
+  {
+   "type": "board",
+   "header": "*DOUBLE* PIVOT",
+   "view": [
+    30,
+    100
+   ],
+   "blue": {
+    "f": "4-2-3-1",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "moves": {
+    "o9": [
+     [
+      0,
+      28,
+      56
+     ],
+     [
+      30,
+      30,
+      66
+     ]
+    ],
+    "o10": [
+     [
+      0,
+      40,
+      56
+     ],
+     [
+      30,
+      38,
+      66
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b5"
+    ],
+    [
+     60,
+     "b5"
+    ]
+   ],
+   "pens": [
+    {
+     "id": "b6",
+     "at": 10
+    },
+    {
+     "id": "b8",
+     "at": 16
+    }
+   ],
+   "zones": [
+    {
+     "x": 18,
+     "y": 64,
+     "w": 32,
+     "h": 10,
+     "at": 34,
+     "color": "#22D3EE",
+     "fill": 0.15,
+     "label": "2 v 2"
+    }
+   ],
+   "from": 290,
+   "seg": "S3"
+  },
+  {
+   "type": "split",
+   "header": "BALL LOST: *1 SIX vs 2 SIXES*",
+   "left": {
+    "label": "ONE SIX",
+    "view": [
+     44,
+     100
+    ],
+    "blue": {
+     "f": "4-3-3",
+     "dir": "up",
+     "block": "high"
+    },
+    "orange": {
+     "f": "4-4-2",
+     "dir": "down"
+    },
+    "note": "2 v 1 → THROUGH",
+    "noteAt": 40,
+    "moves": {
+     "b6": [
+      [
+       0,
+       34,
+       62
+      ]
+     ],
+     "o9": [
+      [
+       0,
+       28,
+       56
+      ],
+      [
+       14,
+       28,
+       56
+      ],
+      [
+       50,
+       30,
+       80
+      ]
+     ],
+     "o10": [
+      [
+       0,
+       40,
+       56
+      ],
+      [
+       14,
+       40,
+       56
+      ],
+      [
+       50,
+       40,
+       82
+      ]
+     ]
+    },
+    "ball": [
+     [
+      0,
+      36,
+      58
+     ],
+     [
+      6,
+      "o10"
+     ],
+     [
+      24,
+      "o10"
+     ],
+     [
+      36,
+      31,
+      72
+     ],
+     [
+      38,
+      "o9"
+     ],
+     [
+      60,
+      "o9"
+     ]
+    ]
+   },
+   "right": {
+    "label": "TWO SIXES",
+    "view": [
+     44,
+     100
+    ],
+    "blue": {
+     "f": "4-2-3-1",
+     "dir": "up",
+     "block": "high"
+    },
+    "orange": {
+     "f": "4-4-2",
+     "dir": "down"
+    },
+    "note": "2 v 2 → STOPPED",
+    "noteAt": 40,
+    "moves": {
+     "b6": [
+      [
+       0,
+       26,
+       62
+      ],
+      [
+       24,
+       30,
+       60
+      ]
+     ],
+     "b8": [
+      [
+       0,
+       42,
+       62
+      ],
+      [
+       24,
+       40,
+       60
+      ]
+     ],
+     "o9": [
+      [
+       0,
+       28,
+       56
+      ],
+      [
+       24,
+       29,
+       60
+      ]
+     ],
+     "o10": [
+      [
+       0,
+       40,
+       56
+      ],
+      [
+       24,
+       39,
+       60
+      ]
+     ]
+    },
+    "ball": [
+     [
+      0,
+      36,
+      58
+     ],
+     [
+      6,
+      "o10"
+     ],
+     [
+      24,
+      "o10"
+     ],
+     [
+      30,
+      39.5,
+      61
+     ],
+     [
+      32,
+      "b8"
+     ],
+     [
+      60,
+      "b8"
+     ]
+    ]
+   },
+   "from": 480,
+   "seg": "S4"
+  },
+  {
+   "type": "stats",
+   "header": "THE *TRADE-OFF*",
+   "legend": [
+    "Single six",
+    "Double pivot"
+   ],
+   "bars": [
+    {
+     "label": "Counter shots conceded / game",
+     "a": 3.8,
+     "b": 2.1,
+     "max": 5,
+     "dp": 1
+    },
+    {
+     "label": "Players in the final third",
+     "a": 6.1,
+     "b": 5.2,
+     "max": 8,
+     "dp": 1
+    }
+   ],
+   "from": 666,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "2 STRIKERS → *2* SIXES",
+   "size": 128,
+   "from": 819,
+   "seg": "S6"
+  },
+  {
+   "type": "board",
+   "header": "FULL-BACK MAKES *PIVOT #2*",
+   "view": [
+    40,
+    100
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "moves": {
+    "b2": [
+     [
+      0,
+      61,
+      80
+     ],
+     [
+      10,
+      61,
+      80
+     ],
+     [
+      40,
+      44,
+      70
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      34,
+      72
+     ],
+     [
+      40,
+      30,
+      71
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b5"
+    ],
+    [
+     60,
+     "b5"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      61,
+      80
+     ],
+     "to": [
+      44.5,
+      70.5
+     ],
+     "at": 10,
+     "dashed": true
+    }
+   ],
+   "pens": [
+    {
+     "id": "b2",
+     "at": 42
+    },
+    {
+     "id": "b6",
+     "at": 50
+    }
+   ],
+   "from": 962,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Match the number of sixes to the number of strikers who press you.",
+   "from": 1125,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1251,
+   "seg": "S9"
+  }
+ ]
+}

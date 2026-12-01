@@ -1,0 +1,568 @@
+{
+ "id": "v04",
+ "title": "The False 9: The Striker Who Disappears",
+ "cover": "THE *FALSE 9* EXPLAINED",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.734,
+   "en": "The most dangerous striker on the pitch isn't in the box.",
+   "ar": "أخطر مهاجم في الملعب ليس داخل منطقة الجزاء."
+  },
+  {
+   "id": "S2",
+   "start": 4.756,
+   "end": 10.879,
+   "en": "The false nine drops into midfield. Now the centre-back has a choice: follow him, or stay.",
+   "ar": "المهاجم الوهمي ينزل إلى الوسط. الآن على قلب الدفاع أن يختار: يتبعه أم يبقى؟"
+  },
+  {
+   "id": "S3",
+   "start": 11.901,
+   "end": 15.335,
+   "en": "If he follows, he leaves a hole, and the winger attacks it.",
+   "ar": "إذا تبعه ترك فراغًا خلفه، والجناح يهاجم هذا الفراغ."
+  },
+  {
+   "id": "S4",
+   "start": 16.357,
+   "end": 20.261,
+   "en": "If he stays, the nine turns freely and runs at the defence.",
+   "ar": "وإذا بقي، يستدير المهاجم بحرية وينطلق نحو الدفاع."
+  },
+  {
+   "id": "S5",
+   "start": 21.283,
+   "end": 27.107,
+   "en": "The numbers: fewer touches in the box, but three times more passes received between the lines.",
+   "ar": "الأرقام: لمسات أقل داخل المنطقة، لكن استلامات بين الخطوط أكثر بثلاث مرات."
+  },
+  {
+   "id": "S6",
+   "start": 28.129,
+   "end": 35.276,
+   "en": "The heat maps tell the story. A classic nine lives in the box. A false nine lives between the lines.",
+   "ar": "الخرائط الحرارية تروي القصة: المهاجم التقليدي يعيش في المنطقة، والوهمي يعيش بين الخطوط."
+  },
+  {
+   "id": "S7",
+   "start": 36.297,
+   "end": 41.567,
+   "en": "To defend it, hand him over. The centre-back holds, and the six steps up to close him.",
+   "ar": "للدفاع ضدّه، سلِّمه لزميلك: قلب الدفاع يثبت، ولاعب الارتكاز يتقدّم ليغلق عليه."
+  },
+  {
+   "id": "S8",
+   "start": 42.589,
+   "end": 48.263,
+   "en": "Against a false nine, never let the centre-back decide alone. Talk, and hand him over.",
+   "ar": "أمام المهاجم الوهمي، لا تترك قلب الدفاع يقرّر وحده. تواصلوا وسلّموه لبعضكم."
+  },
+  {
+   "id": "S9",
+   "start": 49.285,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "PLAYER ROLE",
+   "big": "THE STRIKER WHO *DISAPPEARS*",
+   "size": 104,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "THE *FALSE 9* DILEMMA",
+   "view": [
+    0,
+    58
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      34,
+      20
+     ],
+     [
+      6,
+      34,
+      20
+     ],
+     [
+      32,
+      36,
+      35
+     ]
+    ],
+    "o4": [
+     [
+      184,
+      44,
+      16.5
+     ],
+     [
+      206,
+      38,
+      31
+     ]
+    ],
+    "b7": [
+     [
+      200,
+      60,
+      21.4
+     ],
+     [
+      226,
+      44,
+      9
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b8"
+    ],
+    [
+     28,
+     "b8"
+    ],
+    [
+     40,
+     "b9"
+    ],
+    [
+     212,
+     "b9"
+    ],
+    [
+     228,
+     44.5,
+     8.5
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      20
+     ],
+     "to": [
+      36,
+      34
+     ],
+     "at": 6,
+     "dashed": true
+    },
+    {
+     "from": "b8",
+     "to": [
+      36,
+      35
+     ],
+     "at": 28
+    },
+    {
+     "from": [
+      44,
+      16.5
+     ],
+     "to": [
+      38.5,
+      30
+     ],
+     "at": 184,
+     "dashed": true,
+     "color": "#FF4D4F"
+    },
+    {
+     "from": [
+      60,
+      21.4
+     ],
+     "to": [
+      44.5,
+      9.5
+     ],
+     "at": 200,
+     "dashed": true,
+     "ctrl": [
+      55,
+      10
+     ]
+    },
+    {
+     "from": [
+      37,
+      36
+     ],
+     "to": [
+      44.5,
+      9
+     ],
+     "at": 212
+    }
+   ],
+   "rings": [
+    {
+     "id": "o4",
+     "at": 13,
+     "color": "#FF4D4F"
+    }
+   ],
+   "zones": [
+    {
+     "x": 36,
+     "y": 6,
+     "w": 16,
+     "h": 14,
+     "at": 204,
+     "label": "HOLE"
+    }
+   ],
+   "chips": [
+    {
+     "text": "FOLLOW? OR STAY?",
+     "at": 33,
+     "until": 182,
+     "color": "#F5C518"
+    },
+    {
+     "text": "HE FOLLOWS → HOLE",
+     "at": 202,
+     "color": "#FF4D4F"
+    }
+   ],
+   "from": 116,
+   "seg": "S2"
+  },
+  {
+   "type": "board",
+   "header": "HE STAYS → *TIME TO TURN*",
+   "view": [
+    0,
+    58
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      36,
+      35
+     ],
+     [
+      8,
+      36,
+      35
+     ],
+     [
+      44,
+      33,
+      23
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b9"
+    ],
+    [
+     60,
+     "b9"
+    ]
+   ],
+   "gaps": [
+    {
+     "a": "b9",
+     "b": "o4",
+     "at": 4,
+     "warn": 99
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      36,
+      35
+     ],
+     "to": [
+      33,
+      24
+     ],
+     "at": 8,
+     "dashed": true
+    }
+   ],
+   "rings": [
+    {
+     "id": "b9",
+     "at": 2
+    }
+   ],
+   "chips": [
+    {
+     "text": "FREE TO TURN",
+     "at": 6,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 406,
+   "seg": "S4"
+  },
+  {
+   "type": "stats",
+   "header": "FALSE 9 vs CLASSIC 9 (per 90)",
+   "legend": [
+    "False 9",
+    "Classic 9"
+   ],
+   "bars": [
+    {
+     "label": "Touches in the box",
+     "a": 3.1,
+     "b": 7.8,
+     "max": 9,
+     "dp": 1
+    },
+    {
+     "label": "Passes received between lines",
+     "a": 17,
+     "b": 6,
+     "max": 20
+    },
+    {
+     "label": "Chances created",
+     "a": 2.4,
+     "b": 1.1,
+     "max": 3,
+     "dp": 1
+    }
+   ],
+   "from": 529,
+   "seg": "S5"
+  },
+  {
+   "type": "heatmap",
+   "header": "WHERE THEY *LIVE*",
+   "maps": [
+    {
+     "label": "CLASSIC 9",
+     "dir": true,
+     "blobs": [
+      [
+       34,
+       10,
+       9,
+       7
+      ],
+      [
+       29,
+       16,
+       6,
+       6
+      ],
+      [
+       40,
+       16,
+       6,
+       6
+      ],
+      [
+       34,
+       26,
+       5,
+       5,
+       0.4
+      ]
+     ]
+    },
+    {
+     "label": "FALSE 9",
+     "dir": true,
+     "color": "#F5C518",
+     "blobs": [
+      [
+       34,
+       33,
+       11,
+       9
+      ],
+      [
+       27,
+       39,
+       7,
+       7
+      ],
+      [
+       42,
+       37,
+       7,
+       7
+      ],
+      [
+       34,
+       20,
+       5,
+       5,
+       0.5
+      ],
+      [
+       34,
+       46,
+       6,
+       5,
+       0.5
+      ]
+     ]
+    }
+   ],
+   "from": 700,
+   "seg": "S6"
+  },
+  {
+   "type": "board",
+   "header": "DEFEND IT: *HAND HIM OVER*",
+   "view": [
+    0,
+    58
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      34,
+      20
+     ],
+     [
+      4,
+      34,
+      20
+     ],
+     [
+      30,
+      36,
+      34
+     ]
+    ],
+    "o6": [
+     [
+      18,
+      42,
+      29.8
+     ],
+     [
+      40,
+      37,
+      32.5
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b8"
+    ],
+    [
+     26,
+     "b8"
+    ],
+    [
+     38,
+     "b9"
+    ],
+    [
+     70,
+     "b9"
+    ]
+   ],
+   "lines": [
+    {
+     "y": 16.5,
+     "at": 10,
+     "label": "CB HOLDS THE LINE"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      42,
+      29.8
+     ],
+     "to": [
+      37.5,
+      32
+     ],
+     "at": 18,
+     "dashed": true
+    }
+   ],
+   "rings": [
+    {
+     "id": "o6",
+     "at": 18
+    }
+   ],
+   "chips": [
+    {
+     "text": "CB HOLDS · SIX STEPS UP",
+     "at": 24,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 904,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Against a false nine, the centre-back never decides alone. Talk. Hand him over.",
+   "from": 1062,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1229,
+   "seg": "S9"
+  }
+ ]
+}

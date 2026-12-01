@@ -1,0 +1,507 @@
+{
+ "id": "v44",
+ "title": "Man-Oriented Press vs Zonal Press",
+ "cover": "PRESS THE *MAN* OR THE *SPACE*?",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 2.177,
+   "en": "Press the man, or press the space?",
+   "ar": "تضغط على اللاعب أم على المساحة؟"
+  },
+  {
+   "id": "S2",
+   "start": 3.841,
+   "end": 8.236,
+   "en": "A man-oriented press: every presser picks a player. Everyone is tight.",
+   "ar": "الضغط الفردي: كل ضاغط يختار لاعبًا، والجميع ملتصق برقيبه."
+  },
+  {
+   "id": "S3",
+   "start": 9.901,
+   "end": 13.613,
+   "en": "It's aggressive, but one beaten duel opens the whole pitch.",
+   "ar": "إنه ضغط شرس، لكن صراعًا واحدًا خاسرًا يفتح الملعب كله."
+  },
+  {
+   "id": "S4",
+   "start": 15.277,
+   "end": 21.442,
+   "en": "A zonal press: block lanes with your body, guard spaces, and force the ball where you want it.",
+   "ar": "الضغط بالمنطقة: أغلق الممرات بجسمك، احرس المساحات، ووجّه الكرة إلى حيث تريد."
+  },
+  {
+   "id": "S5",
+   "start": 23.107,
+   "end": 28.312,
+   "en": "In numbers: man-oriented wins the ball higher, but concedes more when it's beaten.",
+   "ar": "بالأرقام: الضغط الفردي يستعيد الكرة أعلى، لكنه يستقبل أكثر عندما يُتجاوَز."
+  },
+  {
+   "id": "S6",
+   "start": 29.977,
+   "end": 34.756,
+   "en": "If your players win their duels, go man-oriented. If not, press zonally.",
+   "ar": "إذا كان لاعبوك يكسبون صراعاتهم فاضغط فرديًا، وإلا فاضغط بالمنطقة."
+  },
+  {
+   "id": "S7",
+   "start": 36.42,
+   "end": 41.327,
+   "en": "Rewind the beaten duel. One turn, and four of your players are out of the game.",
+   "ar": "أعد الصراع الخاسر: استدارة واحدة، وأربعة من لاعبيك خارج اللعب."
+  },
+  {
+   "id": "S8",
+   "start": 42.991,
+   "end": 47.621,
+   "en": "Choose the press your players can execute, not the one you saw on TV.",
+   "ar": "اختر الضغط الذي يستطيع لاعبوك تنفيذه، لا الذي رأيته على التلفاز."
+  },
+  {
+   "id": "S9",
+   "start": 49.285,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "PRESS THE *MAN* OR THE *SPACE*?",
+   "kicker": "PRESSING SYSTEMS",
+   "size": 110,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "*MAN*-ORIENTED",
+   "view": [
+    40,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "down",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "moves": {
+    "b10": [
+     [
+      0,
+      46,
+      61.2
+     ],
+     [
+      12,
+      45,
+      65
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      22,
+      61.2
+     ],
+     [
+      12,
+      23,
+      65
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      34,
+      48.6
+     ],
+     [
+      12,
+      34,
+      70
+     ]
+    ],
+    "o8": [
+     [
+      155,
+      46,
+      63
+     ],
+     [
+      185,
+      50,
+      52
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o5"
+    ],
+    [
+     155,
+     "o5"
+    ],
+    [
+     165,
+     "o8"
+    ],
+    [
+     205,
+     "o8"
+    ]
+   ],
+   "ramp": [
+    [
+     155,
+     155
+    ],
+    [
+     165,
+     165
+    ],
+    [
+     205,
+     177
+    ],
+    [
+     225,
+     197
+    ]
+   ],
+   "lanes": [
+    {
+     "a": "b10",
+     "b": "o8",
+     "at": 12,
+     "color": "#22D3EE",
+     "until": 165
+    },
+    {
+     "a": "b8",
+     "b": "o10",
+     "at": 16,
+     "color": "#22D3EE",
+     "until": 165
+    },
+    {
+     "a": "b6",
+     "b": "o6",
+     "at": 20,
+     "color": "#22D3EE",
+     "until": 165
+    }
+   ],
+   "zones": [
+    {
+     "x": 30,
+     "y": 40,
+     "w": 30,
+     "h": 18,
+     "at": 191,
+     "label": "OPEN",
+     "until": 817
+    }
+   ],
+   "shake": [
+    175
+   ],
+   "pens": [
+    {
+     "id": "o8",
+     "at": 171,
+     "color": "#FF4D4F"
+    },
+    {
+     "id": "o8",
+     "at": 841,
+     "color": "#F5C518"
+    }
+   ],
+   "chips": [
+    {
+     "text": "1 PRESSER = 1 PLAYER",
+     "at": 20,
+     "until": 155
+    },
+    {
+     "text": "ONE DUEL LOST",
+     "at": 177,
+     "color": "#FF4D4F",
+     "until": 817
+    }
+   ],
+   "from": 93,
+   "seg": "S2"
+  },
+  {
+   "type": "board",
+   "header": "*ZONAL*",
+   "view": [
+    40,
+    105
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "dir": "down",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      28,
+      80
+     ],
+     [
+      16,
+      30,
+      84
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      40,
+      80
+     ],
+     [
+      16,
+      40,
+      84
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o5"
+    ],
+    [
+     70,
+     "o5"
+    ]
+   ],
+   "shadows": [
+    {
+     "from": "b9",
+     "to": "o6",
+     "at": 18
+    },
+    {
+     "from": "b10",
+     "to": "o8",
+     "at": 22
+    }
+   ],
+   "lanes": [
+    {
+     "a": "o5",
+     "b": "o6",
+     "at": 26,
+     "blocked": true
+    },
+    {
+     "a": "o5",
+     "b": "o8",
+     "at": 30,
+     "blocked": true
+    }
+   ],
+   "chips": [
+    {
+     "text": "BLOCK LANES · FORCE WIDE",
+     "at": 30,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 379,
+   "seg": "S4"
+  },
+  {
+   "type": "stats",
+   "header": "MAN vs ZONAL PRESS",
+   "legend": [
+    "Man-oriented",
+    "Zonal"
+   ],
+   "bars": [
+    {
+     "label": "High regains / game",
+     "a": 10.2,
+     "b": 7.4,
+     "max": 12,
+     "dp": 1
+    },
+    {
+     "label": "Shots conceded after press beaten",
+     "a": 2.9,
+     "b": 1.6,
+     "max": 4,
+     "dp": 1
+    }
+   ],
+   "from": 575,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "WIN DUELS? *GO MAN.*",
+   "size": 128,
+   "sub": "Lose duels? Go zonal.",
+   "from": 746,
+   "seg": "S6"
+  },
+  {
+   "type": "board",
+   "header": "REWIND: *ONE DUEL*",
+   "view": [
+    40,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "down",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "moves": {
+    "b10": [
+     [
+      0,
+      45,
+      65
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      23,
+      65
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      34,
+      70
+     ]
+    ],
+    "o8": [
+     [
+      20,
+      46,
+      63
+     ],
+     [
+      50,
+      50,
+      52
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o5"
+    ],
+    [
+     20,
+     "o5"
+    ],
+    [
+     30,
+     "o8"
+    ],
+    [
+     70,
+     "o8"
+    ]
+   ],
+   "ramp": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     70,
+     42
+    ],
+    [
+     90,
+     62
+    ]
+   ],
+   "lanes": [],
+   "rewind": {
+    "at": 0,
+    "until": 20,
+    "to": 0
+   },
+   "zones": [
+    {
+     "x": 30,
+     "y": 40,
+     "w": 30,
+     "h": 18,
+     "at": 56,
+     "label": "4 PLAYERS OUT"
+    }
+   ],
+   "shake": [
+    44
+   ],
+   "pens": [
+    {
+     "id": "o8",
+     "at": 34,
+     "color": "#FF4D4F"
+    }
+   ],
+   "chips": [
+    {
+     "text": "ONE TURN",
+     "at": 40,
+     "color": "#FF4D4F"
+    }
+   ],
+   "from": 907,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Choose the press your players can execute, not the one you saw on TV.",
+   "from": 1072,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1229,
+   "seg": "S9"
+  }
+ ]
+}

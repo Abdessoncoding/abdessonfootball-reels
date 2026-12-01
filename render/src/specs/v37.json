@@ -1,0 +1,452 @@
+{
+ "id": "v37",
+ "title": "Second Balls: Win What Happens Next",
+ "cover": "WIN THE *SECOND BALL*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 2.454,
+   "en": "The second ball decides the long ball.",
+   "ar": "الكرة الثانية هي التي تحسم الكرة الطويلة."
+  },
+  {
+   "id": "S2",
+   "start": 4.154,
+   "end": 9.146,
+   "en": "A long ball, two players jump. But the real battle is where it drops next.",
+   "ar": "كرة طويلة ولاعبان يقفزان. لكن المعركة الحقيقية هي أين ستسقط بعد ذلك."
+  },
+  {
+   "id": "S3",
+   "start": 10.846,
+   "end": 16.201,
+   "en": "Analysts map where second balls land. Most drop within a few metres of the header.",
+   "ar": "المحلّلون يرسمون أماكن سقوط الكرات الثانية، ومعظمها يسقط على بعد أمتار قليلة من الرأسية."
+  },
+  {
+   "id": "S4",
+   "start": 17.901,
+   "end": 23.618,
+   "en": "So surround the duel: one player jumps, three form a triangle around the landing zone.",
+   "ar": "لذلك أحِط بالصراع: لاعب يقفز، وثلاثة يشكّلون مثلثًا حول منطقة السقوط."
+  },
+  {
+   "id": "S5",
+   "start": 25.318,
+   "end": 29.713,
+   "en": "Rewind and watch the eight. He moves before the header, not after it.",
+   "ar": "أعد اللقطة وراقب لاعب الوسط: يتحرك قبل الرأسية، لا بعدها."
+  },
+  {
+   "id": "S6",
+   "start": 31.413,
+   "end": 35.509,
+   "en": "With the triangle, second balls won jump by almost a third.",
+   "ar": "مع المثلث، ترتفع الكرات الثانية المستعادة بنحو الثلث."
+  },
+  {
+   "id": "S7",
+   "start": 37.209,
+   "end": 38.702,
+   "en": "Move before the header.",
+   "ar": "تحرّك قبل الرأسية."
+  },
+  {
+   "id": "S8",
+   "start": 40.402,
+   "end": 45.095,
+   "en": "Monday drill: long-ball games where winning the second ball scores a point.",
+   "ar": "تمرين يوم الاثنين: ألعاب بكرات طويلة، وكسب الكرة الثانية يمنحك نقطة."
+  },
+  {
+   "id": "S9",
+   "start": 46.795,
+   "end": 52.235,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football.",
+   "ar": "تريد تطبيق هذا مع فريقك؟ احجز جلسة تدريب عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "THE *SECOND* BALL DECIDES IT.",
+   "kicker": "DUELS",
+   "size": 118,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "WHERE DOES IT *DROP*?",
+   "view": [
+    20,
+    80
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "up"
+   },
+   "moves": {
+    "b6": [
+     [
+      0,
+      42,
+      38
+     ],
+     [
+      26,
+      38,
+      45
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      40,
+      49
+     ],
+     [
+      26,
+      38,
+      47
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     34,
+     101
+    ],
+    [
+     6,
+     34,
+     100
+    ],
+    [
+     40,
+     38,
+     46
+    ],
+    [
+     56,
+     30,
+     40
+    ],
+    [
+     70,
+     30,
+     40
+    ]
+   ],
+   "ramp": [
+    [
+     0,
+     0
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     70,
+     40
+    ],
+    [
+     90,
+     60
+    ]
+   ],
+   "pens": [
+    {
+     "pos": [
+      30,
+      40
+     ],
+     "at": 60,
+     "r": 5
+    }
+   ],
+   "zones": [
+    {
+     "x": 24,
+     "y": 34,
+     "w": 14,
+     "h": 12,
+     "at": 64,
+     "color": "#F5C518",
+     "fill": 0.2,
+     "label": "2ND BALL"
+    }
+   ],
+   "shake": [
+    56
+   ],
+   "from": 101,
+   "seg": "S2"
+  },
+  {
+   "type": "heatmap",
+   "header": "WHERE SECOND BALLS *LAND*",
+   "maps": [
+    {
+     "label": "AROUND THE HEADER",
+     "dir": true,
+     "color": "#F5C518",
+     "blobs": [
+      [
+       34,
+       46,
+       10,
+       9
+      ],
+      [
+       28,
+       50,
+       6,
+       6
+      ],
+      [
+       40,
+       42,
+       6,
+       6
+      ],
+      [
+       34,
+       38,
+       5,
+       5,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "from": 268,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *TRIANGLE*",
+   "view": [
+    20,
+    80
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "up"
+   },
+   "moves": {
+    "b6": [
+     [
+      0,
+      42,
+      38
+     ],
+     [
+      26,
+      38,
+      45
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      40,
+      49
+     ],
+     [
+      26,
+      38,
+      47
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      26,
+      38
+     ],
+     [
+      10,
+      26,
+      38
+     ],
+     [
+      36,
+      30,
+      40
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      8,
+      42
+     ],
+     [
+      10,
+      8,
+      42
+     ],
+     [
+      40,
+      24,
+      46
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      60,
+      42
+     ],
+     [
+      10,
+      60,
+      42
+     ],
+     [
+      40,
+      44,
+      41
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     34,
+     101
+    ],
+    [
+     6,
+     34,
+     100
+    ],
+    [
+     40,
+     38,
+     46
+    ],
+    [
+     52,
+     30.5,
+     41
+    ],
+    [
+     54,
+     "b8"
+    ],
+    [
+     70,
+     "b8"
+    ],
+    [
+     84,
+     44,
+     60
+    ]
+   ],
+   "lanes": [
+    {
+     "a": "b8",
+     "b": "b7",
+     "at": 42,
+     "color": "#22D3EE"
+    },
+    {
+     "a": "b7",
+     "b": "b11",
+     "at": 44,
+     "color": "#22D3EE"
+    },
+    {
+     "a": "b11",
+     "b": "b8",
+     "at": 46,
+     "color": "#22D3EE"
+    }
+   ],
+   "rewind": {
+    "at": 188,
+    "until": 208,
+    "to": 0
+   },
+   "pens": [
+    {
+     "id": "b8",
+     "at": 210
+    }
+   ],
+   "chips": [
+    {
+     "text": "WON ✓ → FORWARD",
+     "at": 56,
+     "color": "#22D3EE",
+     "until": 188
+    },
+    {
+     "text": "MOVES BEFORE THE HEADER",
+     "at": 218,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 445,
+   "seg": "S4"
+  },
+  {
+   "type": "stats",
+   "header": "SECOND BALLS WON",
+   "bars": [
+    {
+     "label": "No triangle",
+     "a": 44,
+     "max": 100,
+     "unit": "%",
+     "color": "#FF4D4F"
+    },
+    {
+     "label": "Triangle",
+     "a": 61,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 782,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "MOVE *BEFORE* THE HEADER.",
+   "size": 124,
+   "from": 927,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Long-ball games where winning the second ball scores a point.",
+   "from": 1007,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1167,
+   "seg": "S9"
+  }
+ ]
+}

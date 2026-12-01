@@ -1,0 +1,444 @@
+{
+ "id": "v46",
+ "title": "Protecting a Lead: The Last 15 Minutes",
+ "cover": "1–0 UP. *15* MINUTES LEFT.",
+ "theme": "v3",
+ "hud": {
+  "home": "BLUE",
+  "away": "ORG",
+  "events": [
+   [
+    126,
+    "75",
+    "1-0"
+   ],
+   [
+    282,
+    "78",
+    "1-0"
+   ],
+   [
+    446,
+    "83",
+    "1-0"
+   ],
+   [
+    646,
+    "88",
+    "1-0"
+   ],
+   [
+    800,
+    "90",
+    "1-0"
+   ],
+   [
+    969,
+    "90+4",
+    "1-0",
+    true
+   ]
+  ]
+ },
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.35,
+   "en": "One-nil up. Fifteen minutes left. What changes?",
+   "ar": "متقدّمون بهدف، وبقيت خمس عشرة دقيقة. ما الذي يتغيّر؟"
+  },
+  {
+   "id": "S2",
+   "start": 5.05,
+   "end": 9.573,
+   "en": "Seventy-five minutes. Orange push everyone forward. They need a goal.",
+   "ar": "الدقيقة الخامسة والسبعون: البرتقالي يدفع بالجميع للأمام. يحتاجون هدفًا."
+  },
+  {
+   "id": "S3",
+   "start": 11.273,
+   "end": 16.158,
+   "en": "First, the shape. The six drops in, and the back four becomes a back five.",
+   "ar": "أولًا، الشكل: لاعب الارتكاز يتراجع، فيتحول الخط الرباعي إلى خماسي."
+  },
+  {
+   "id": "S4",
+   "start": 17.858,
+   "end": 24.151,
+   "en": "Second, the height. Drop the block ten metres. Less space behind, more bodies in front of goal.",
+   "ar": "ثانيًا، الارتفاع: أنزل الكتلة عشرة أمتار. مساحة أقل خلفك، ولاعبون أكثر أمام المرمى."
+  },
+  {
+   "id": "S5",
+   "start": 25.851,
+   "end": 30.289,
+   "en": "Third, the ball. When you win it, keep it in their half, near the corner flag.",
+   "ar": "ثالثًا، الكرة: عندما تستعيدها، أبقِها في نصفهم قرب راية الركنية."
+  },
+  {
+   "id": "S6",
+   "start": 31.989,
+   "end": 37.066,
+   "en": "Teams that change shape and height concede half as often in the last fifteen minutes.",
+   "ar": "الفرق التي تغيّر الشكل والارتفاع تستقبل أهدافًا أقل بمقدار النصف في الدقائق الخمس عشرة الأخيرة."
+  },
+  {
+   "id": "S7",
+   "start": 38.766,
+   "end": 41.753,
+   "en": "And the clock runs out. Full time. One-nil.",
+   "ar": "وينتهي الوقت. صافرة النهاية، والنتيجة هدف دون رد."
+  },
+  {
+   "id": "S8",
+   "start": 43.453,
+   "end": 47.485,
+   "en": "Have your protect-the-lead plan ready before the game, and rehearse it.",
+   "ar": "جهّز خطة حماية التقدّم قبل المباراة، وتدرّب عليها."
+  },
+  {
+   "id": "S9",
+   "start": 49.185,
+   "end": 54.625,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football.",
+   "ar": "تريد تطبيق هذا مع فريقك؟ احجز جلسة تدريب عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "1–0 UP. *15* MINUTES LEFT.",
+   "kicker": "GAME MANAGEMENT",
+   "size": 128,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "THE *LAST 15*",
+   "view": [
+    26,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "dir": "down",
+    "block": "high"
+   },
+   "moves": {
+    "b6": [
+     [
+      159,
+      34,
+      72
+     ],
+     [
+      183,
+      34,
+      87
+     ]
+    ],
+    "b2": [
+     [
+      159,
+      61,
+      80
+     ],
+     [
+      183,
+      62,
+      82
+     ]
+    ],
+    "b3": [
+     [
+      159,
+      7,
+      80
+     ],
+     [
+      183,
+      6,
+      82
+     ]
+    ],
+    "b4": [
+     [
+      159,
+      24,
+      85
+     ],
+     [
+      183,
+      21,
+      86
+     ]
+    ],
+    "b5": [
+     [
+      159,
+      44,
+      85
+     ],
+     [
+      183,
+      47,
+      86
+     ]
+    ],
+    "b8": [
+     [
+      165,
+      46,
+      63
+     ],
+     [
+      189,
+      44,
+      72
+     ]
+    ],
+    "b10": [
+     [
+      165,
+      22,
+      63
+     ],
+     [
+      189,
+      24,
+      72
+     ]
+    ],
+    "b7": [
+     [
+      165,
+      60,
+      47
+     ],
+     [
+      189,
+      56,
+      70
+     ]
+    ],
+    "b11": [
+     [
+      165,
+      8,
+      47
+     ],
+     [
+      189,
+      12,
+      70
+     ]
+    ],
+    "b9": [
+     [
+      323,
+      34,
+      43
+     ],
+     [
+      353,
+      34,
+      56
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o6"
+    ],
+    [
+     80,
+     "o6"
+    ]
+   ],
+   "lines": [
+    {
+     "y": 86,
+     "at": 187,
+     "label": "BACK FIVE",
+     "color": "#F5C518"
+    },
+    {
+     "y": 72,
+     "at": 329,
+     "label": "BLOCK DROPS 10 m",
+     "color": "#22D3EE"
+    }
+   ],
+   "tilt": [
+    [
+     179,
+     0
+    ],
+    [
+     203,
+     24
+    ],
+    [
+     363,
+     24
+    ],
+    [
+     383,
+     0
+    ]
+   ],
+   "chips": [
+    {
+     "text": "ORANGE ALL FORWARD",
+     "at": 10,
+     "color": "#FF4D4F",
+     "until": 159
+    },
+    {
+     "text": "5-4-1",
+     "at": 189,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 123,
+   "seg": "S2"
+  },
+  {
+   "type": "board",
+   "header": "KEEP IT IN *THE CORNER*",
+   "view": [
+    0,
+    40
+   ],
+   "maxH": 700,
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down",
+    "block": "low"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      56,
+      20
+     ],
+     [
+      10,
+      56,
+      20
+     ],
+     [
+      40,
+      65.5,
+      2.5
+     ]
+    ],
+    "o3": [
+     [
+      0,
+      61,
+      20
+     ],
+     [
+      40,
+      63.5,
+      4
+     ]
+    ],
+    "o11": [
+     [
+      0,
+      60,
+      32.6
+     ],
+     [
+      40,
+      62,
+      8
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     80,
+     "b7"
+    ]
+   ],
+   "pens": [
+    {
+     "id": "b7",
+     "at": 44
+    }
+   ],
+   "chips": [
+    {
+     "text": "RUN THE CLOCK",
+     "at": 46,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 643,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "GOALS CONCEDED AFTER 75′ (LEADING)",
+   "bars": [
+    {
+     "label": "No change",
+     "a": 0.62,
+     "max": 0.8,
+     "dp": 2,
+     "color": "#FF4D4F"
+    },
+    {
+     "label": "Shape + height change",
+     "a": 0.31,
+     "max": 0.8,
+     "dp": 2,
+     "hl": true
+    }
+   ],
+   "note": "Per game, illustrative.",
+   "from": 797,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "FULL TIME. *1–0.*",
+   "size": 160,
+   "from": 966,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Have your protect-the-lead plan ready before the game. Rehearse it.",
+   "from": 1083,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1227,
+   "seg": "S9"
+  }
+ ]
+}

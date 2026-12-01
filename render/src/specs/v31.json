@@ -1,0 +1,302 @@
+{
+ "id": "v31",
+ "title": "Top 5 Pressing Triggers",
+ "cover": "TOP 5 *PRESSING* TRIGGERS",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 5.355,
+   "en": "Five moments when your team must press. Number one is the one most teams miss.",
+   "ar": "خمس لحظات يجب أن يضغط فيها فريقك. والأولى هي التي تفوت معظم الفرق."
+  },
+  {
+   "id": "S2",
+   "start": 6.252,
+   "end": 11.543,
+   "en": "Number five: the back pass. While the ball travels backwards, the whole team steps up.",
+   "ar": "الخامسة: التمريرة الخلفية. بينما تعود الكرة للخلف، يتقدّم الفريق كله."
+  },
+  {
+   "id": "S3",
+   "start": 12.439,
+   "end": 17.431,
+   "en": "Number four: a poor first touch. The ball is away from his feet. Jump now.",
+   "ar": "الرابعة: لمسة أولى سيئة. الكرة ابتعدت عن قدمه. اقفز الآن."
+  },
+  {
+   "id": "S4",
+   "start": 18.328,
+   "end": 22.978,
+   "en": "Number three: a receiver facing his own goal. He can't see you coming.",
+   "ar": "الثالثة: مستلم يواجه مرماه. لا يراك قادمًا."
+  },
+  {
+   "id": "S5",
+   "start": 23.875,
+   "end": 29.55,
+   "en": "Number two: a pass toward the touchline. The sideline becomes your extra defender.",
+   "ar": "الثانية: تمريرة نحو خط التماس. خط التماس يصبح مدافعك الإضافي."
+  },
+  {
+   "id": "S6",
+   "start": 30.446,
+   "end": 35.737,
+   "en": "And number one: the slow, looped pass. While the ball is in the air, everyone moves.",
+   "ar": "والأولى: التمريرة البطيئة المرفوعة. بينما الكرة في الهواء، يتحرك الجميع."
+  },
+  {
+   "id": "S7",
+   "start": 36.634,
+   "end": 43.268,
+   "en": "Watch it in slow motion. Ball in the air, and the winger, the eight and the full-back arrive as it lands.",
+   "ar": "شاهدها بالتصوير البطيء: الكرة في الهواء، والجناح ولاعب الوسط والظهير يصلون لحظة هبوطها."
+  },
+  {
+   "id": "S8",
+   "start": 44.165,
+   "end": 49.263,
+   "en": "Name the five triggers in training, and shout them out. The press starts with a word.",
+   "ar": "سمِّ الإشارات الخمس في التدريب واصرخ بها. الضغط يبدأ بكلمة."
+  },
+  {
+   "id": "S9",
+   "start": 50.16,
+   "end": 55.6,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football.",
+   "ar": "تريد تطبيق هذا مع فريقك؟ احجز جلسة تدريب عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "5 MOMENTS TO *PRESS*",
+   "kicker": "COUNTDOWN",
+   "size": 130,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "rank",
+   "rank": 5,
+   "big": "THE *BACK* PASS",
+   "from": 153,
+   "seg": "S2"
+  },
+  {
+   "type": "rank",
+   "rank": 4,
+   "big": "A POOR *FIRST TOUCH*",
+   "from": 308,
+   "seg": "S3"
+  },
+  {
+   "type": "rank",
+   "rank": 3,
+   "big": "FACING HIS *OWN GOAL*",
+   "from": 455,
+   "seg": "S4"
+  },
+  {
+   "type": "rank",
+   "rank": 2,
+   "big": "PASS TO THE *TOUCHLINE*",
+   "from": 594,
+   "seg": "S5"
+  },
+  {
+   "type": "rank",
+   "rank": 1,
+   "big": "THE *LOOPED* PASS",
+   "from": 758,
+   "seg": "S6"
+  },
+  {
+   "type": "board",
+   "header": "#1 IN *SLOW MOTION*",
+   "view": [
+    44,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "down"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "up"
+   },
+   "moves": {
+    "b11": [
+     [
+      0,
+      50,
+      78
+     ],
+     [
+      12,
+      50,
+      78
+     ],
+     [
+      40,
+      59,
+      79
+     ]
+    ],
+    "b10": [
+     [
+      12,
+      46,
+      61.2
+     ],
+     [
+      42,
+      57,
+      67
+     ]
+    ],
+    "b3": [
+     [
+      12,
+      61,
+      37.4
+     ],
+     [
+      42,
+      62,
+      55
+     ]
+    ],
+    "b9": [
+     [
+      12,
+      34,
+      89.2
+     ],
+     [
+      40,
+      44,
+      88
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o4"
+    ],
+    [
+     10,
+     "o4"
+    ],
+    [
+     40,
+     61,
+     81.5
+    ],
+    [
+     42,
+     "o2"
+    ],
+    [
+     70,
+     "o2"
+    ]
+   ],
+   "ramp": [
+    [
+     0,
+     0
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     70,
+     32
+    ],
+    [
+     90,
+     52
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      24,
+      86
+     ],
+     "to": [
+      61,
+      81.5
+     ],
+     "at": 10,
+     "ctrl": [
+      42,
+      70
+     ],
+     "color": "#FFFFFF",
+     "frames": 30
+    }
+   ],
+   "pens": [
+    {
+     "id": "b11",
+     "at": 30
+    },
+    {
+     "id": "b10",
+     "at": 40
+    },
+    {
+     "id": "b3",
+     "at": 50
+    }
+   ],
+   "shake": [
+    80
+   ],
+   "bursts": [
+    {
+     "at": 80,
+     "pos": [
+      61,
+      81
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "text": "BALL IN THE AIR = GO",
+     "at": 16,
+     "color": "#F5C518"
+    },
+    {
+     "text": "TRAPPED ✓",
+     "at": 82,
+     "color": "#22D3EE"
+    }
+   ],
+   "from": 913,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Name the five triggers in training and shout them. The press starts with a word.",
+   "from": 1101,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1251,
+   "seg": "S9"
+  }
+ ]
+}

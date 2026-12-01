@@ -1,0 +1,51 @@
+name: render
+on:
+  push:
+    paths: ['render/queue.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      batches: ${{ steps.b.outputs.batches }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: render/queue.txt }
+      - id: b
+        run: |
+          python3 - <<'P' >> $GITHUB_OUTPUT
+          import json
+          ids=[l.strip() for l in open('render/queue.txt') if l.strip() and not l.startswith('#')]
+          b=[' '.join(ids[i:i+3]) for i in range(0,len(ids),3)]
+          print('batches='+json.dumps(b))
+          P
+      - env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh release view s5 -R ${{ github.repository }} >/dev/null 2>&1 || gh release create s5 -R ${{ github.repository }} -t "AOF series 5" -n "Rendered reels"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        ids: ${{ fromJson(needs.plan.outputs.batches) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm, cache-dependency-path: render/package-lock.json }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core >/dev/null
+      - working-directory: render
+        run: npm ci --no-audit --no-fund
+      - working-directory: render
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          mkdir -p out
+          for id in ${{ matrix.ids }}; do
+            npx remotion render src/index.ts S5-$id out/raw_$id.mp4 --codec=h264 --crf=20 --log=error
+            ffmpeg -loglevel error -y -i out/raw_$id.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11" -c:a aac -b:a 192k -movflags +faststart out/AOF_$id.mp4
+            npx remotion still src/index.ts CC5-$id out/AOF_${id}_cover.png --log=error
+            ffmpeg -loglevel error -y -i out/AOF_${id}_cover.png -q:v 3 out/AOF_${id}_cover.jpg
+            gh release upload s5 out/AOF_$id.mp4 out/AOF_${id}_cover.jpg --clobber -R ${{ github.repository }}
+          done

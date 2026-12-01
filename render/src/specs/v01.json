@@ -1,0 +1,500 @@
+{
+ "id": "v01",
+ "title": "Scout Any Opponent in 60 Seconds",
+ "cover": "SCOUT ANY *OPPONENT* IN 60s",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.99,
+   "en": "Before you play them, you should already know how they'll try to beat you.",
+   "ar": "قبل أن تواجههم، يجب أن تعرف مسبقًا كيف سيحاولون هزيمتك."
+  },
+  {
+   "id": "S2",
+   "start": 5.031,
+   "end": 8.679,
+   "en": "Here's how an analyst scouts an opponent. Four questions.",
+   "ar": "هكذا يدرس المحلّل الخصم: أربعة أسئلة."
+  },
+  {
+   "id": "S3",
+   "start": 9.719,
+   "end": 14.754,
+   "en": "One: how do they build? Their six drops between the centre-backs. Three at the back.",
+   "ar": "أولًا: كيف يبنون اللعب؟ لاعب الارتكاز ينزل بين قلبَي الدفاع، فيصبحون ثلاثة في الخلف."
+  },
+  {
+   "id": "S4",
+   "start": 15.794,
+   "end": 19.784,
+   "en": "The full-backs push high. Look at the space they leave behind them.",
+   "ar": "الظهيران يتقدّمان عاليًا. انظر إلى المساحة التي يتركانها خلفهما."
+  },
+  {
+   "id": "S5",
+   "start": 20.824,
+   "end": 28.184,
+   "en": "Two: how hard do they press? Their PPDA is eight. League average is eleven. Lower means more aggressive.",
+   "ar": "ثانيًا: ما شدّة ضغطهم؟ مؤشر PPDA لديهم ثمانية، ومتوسط الدوري أحد عشر. كلما انخفض كان الضغط أشرس."
+  },
+  {
+   "id": "S6",
+   "start": 29.225,
+   "end": 34.473,
+   "en": "Three: where do they lose the ball? Seventy percent of their turnovers come down their left.",
+   "ar": "ثالثًا: أين يفقدون الكرة؟ سبعون بالمئة من كراتهم المقطوعة تأتي من جهتهم اليسرى."
+  },
+  {
+   "id": "S7",
+   "start": 35.514,
+   "end": 41.465,
+   "en": "Four: who's the danger man? Their number ten receives between the lines twelve times a game.",
+   "ar": "رابعًا: من هو اللاعب الأخطر؟ رقم عشرة يستلم بين الخطوط اثنتي عشرة مرة في المباراة."
+  },
+  {
+   "id": "S8",
+   "start": 42.506,
+   "end": 48.245,
+   "en": "So the plan writes itself. Press their left, screen the ten, attack behind the full-backs.",
+   "ar": "إذن الخطة واضحة: اضغط على جهتهم اليسرى، اقطع الطريق على رقم عشرة، وهاجم خلف الظهيرين."
+  },
+  {
+   "id": "S9",
+   "start": 49.285,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "OPPONENT SCOUTING",
+   "big": "KNOW THEM *BEFORE* KICK-OFF",
+   "size": 112,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "title",
+   "big": "4 QUESTIONS",
+   "size": 110,
+   "listTop": 790,
+   "list": [
+    "How do they build?",
+    "How do they press?",
+    "Where do they lose it?",
+    "Who's the danger man?"
+   ],
+   "from": 123,
+   "seg": "S2"
+  },
+  {
+   "type": "board",
+   "header": "Q1 · HOW DO THEY *BUILD*?",
+   "view": [
+    38,
+    105
+   ],
+   "orange": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "blue": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "o6": [
+     [
+      8,
+      34,
+      72
+     ],
+     [
+      34,
+      34,
+      87
+     ]
+    ],
+    "o5": [
+     [
+      8,
+      44,
+      85
+     ],
+     [
+      34,
+      52,
+      84
+     ]
+    ],
+    "o4": [
+     [
+      8,
+      24,
+      85
+     ],
+     [
+      34,
+      16,
+      84
+     ]
+    ],
+    "o2": [
+     [
+      157,
+      61,
+      80
+     ],
+     [
+      185,
+      64,
+      58
+     ]
+    ],
+    "o3": [
+     [
+      157,
+      7,
+      80
+     ],
+     [
+      185,
+      4,
+      58
+     ]
+    ],
+    "o7": [
+     [
+      157,
+      60,
+      47
+     ],
+     [
+      185,
+      50,
+      46
+     ]
+    ],
+    "o11": [
+     [
+      157,
+      8,
+      47
+     ],
+     [
+      185,
+      18,
+      46
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o1"
+    ],
+    [
+     14,
+     "o1"
+    ],
+    [
+     30,
+     "o6"
+    ],
+    [
+     60,
+     "o6"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      72
+     ],
+     "to": [
+      34,
+      85.5
+     ],
+     "at": 8,
+     "dashed": true
+    },
+    {
+     "from": [
+      61,
+      80
+     ],
+     "to": [
+      63.5,
+      60
+     ],
+     "at": 157,
+     "dashed": true
+    },
+    {
+     "from": [
+      7,
+      80
+     ],
+     "to": [
+      4.5,
+      60
+     ],
+     "at": 157,
+     "dashed": true
+    }
+   ],
+   "rings": [
+    {
+     "id": "o6",
+     "at": 8
+    }
+   ],
+   "zones": [
+    {
+     "x": 8,
+     "y": 81,
+     "w": 52,
+     "h": 8,
+     "at": 36,
+     "color": "#22D3EE",
+     "fill": 0.15,
+     "label": "3 AT THE BACK",
+     "until": 155
+    },
+    {
+     "x": 0,
+     "y": 64,
+     "w": 13,
+     "h": 22,
+     "at": 185,
+     "label": "SPACE"
+    },
+    {
+     "x": 55,
+     "y": 64,
+     "w": 13,
+     "h": 22,
+     "at": 185,
+     "label": "SPACE"
+    }
+   ],
+   "chips": [
+    {
+     "text": "SIX DROPS → 3 AT THE BACK",
+     "at": 20,
+     "until": 155
+    },
+    {
+     "text": "FULL-BACKS HIGH → SPACE BEHIND",
+     "at": 183,
+     "color": "#FF4D4F"
+    }
+   ],
+   "from": 240,
+   "seg": "S3"
+  },
+  {
+   "type": "stats",
+   "header": "Q2 · PRESS INTENSITY (PPDA)",
+   "bars": [
+    {
+     "label": "League average",
+     "a": 11.2,
+     "max": 14,
+     "dp": 1,
+     "color": "#7D8DB0"
+    },
+    {
+     "label": "This opponent",
+     "a": 8.1,
+     "max": 14,
+     "dp": 1,
+     "hl": true
+    }
+   ],
+   "note": "PPDA = opponent passes ÷ defensive actions, in the opponent's own 60% of the pitch. Lower = more aggressive press.",
+   "from": 518,
+   "seg": "S5"
+  },
+  {
+   "type": "heatmap",
+   "header": "Q3 · WHERE DO THEY *LOSE* THE BALL?",
+   "maps": [
+    {
+     "label": "TURNOVERS · 70% ON THEIR LEFT",
+     "dir": true,
+     "color": "#F5C518",
+     "blobs": [
+      [
+       11,
+       58,
+       10,
+       15
+      ],
+      [
+       17,
+       72,
+       8,
+       9
+      ],
+      [
+       8,
+       44,
+       7,
+       9
+      ],
+      [
+       50,
+       56,
+       6,
+       7,
+       0.45
+      ],
+      [
+       34,
+       66,
+       6,
+       6,
+       0.4
+      ]
+     ]
+    }
+   ],
+   "from": 728,
+   "seg": "S6"
+  },
+  {
+   "type": "board",
+   "header": "Q4 · WHO'S THE *DANGER MAN*?",
+   "view": [
+    8,
+    82
+   ],
+   "orange": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "blue": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "o10": [
+     [
+      6,
+      22,
+      63
+     ],
+     [
+      34,
+      30,
+      31
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o6"
+    ],
+    [
+     30,
+     "o6"
+    ],
+    [
+     44,
+     "o10"
+    ],
+    [
+     80,
+     "o10"
+    ]
+   ],
+   "lines": [
+    {
+     "y": 39,
+     "at": 4,
+     "color": "#B9C8E6",
+     "label": "MIDFIELD LINE"
+    },
+    {
+     "y": 22,
+     "at": 4,
+     "color": "#B9C8E6",
+     "label": "BACK LINE"
+    }
+   ],
+   "zones": [
+    {
+     "x": 8,
+     "y": 24,
+     "w": 52,
+     "h": 13,
+     "at": 12,
+     "color": "#F5C518",
+     "fill": 0.14,
+     "label": "BETWEEN THE LINES"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      22,
+      63
+     ],
+     "to": [
+      29.5,
+      32
+     ],
+     "at": 6,
+     "dashed": true
+    },
+    {
+     "from": "o6",
+     "to": [
+      30,
+      31
+     ],
+     "at": 30
+    }
+   ],
+   "rings": [
+    {
+     "id": "o10",
+     "at": 6
+    }
+   ],
+   "chips": [
+    {
+     "text": "RECEIVES BETWEEN LINES · 12 / GAME",
+     "at": 46,
+     "color": "#F5C518"
+    }
+   ],
+   "dataTag": true,
+   "from": 885,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Press their left. Screen the ten. Attack behind the full-backs.",
+   "from": 1060,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1229,
+   "seg": "S9"
+  }
+ ]
+}

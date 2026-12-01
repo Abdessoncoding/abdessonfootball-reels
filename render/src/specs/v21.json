@@ -1,0 +1,379 @@
+{
+ "id": "v21",
+ "title": "Scanning: Look Before You Receive",
+ "cover": "THE BEST *LOOK* FIRST",
+ "theme": "v2",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 2.667,
+   "en": "The best players look before they touch the ball.",
+   "ar": "أفضل اللاعبين ينظرون قبل أن يلمسوا الكرة."
+  },
+  {
+   "id": "S2",
+   "start": 4.367,
+   "end": 8.549,
+   "en": "It's called scanning: quick looks over the shoulder before the ball arrives.",
+   "ar": "يسمّى ذلك المسح البصري: نظرات سريعة فوق الكتف قبل وصول الكرة."
+  },
+  {
+   "id": "S3",
+   "start": 10.249,
+   "end": 15.625,
+   "en": "Research on elite midfielders links more scanning to more successful forward passes.",
+   "ar": "أبحاث على لاعبي الوسط النخبة تربط كثرة المسح البصري بنجاح أكبر في التمرير للأمام."
+  },
+  {
+   "id": "S4",
+   "start": 17.325,
+   "end": 21.826,
+   "en": "Watch. No scan: he receives, turns straight into pressure, and loses it.",
+   "ar": "شاهد: من دون مسح، يستلم ويستدير مباشرة نحو الضغط، فيفقد الكرة."
+  },
+  {
+   "id": "S5",
+   "start": 23.526,
+   "end": 30.459,
+   "en": "Rewind. Two scans: he knows the space is on his right, opens his body, and plays forward first time.",
+   "ar": "أعد اللقطة: مع نظرتين يعرف أن المساحة على يمينه، فيفتح جسده ويمرّر للأمام من لمسة واحدة."
+  },
+  {
+   "id": "S6",
+   "start": 32.159,
+   "end": 36.341,
+   "en": "Count it on video: scans in the ten seconds before each touch.",
+   "ar": "احسبها بالفيديو: عدد النظرات في الثواني العشر قبل كل لمسة."
+  },
+  {
+   "id": "S7",
+   "start": 38.041,
+   "end": 42.691,
+   "en": "Coach it: in rondos, players shout what they saw before the ball arrives.",
+   "ar": "درّبها: في الروندو، يصرخ اللاعبون بما رأوه قبل وصول الكرة."
+  },
+  {
+   "id": "S8",
+   "start": 44.391,
+   "end": 48.295,
+   "en": "Monday rule: no touch without a look. Scan, then receive.",
+   "ar": "قاعدة يوم الاثنين: لا لمسة من دون نظرة. امسح ثم استلم."
+  },
+  {
+   "id": "S9",
+   "start": 49.995,
+   "end": 55.435,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football.",
+   "ar": "تريد تطبيق هذا مع فريقك؟ احجز جلسة تدريب عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "THE BEST PLAYERS *LOOK* BEFORE THEY TOUCH.",
+   "kicker": "PLAYER ANALYSIS",
+   "size": 100,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "SCAN. SCAN. *RECEIVE.*",
+   "size": 124,
+   "sub": "Look over the shoulder before the ball arrives",
+   "from": 106,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "MORE SCANS = MORE *FORWARD* PASSES",
+   "size": 100,
+   "from": 253,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "NO SCAN → *BALL LOST*",
+   "view": [
+    24,
+    80
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "moves": {
+    "b8": [
+     [
+      0,
+      44,
+      52
+     ]
+    ],
+    "o6": [
+     [
+      0,
+      42,
+      38
+     ],
+     [
+      14,
+      42,
+      38
+     ],
+     [
+      34,
+      44,
+      47
+     ]
+    ],
+    "o8": [
+     [
+      0,
+      26,
+      38
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b5"
+    ],
+    [
+     8,
+     "b5"
+    ],
+    [
+     24,
+     "b8"
+    ],
+    [
+     36,
+     "b8"
+    ],
+    [
+     40,
+     44.5,
+     49
+    ],
+    [
+     44,
+     "o6"
+    ],
+    [
+     70,
+     "o6"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      44,
+      85
+     ],
+     "to": [
+      44,
+      53
+     ],
+     "at": 8
+    },
+    {
+     "from": [
+      42,
+      38
+     ],
+     "to": [
+      44,
+      46
+     ],
+     "at": 14,
+     "dashed": true,
+     "color": "#FF4D4F"
+    }
+   ],
+   "bursts": [
+    {
+     "at": 40,
+     "pos": [
+      44,
+      49
+     ],
+     "color": "#FF4D4F"
+    }
+   ],
+   "rewind": {
+    "at": 158,
+    "until": 178,
+    "to": 0
+   },
+   "alt": {
+    "o6": [
+     [
+      0,
+      42,
+      38
+     ],
+     [
+      14,
+      42,
+      38
+     ],
+     [
+      34,
+      44,
+      46
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      30,
+      60,
+      47
+     ],
+     [
+      56,
+      62,
+      30
+     ]
+    ]
+   },
+   "altBall": [
+    [
+     0,
+     "b5"
+    ],
+    [
+     8,
+     "b5"
+    ],
+    [
+     24,
+     "b8"
+    ],
+    [
+     28,
+     "b8"
+    ],
+    [
+     44,
+     60,
+     36
+    ],
+    [
+     56,
+     "b7"
+    ],
+    [
+     80,
+     "b7"
+    ]
+   ],
+   "shadows": [
+    {
+     "from": "b8",
+     "to": [
+      24,
+      50
+     ],
+     "at": 180
+    },
+    {
+     "from": "b8",
+     "to": [
+      62,
+      44
+     ],
+     "at": 190
+    }
+   ],
+   "spot": [
+    {
+     "id": "b8",
+     "at": 178,
+     "r": 9,
+     "until": 218
+    }
+   ],
+   "chips": [
+    {
+     "text": "NO SCAN",
+     "at": 10,
+     "color": "#FF4D4F",
+     "until": 158
+    },
+    {
+     "text": "TURNS INTO PRESSURE ✕",
+     "at": 40,
+     "color": "#FF4D4F",
+     "until": 158
+    },
+    {
+     "text": "SCAN 1 · SCAN 2",
+     "at": 182,
+     "color": "#F5C518"
+    },
+    {
+     "text": "FIRST TIME FORWARD ✓",
+     "at": 208,
+     "color": "#22D3EE"
+    }
+   ],
+   "from": 430,
+   "seg": "S4"
+  },
+  {
+   "type": "stats",
+   "header": "SCANS IN 10 s BEFORE RECEIVING",
+   "bars": [
+    {
+     "label": "Player A",
+     "a": 2.1,
+     "max": 8,
+     "dp": 1,
+     "color": "#FF4D4F"
+    },
+    {
+     "label": "Player B",
+     "a": 6.4,
+     "max": 8,
+     "dp": 1,
+     "hl": true
+    }
+   ],
+   "from": 801,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "SAY WHAT YOU *SAW*.",
+   "size": 130,
+   "sub": "Rondo rule before every touch",
+   "from": 948,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "No touch without a look. Scan, then receive.",
+   "from": 1107,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1247,
+   "seg": "S9"
+  }
+ ]
+}

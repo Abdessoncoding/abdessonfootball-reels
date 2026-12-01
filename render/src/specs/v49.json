@@ -1,0 +1,609 @@
+{
+ "id": "v49",
+ "title": "Spot the Mistake 3",
+ "cover": "SPOT THE MISTAKE *3*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.243,
+   "en": "Spot the mistake, round three. The hardest yet.",
+   "ar": "اكتشف الخطأ، الجولة الثالثة. الأصعب حتى الآن."
+  },
+  {
+   "id": "S2",
+   "start": 4.943,
+   "end": 8.741,
+   "en": "Situation one. They switch the play. Watch our right side.",
+   "ar": "الحالة الأولى: نقلوا اللعب. راقب جهتنا اليمنى."
+  },
+  {
+   "id": "S3",
+   "start": 10.441,
+   "end": 15.667,
+   "en": "Answer: A. The full-back tucked in too narrow. Their winger is free at the back post.",
+   "ar": "الإجابة: أ. الظهير دخل إلى العمق أكثر من اللازم، وجناحهم حر عند القائم البعيد."
+  },
+  {
+   "id": "S4",
+   "start": 17.367,
+   "end": 21.997,
+   "en": "Situation two. One striker drops short. Watch our centre-backs.",
+   "ar": "الحالة الثانية: مهاجم ينزل للاستلام. راقب قلبَي دفاعنا."
+  },
+  {
+   "id": "S5",
+   "start": 23.697,
+   "end": 29.798,
+   "en": "Answer: A. Both centre-backs step to the same striker. The second striker runs in behind.",
+   "ar": "الإجابة: أ. قلبا الدفاع خرجا إلى المهاجم نفسه، والمهاجم الثاني ينطلق خلفهما."
+  },
+  {
+   "id": "S6",
+   "start": 31.498,
+   "end": 35.381,
+   "en": "Situation three. Our corner. Look at who's left behind.",
+   "ar": "الحالة الثالثة: ركنيتنا نحن. انظر إلى من بقي في الخلف."
+  },
+  {
+   "id": "S7",
+   "start": 37.081,
+   "end": 42.03,
+   "en": "Answer: A. Nobody guards the counter. One clearance, and it's two against none.",
+   "ar": "الإجابة: أ. لا أحد يحمي من المرتدة. إبعاد واحد، ويصبح اثنان ضد لا أحد."
+  },
+  {
+   "id": "S8",
+   "start": 43.73,
+   "end": 47.037,
+   "en": "How many did you get? Three out of three? Comment below.",
+   "ar": "كم إجابة صحيحة؟ ثلاثة من ثلاثة؟ اكتب في التعليقات."
+  },
+  {
+   "id": "S9",
+   "start": 48.737,
+   "end": 54.987,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football.",
+   "ar": "تريد أن تدرّب عينك كمحلّل؟ ابدأ برنامج الإرشاد عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "SPOT THE MISTAKE *3*",
+   "kicker": "THE HARDEST YET",
+   "size": 130,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "SITUATION 1 · *THE SWITCH*",
+   "view": [
+    0,
+    50
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "moves": {
+    "b2": [
+     [
+      0,
+      7,
+      24
+     ],
+     [
+      10,
+      7,
+      24
+     ],
+     [
+      30,
+      18,
+      21
+     ]
+    ],
+    "o11": [
+     [
+      0,
+      8,
+      21.4
+     ],
+     [
+      10,
+      8,
+      21.4
+     ],
+     [
+      30,
+      5,
+      10
+     ]
+    ],
+    "o7": [
+     [
+      0,
+      60,
+      30
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o7"
+    ],
+    [
+     34,
+     "o7"
+    ],
+    [
+     174,
+     "o7"
+    ]
+   ],
+   "freeze": {
+    "at": 32,
+    "until": 170
+   },
+   "quiz": {
+    "at": 32,
+    "revealAt": 140,
+    "options": [
+     "Full-back too narrow",
+     "Striker offside",
+     "Keeper too high"
+    ],
+    "answer": 0
+   },
+   "pens": [
+    {
+     "id": "o11",
+     "at": 144,
+     "color": "#FF4D4F"
+    }
+   ],
+   "lanes": [
+    {
+     "a": "o7",
+     "b": "o11",
+     "at": 148,
+     "color": "#FF4D4F"
+    }
+   ],
+   "zones": [
+    {
+     "x": 0,
+     "y": 2,
+     "w": 12,
+     "h": 14,
+     "at": 146,
+     "label": "FREE"
+    }
+   ],
+   "from": 121,
+   "seg": "S2"
+  },
+  {
+   "type": "board",
+   "header": "SITUATION 2 · *THE DROP*",
+   "view": [
+    0,
+    60
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "up",
+    "block": "high"
+   },
+   "moves": {
+    "o9": [
+     [
+      0,
+      30,
+      22
+     ],
+     [
+      10,
+      30,
+      22
+     ],
+     [
+      30,
+      30,
+      34
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      24,
+      19
+     ],
+     [
+      10,
+      24,
+      19
+     ],
+     [
+      32,
+      28,
+      30
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      44,
+      19
+     ],
+     [
+      10,
+      44,
+      19
+     ],
+     [
+      32,
+      33,
+      31
+     ]
+    ],
+    "o10": [
+     [
+      0,
+      42,
+      22
+     ],
+     [
+      32,
+      42,
+      22
+     ],
+     [
+      58,
+      40,
+      8
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o8"
+    ],
+    [
+     20,
+     "o8"
+    ],
+    [
+     32,
+     "o9"
+    ],
+    [
+     40,
+     "o9"
+    ],
+    [
+     56,
+     40.5,
+     8.5
+    ],
+    [
+     58,
+     "o10"
+    ]
+   ],
+   "freeze": {
+    "at": 34,
+    "until": 191
+   },
+   "quiz": {
+    "at": 34,
+    "revealAt": 161,
+    "options": [
+     "Both CBs step to one striker",
+     "Full-backs too high",
+     "Six too deep"
+    ],
+    "answer": 0
+   },
+   "pens": [
+    {
+     "id": "o10",
+     "at": 165,
+     "color": "#FF4D4F"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      42,
+      22
+     ],
+     "to": [
+      40.5,
+      9
+     ],
+     "at": 193,
+     "dashed": true,
+     "color": "#FF4D4F"
+    }
+   ],
+   "from": 431,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "SITUATION 3 · *OUR CORNER*",
+   "view": [
+    0,
+    105
+   ],
+   "maxH": 820,
+   "blue": {
+    "f": "4-4-2",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "moves": {
+    "b1": [
+     [
+      0,
+      34,
+      100
+     ]
+    ],
+    "b2": [
+     [
+      0,
+      30,
+      8
+     ]
+    ],
+    "b3": [
+     [
+      0,
+      38,
+      8
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      34,
+      11
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      42,
+      10
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      26,
+      12
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      67.5,
+      0.6
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      36,
+      16
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      40,
+      6
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      30,
+      20
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      44,
+      18
+     ]
+    ],
+    "o1": [
+     [
+      0,
+      34,
+      2
+     ]
+    ],
+    "o2": [
+     [
+      0,
+      30,
+      7
+     ]
+    ],
+    "o3": [
+     [
+      0,
+      38,
+      7
+     ]
+    ],
+    "o4": [
+     [
+      0,
+      34,
+      9
+     ]
+    ],
+    "o5": [
+     [
+      0,
+      42,
+      9
+     ]
+    ],
+    "o6": [
+     [
+      0,
+      27,
+      13
+     ]
+    ],
+    "o7": [
+     [
+      0,
+      36,
+      14
+     ]
+    ],
+    "o8": [
+     [
+      0,
+      44,
+      15
+     ]
+    ],
+    "o11": [
+     [
+      0,
+      33,
+      19
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      30,
+      40
+     ],
+     [
+      173,
+      30,
+      40
+     ],
+     [
+      213,
+      32,
+      80
+     ]
+    ],
+    "o10": [
+     [
+      0,
+      44,
+      42
+     ],
+     [
+      173,
+      44,
+      42
+     ],
+     [
+      213,
+      40,
+      82
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     30,
+     "b7"
+    ],
+    [
+     183,
+     "b7"
+    ]
+   ],
+   "freeze": {
+    "at": 28,
+    "until": 173
+   },
+   "quiz": {
+    "at": 28,
+    "revealAt": 143,
+    "options": [
+     "Nobody guards the counter",
+     "Too many at near post",
+     "Taker too slow"
+    ],
+    "answer": 0
+   },
+   "zones": [
+    {
+     "x": 18,
+     "y": 36,
+     "w": 34,
+     "h": 50,
+     "at": 147,
+     "label": "2 v 0"
+    }
+   ],
+   "pens": [
+    {
+     "id": "o9",
+     "at": 149,
+     "color": "#FF4D4F"
+    },
+    {
+     "id": "o10",
+     "at": 153,
+     "color": "#FF4D4F"
+    }
+   ],
+   "from": 784,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "*?* / 3",
+   "size": 220,
+   "sub": "COMMENT YOUR SCORE",
+   "from": 1090,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1215,
+   "seg": "S9"
+  }
+ ]
+}

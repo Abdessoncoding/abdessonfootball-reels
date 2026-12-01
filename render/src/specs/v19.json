@@ -1,0 +1,380 @@
+{
+ "id": "v19",
+ "title": "Scouting a Striker: Goals Lie",
+ "cover": "SCOUTING STRIKERS: *GOALS LIE*",
+ "theme": "v2",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.051,
+   "en": "Goals lie. Here's what scouts check instead.",
+   "ar": "الأهداف تكذب. وهذا ما يتحقق منه الكشّافون بدلًا منها."
+  },
+  {
+   "id": "S2",
+   "start": 4.14,
+   "end": 7.745,
+   "en": "Twelve goals this season. Sounds great. But look closer.",
+   "ar": "اثنا عشر هدفًا هذا الموسم. يبدو رائعًا، لكن انظر عن قرب."
+  },
+  {
+   "id": "S3",
+   "start": 8.834,
+   "end": 14.53,
+   "en": "Four were penalties. Non-penalty goals: eight. Expected from his chances: eleven.",
+   "ar": "أربعة منها من ركلات جزاء. أهداف من دون ركلات الجزاء: ثمانية. والمتوقع من فرصه: أحد عشر."
+  },
+  {
+   "id": "S4",
+   "start": 15.618,
+   "end": 19.693,
+   "en": "So he's finishing below expectation. But look at where he shoots from.",
+   "ar": "إذن هو يُنهي أقل من المتوقع. لكن انظر من أين يسدّد."
+  },
+  {
+   "id": "S5",
+   "start": 20.782,
+   "end": 27.608,
+   "en": "Almost every shot inside the box. Three big chances missed. He keeps getting into the right places.",
+   "ar": "كل تسديداته تقريبًا داخل المنطقة، وأهدر ثلاث فرص كبيرة. إنه يصل دائمًا إلى الأماكن الصحيحة."
+  },
+  {
+   "id": "S6",
+   "start": 28.697,
+   "end": 34.905,
+   "en": "The scout's read: elite movement, poor finishing. Finishing can be coached. Movement rarely can.",
+   "ar": "قراءة الكشّاف: تحرّك من النخبة وإنهاء ضعيف. الإنهاء يمكن تطويره، أما التحرّك فنادرًا."
+  },
+  {
+   "id": "S7",
+   "start": 35.993,
+   "end": 41.007,
+   "en": "Then confirm it on video: his run across the near-post defender, every time.",
+   "ar": "ثم تأكّد بالفيديو: انطلاقته أمام مدافع القائم القريب في كل مرة."
+  },
+  {
+   "id": "S8",
+   "start": 42.095,
+   "end": 48.197,
+   "en": "Check non-penalty xG and shot locations before you judge a striker by his goals.",
+   "ar": "تحقّق من الأهداف المتوقعة دون ركلات الجزاء ومواقع التسديد قبل أن تحكم على مهاجم بأهدافه."
+  },
+  {
+   "id": "S9",
+   "start": 49.285,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "GOALS *LIE*.",
+   "kicker": "STRIKER SCOUTING",
+   "size": 200,
+   "sub": "Here's what scouts check instead",
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "THIS SEASON",
+   "size": 90,
+   "top": 520,
+   "count": {
+    "from": 0,
+    "to": 12,
+    "suffix": " GOALS",
+    "size": 170,
+    "top": 700,
+    "dur": 30
+   },
+   "from": 100,
+   "seg": "S2"
+  },
+  {
+   "type": "stats",
+   "header": "LOOK *CLOSER*",
+   "bars": [
+    {
+     "label": "Goals",
+     "a": 12,
+     "max": 14
+    },
+    {
+     "label": "Penalties",
+     "a": 4,
+     "max": 14,
+     "color": "#7D8DB0"
+    },
+    {
+     "label": "Non-penalty goals",
+     "a": 8,
+     "max": 14,
+     "color": "#FF4D4F"
+    },
+    {
+     "label": "Non-penalty xG",
+     "a": 11.2,
+     "max": 14,
+     "dp": 1,
+     "hl": true
+    }
+   ],
+   "from": 218,
+   "seg": "S3"
+  },
+  {
+   "type": "shotmap",
+   "header": "HIS SHOTS: *ALL IN THE BOX*",
+   "shots": [
+    {
+     "x": 34,
+     "y": 11,
+     "xg": 0.76,
+     "label": "PEN"
+    },
+    {
+     "x": 36,
+     "y": 7,
+     "xg": 0.38
+    },
+    {
+     "x": 31,
+     "y": 8,
+     "xg": 0.31
+    },
+    {
+     "x": 40,
+     "y": 6,
+     "xg": 0.42,
+     "big": true,
+     "miss": true
+    },
+    {
+     "x": 33,
+     "y": 5,
+     "xg": 0.55,
+     "big": true,
+     "miss": true
+    },
+    {
+     "x": 29,
+     "y": 12,
+     "xg": 0.14
+    },
+    {
+     "x": 38,
+     "y": 13,
+     "xg": 0.12
+    },
+    {
+     "x": 35,
+     "y": 9,
+     "xg": 0.29
+    },
+    {
+     "x": 42,
+     "y": 9,
+     "xg": 0.18
+    },
+    {
+     "x": 26,
+     "y": 7,
+     "xg": 0.09
+    },
+    {
+     "x": 37,
+     "y": 4,
+     "xg": 0.48,
+     "big": true,
+     "miss": true
+    },
+    {
+     "x": 32,
+     "y": 15,
+     "xg": 0.08
+    },
+    {
+     "x": 30,
+     "y": 6,
+     "xg": 0.33
+    },
+    {
+     "x": 39,
+     "y": 11,
+     "xg": 0.16
+    },
+    {
+     "x": 34,
+     "y": 22,
+     "xg": 0.04
+    }
+   ],
+   "stagger": 5,
+   "showTotal": true,
+   "legend": true,
+   "from": 387,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "MOVEMENT *>* FINISHING",
+   "size": 120,
+   "sub": "Finishing can be coached.",
+   "from": 714,
+   "seg": "S6"
+  },
+  {
+   "type": "board",
+   "header": "THE *NEAR-POST* RUN",
+   "view": [
+    0,
+    40
+   ],
+   "maxH": 700,
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down",
+    "block": "low"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      30,
+      17
+     ],
+     [
+      16,
+      30,
+      17
+     ],
+     [
+      40,
+      40,
+      6
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      60,
+      12
+     ]
+    ],
+    "o4": [
+     [
+      0,
+      38,
+      12
+     ],
+     [
+      40,
+      37,
+      9
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     24,
+     "b7"
+    ],
+    [
+     42,
+     40.5,
+     6.5
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      30,
+      17
+     ],
+     "to": [
+      40,
+      7
+     ],
+     "at": 16,
+     "dashed": true,
+     "ctrl": [
+      31,
+      9
+     ]
+    },
+    {
+     "from": [
+      60,
+      12
+     ],
+     "to": [
+      40.5,
+      6.5
+     ],
+     "at": 24,
+     "ctrl": [
+      52,
+      4
+     ],
+     "color": "#F5C518"
+    }
+   ],
+   "spot": [
+    {
+     "id": "b9",
+     "at": 6,
+     "r": 8
+    }
+   ],
+   "cam": [
+    [
+     0,
+     34,
+     20,
+     1
+    ],
+    [
+     30,
+     40,
+     9,
+     1.6
+    ]
+   ],
+   "chips": [
+    {
+     "text": "ACROSS THE NEAR POST",
+     "at": 20,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 897,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Check non-penalty xG and shot locations before you judge a striker by goals.",
+   "from": 1049,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1229,
+   "seg": "S9"
+  }
+ ]
+}

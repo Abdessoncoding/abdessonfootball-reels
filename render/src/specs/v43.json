@@ -1,0 +1,320 @@
+{
+ "id": "v43",
+ "title": "xA: Who Really Creates Chances?",
+ "cover": "ASSISTS *LIE* TOO",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 1.622,
+   "en": "Assists lie too.",
+   "ar": "التمريرات الحاسمة تكذب أيضًا."
+  },
+  {
+   "id": "S2",
+   "start": 3.322,
+   "end": 7.183,
+   "en": "An assist depends on the finisher. Expected assists don't.",
+   "ar": "التمريرة الحاسمة تعتمد على المنهي، أما التمريرات الحاسمة المتوقعة فلا."
+  },
+  {
+   "id": "S3",
+   "start": 8.883,
+   "end": 14.003,
+   "en": "xA gives the passer the xG of the shot he created, whether it's scored or not.",
+   "ar": "مؤشر xA يمنح الممرّر قيمة xG للتسديدة التي صنعها، سُجّلت أم لا."
+  },
+  {
+   "id": "S4",
+   "start": 15.703,
+   "end": 19.373,
+   "en": "Player A: twelve assists. Player B: four. Looks clear.",
+   "ar": "اللاعب أ: اثنتا عشرة تمريرة حاسمة. اللاعب ب: أربع. يبدو واضحًا."
+  },
+  {
+   "id": "S5",
+   "start": 21.073,
+   "end": 25.595,
+   "en": "But B creates almost twice the chance value. His strikers just missed.",
+   "ar": "لكن ب يصنع ما يقارب ضعف قيمة الفرص، ومهاجموه أهدروها فقط."
+  },
+  {
+   "id": "S6",
+   "start": 27.295,
+   "end": 32.01,
+   "en": "Analysts also map where the key passes come from. Look at the half-spaces.",
+   "ar": "المحلّلون يرسمون أيضًا من أين تأتي التمريرات المفتاحية. انظر إلى الممرّين البينيّين."
+  },
+  {
+   "id": "S7",
+   "start": 33.71,
+   "end": 35.822,
+   "en": "Create the chance, not the stat.",
+   "ar": "اصنع الفرصة، لا الرقم."
+  },
+  {
+   "id": "S8",
+   "start": 37.522,
+   "end": 42.45,
+   "en": "Recruit creators on xA and key passes. Assists follow good strikers.",
+   "ar": "اختر صنّاع اللعب بناءً على xA والتمريرات المفتاحية؛ التمريرات الحاسمة تتبع المهاجمين الجيدين."
+  },
+  {
+   "id": "S9",
+   "start": 44.15,
+   "end": 50.465,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "ASSISTS *LIE* TOO.",
+   "kicker": "CHANCE CREATION",
+   "size": 150,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "*xA*",
+   "kicker": "EXPECTED ASSISTS",
+   "size": 300,
+   "from": 80,
+   "seg": "S2"
+  },
+  {
+   "type": "board",
+   "header": "PASS → SHOT → *xA*",
+   "view": [
+    0,
+    45
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down",
+    "block": "low"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      34,
+      18
+     ],
+     [
+      10,
+      34,
+      18
+     ],
+     [
+      34,
+      38,
+      9
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      30
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b8"
+    ],
+    [
+     18,
+     "b8"
+    ],
+    [
+     34,
+     38.5,
+     9.5
+    ],
+    [
+     36,
+     "b9"
+    ],
+    [
+     42,
+     "b9"
+    ],
+    [
+     52,
+     40,
+     30
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      46,
+      30
+     ],
+     "to": [
+      38.5,
+      10
+     ],
+     "at": 18,
+     "color": "#F5C518"
+    },
+    {
+     "from": [
+      38,
+      9
+     ],
+     "to": [
+      36,
+      0.5
+     ],
+     "at": 42,
+     "color": "#FF4D4F"
+    }
+   ],
+   "pens": [
+    {
+     "id": "b8",
+     "at": 56
+    }
+   ],
+   "chips": [
+    {
+     "text": "SHOT xG 0.42 · MISSED",
+     "at": 46,
+     "color": "#FF4D4F"
+    },
+    {
+     "text": "PASSER GETS xA 0.42",
+     "at": 60,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 219,
+   "seg": "S3"
+  },
+  {
+   "type": "versus",
+   "header": "ASSISTS vs *xA*",
+   "labels": [
+    "Assists",
+    "Expected assists (xA)",
+    "Key passes / 90"
+   ],
+   "units": [
+    "",
+    "",
+    ""
+   ],
+   "dp": [
+    0,
+    1,
+    1
+   ],
+   "win": [
+    0,
+    1,
+    1
+   ],
+   "a": {
+    "name": "PLAYER A",
+    "sub": "Lucky finishers",
+    "rows": [
+     12,
+     5.1,
+     1.4
+    ]
+   },
+   "b": {
+    "name": "PLAYER B",
+    "sub": "Real creator",
+    "rows": [
+     4,
+     9.3,
+     2.8
+    ]
+   },
+   "from": 390,
+   "seg": "S4"
+  },
+  {
+   "type": "heatmap",
+   "header": "WHERE KEY PASSES *COME FROM*",
+   "maps": [
+    {
+     "label": "HALF-SPACES, NEAR THE BOX",
+     "dir": true,
+     "color": "#F5C518",
+     "blobs": [
+      [
+       20,
+       24,
+       7,
+       9
+      ],
+      [
+       48,
+       24,
+       7,
+       9
+      ],
+      [
+       34,
+       32,
+       7,
+       6,
+       0.6
+      ],
+      [
+       60,
+       12,
+       5,
+       6,
+       0.6
+      ],
+      [
+       8,
+       12,
+       5,
+       6,
+       0.5
+      ]
+     ]
+    }
+   ],
+   "from": 679,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "CREATE THE *CHANCE*. NOT THE STAT.",
+   "size": 110,
+   "from": 840,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Recruit creators on xA and key passes. Assists follow good strikers.",
+   "from": 935,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1101,
+   "seg": "S9"
+  }
+ ]
+}

@@ -1,0 +1,822 @@
+{
+ "id": "v10",
+ "title": "Opposition Corners: Break Down Their Routine",
+ "cover": "BREAK DOWN THEIR *CORNERS*",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.99,
+   "en": "Five goals from corners. Every one from the same routine.",
+   "ar": "خمسة أهداف من ركلات ركنية، كلها من الجملة نفسها."
+  },
+  {
+   "id": "S2",
+   "start": 5.29,
+   "end": 9.642,
+   "en": "Watch every corner they've taken this season, and the pattern jumps out.",
+   "ar": "شاهد كل ركنية لعبوها هذا الموسم، وسيظهر النمط بوضوح."
+  },
+  {
+   "id": "S3",
+   "start": 10.942,
+   "end": 15.337,
+   "en": "A screen on the goalkeeper, and four players stacked on the penalty spot.",
+   "ar": "حاجز أمام الحارس، وأربعة لاعبين متكدّسون عند نقطة الجزاء."
+  },
+  {
+   "id": "S4",
+   "start": 16.637,
+   "end": 21.522,
+   "en": "Then the stack splits. Two attack the near post, one peels to the back post.",
+   "ar": "ثم ينقسم التكتّل: اثنان يهاجمان القائم القريب، وواحد يلتفّ نحو القائم البعيد."
+  },
+  {
+   "id": "S5",
+   "start": 22.822,
+   "end": 28.027,
+   "en": "In-swinging delivery to the near post. Flick-on. The back-post runner scores.",
+   "ar": "عرضية مقوّسة نحو القائم القريب، لمسة تحويل، ولاعب القائم البعيد يسجّل."
+  },
+  {
+   "id": "S6",
+   "start": 29.327,
+   "end": 33.658,
+   "en": "Their last ten corners: seven landed in the same near-post zone.",
+   "ar": "آخر عشر ركنيات لهم: سبع منها سقطت في منطقة القائم القريب نفسها."
+  },
+  {
+   "id": "S7",
+   "start": 34.958,
+   "end": 40.483,
+   "en": "The counter-plan: one zonal defender on the near post, and man-mark the peel runner.",
+   "ar": "الخطة المضادة: مدافع بالمنطقة على القائم القريب، ورقابة لصيقة على اللاعب الملتفّ."
+  },
+  {
+   "id": "S8",
+   "start": 41.783,
+   "end": 46.327,
+   "en": "Study their last ten corners, and you'll know the next one before it's taken.",
+   "ar": "ادرس آخر عشر ركنيات لهم، وستعرف الركنية القادمة قبل أن تُلعب."
+  },
+  {
+   "id": "S9",
+   "start": 47.627,
+   "end": 53.942,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "OPPOSITION SET PIECES",
+   "big": "5 GOALS. *1* ROUTINE.",
+   "size": 124,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "THEIR *CORNER ROUTINE*",
+   "view": [
+    0,
+    26
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "up"
+   },
+   "moves": {
+    "b1": [
+     [
+      0,
+      34,
+      1.5
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      30,
+      5
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      37,
+      5
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      43,
+      6
+     ]
+    ],
+    "b2": [
+     [
+      0,
+      32,
+      13
+     ],
+     [
+      295,
+      32,
+      13
+     ],
+     [
+      317,
+      37,
+      8
+     ]
+    ],
+    "b3": [
+     [
+      0,
+      36,
+      14
+     ],
+     [
+      295,
+      36,
+      14
+     ],
+     [
+      317,
+      40,
+      9.5
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      34,
+      15.5
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      27,
+      8
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      34,
+      22
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      40,
+      40
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      25,
+      45
+     ]
+    ],
+    "o7": [
+     [
+      0,
+      67.5,
+      0.6
+     ]
+    ],
+    "o5": [
+     [
+      0,
+      34,
+      3.6
+     ]
+    ],
+    "o4": [
+     [
+      0,
+      33,
+      11
+     ],
+     [
+      289,
+      33,
+      11
+     ],
+     [
+      311,
+      39.5,
+      4.5
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      35.5,
+      11.5
+     ],
+     [
+      289,
+      35.5,
+      11.5
+     ],
+     [
+      311,
+      42,
+      7
+     ]
+    ],
+    "o10": [
+     [
+      0,
+      33,
+      12.7
+     ],
+     [
+      291,
+      33,
+      12.7
+     ],
+     [
+      317,
+      24,
+      7
+     ]
+    ],
+    "o6": [
+     [
+      0,
+      35.5,
+      13.2
+     ],
+     [
+      289,
+      35.5,
+      13.2
+     ],
+     [
+      311,
+      34,
+      9.5
+     ]
+    ],
+    "o8": [
+     [
+      0,
+      29,
+      20
+     ]
+    ],
+    "o11": [
+     [
+      0,
+      41,
+      22
+     ]
+    ],
+    "o2": [
+     [
+      0,
+      20,
+      45
+     ]
+    ],
+    "o3": [
+     [
+      0,
+      50,
+      48
+     ]
+    ],
+    "o1": [
+     [
+      0,
+      34,
+      100
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o7"
+    ],
+    [
+     444,
+     "o7"
+    ],
+    [
+     460,
+     41,
+     5.5
+    ],
+    [
+     472,
+     24.5,
+     7.5
+    ],
+    [
+     478,
+     31,
+     -0.5
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      33,
+      11
+     ],
+     "to": [
+      39.5,
+      5
+     ],
+     "at": 289,
+     "dashed": true
+    },
+    {
+     "from": [
+      35.5,
+      11.5
+     ],
+     "to": [
+      42,
+      7.3
+     ],
+     "at": 289,
+     "dashed": true
+    },
+    {
+     "from": [
+      33,
+      12.7
+     ],
+     "to": [
+      24.5,
+      7.3
+     ],
+     "at": 291,
+     "dashed": true,
+     "ctrl": [
+      28,
+      13
+     ]
+    },
+    {
+     "from": [
+      67,
+      1
+     ],
+     "to": [
+      41,
+      5.5
+     ],
+     "at": 444,
+     "ctrl": [
+      56,
+      10
+     ],
+     "color": "#F5C518"
+    },
+    {
+     "from": [
+      41,
+      5.5
+     ],
+     "to": [
+      25,
+      7.3
+     ],
+     "at": 460,
+     "color": "#F5C518"
+    }
+   ],
+   "rings": [
+    {
+     "id": "o5",
+     "at": 147,
+     "until": 287
+    },
+    {
+     "id": "o10",
+     "at": 291,
+     "color": "#FF4D4F"
+    }
+   ],
+   "zones": [
+    {
+     "x": 30.5,
+     "y": 9.5,
+     "w": 7,
+     "h": 5.5,
+     "at": 161,
+     "color": "#F5C518",
+     "fill": 0.2,
+     "label": "STACK",
+     "until": 291
+    }
+   ],
+   "bursts": [
+    {
+     "at": 472,
+     "pos": [
+      24.5,
+      7.5
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "text": "SCREEN ON THE KEEPER",
+     "at": 149,
+     "until": 287
+    },
+    {
+     "text": "STACK SPLITS · PEEL TO BACK POST",
+     "at": 297,
+     "until": 442
+    },
+    {
+     "text": "GOAL",
+     "at": 474,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 129,
+   "seg": "S2",
+   "xview": [
+    12,
+    68
+   ]
+  },
+  {
+   "type": "stats",
+   "header": "WHERE THEIR CORNERS LAND",
+   "bars": [
+    {
+     "label": "Near post",
+     "a": 70,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    },
+    {
+     "label": "Central",
+     "a": 20,
+     "max": 100,
+     "unit": "%"
+    },
+    {
+     "label": "Back post",
+     "a": 10,
+     "max": 100,
+     "unit": "%"
+    }
+   ],
+   "note": "Same taker. Same in-swinger. Same zone.",
+   "from": 730,
+   "seg": "S6"
+  },
+  {
+   "type": "board",
+   "header": "THE *COUNTER-PLAN*",
+   "view": [
+    0,
+    26
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "up"
+   },
+   "moves": {
+    "b1": [
+     [
+      0,
+      34,
+      1.5
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      30,
+      5
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      37,
+      5
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      43,
+      6
+     ]
+    ],
+    "b2": [
+     [
+      0,
+      32,
+      13
+     ]
+    ],
+    "b3": [
+     [
+      0,
+      36,
+      14
+     ],
+     [
+      16,
+      36,
+      14
+     ],
+     [
+      42,
+      25.5,
+      8
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      34,
+      15.5
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      39.5,
+      3.5
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      34,
+      22
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      40,
+      40
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      25,
+      45
+     ]
+    ],
+    "o7": [
+     [
+      0,
+      67.5,
+      0.6
+     ]
+    ],
+    "o5": [
+     [
+      0,
+      34,
+      3.6
+     ]
+    ],
+    "o4": [
+     [
+      0,
+      33,
+      11
+     ],
+     [
+      12,
+      33,
+      11
+     ],
+     [
+      34,
+      38,
+      6.5
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      35.5,
+      11.5
+     ],
+     [
+      12,
+      35.5,
+      11.5
+     ],
+     [
+      34,
+      42,
+      8
+     ]
+    ],
+    "o10": [
+     [
+      0,
+      33,
+      12.7
+     ],
+     [
+      14,
+      33,
+      12.7
+     ],
+     [
+      40,
+      24,
+      7
+     ]
+    ],
+    "o6": [
+     [
+      0,
+      35.5,
+      13.2
+     ],
+     [
+      12,
+      35.5,
+      13.2
+     ],
+     [
+      34,
+      34,
+      9.5
+     ]
+    ],
+    "o8": [
+     [
+      0,
+      29,
+      20
+     ]
+    ],
+    "o11": [
+     [
+      0,
+      41,
+      22
+     ]
+    ],
+    "o2": [
+     [
+      0,
+      20,
+      45
+     ]
+    ],
+    "o3": [
+     [
+      0,
+      50,
+      48
+     ]
+    ],
+    "o1": [
+     [
+      0,
+      34,
+      100
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o7"
+    ],
+    [
+     42,
+     "o7"
+    ],
+    [
+     56,
+     40,
+     4.5
+    ],
+    [
+     60,
+     41,
+     5
+    ],
+    [
+     76,
+     52,
+     26
+    ]
+   ],
+   "rings": [
+    {
+     "id": "b9",
+     "at": 4,
+     "color": "#22D3EE"
+    },
+    {
+     "id": "b3",
+     "at": 16,
+     "color": "#22D3EE"
+    }
+   ],
+   "zones": [
+    {
+     "x": 36,
+     "y": 1,
+     "w": 8,
+     "h": 7,
+     "at": 6,
+     "color": "#22D3EE",
+     "fill": 0.18,
+     "label": "ZONE"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      36,
+      14
+     ],
+     "to": [
+      26,
+      8.3
+     ],
+     "at": 16,
+     "dashed": true,
+     "color": "#22D3EE"
+    }
+   ],
+   "bursts": [
+    {
+     "at": 58,
+     "pos": [
+      40,
+      4.5
+     ],
+     "color": "#22D3EE"
+    }
+   ],
+   "chips": [
+    {
+     "text": "1 ZONAL ON THE NEAR POST",
+     "at": 6
+    },
+    {
+     "text": "MAN-MARK THE PEEL RUNNER",
+     "at": 20
+    },
+    {
+     "text": "CLEARED ✓",
+     "at": 60,
+     "color": "#22D3EE"
+    }
+   ],
+   "from": 871,
+   "seg": "S7",
+   "xview": [
+    12,
+    68
+   ]
+  },
+  {
+   "type": "takeaway",
+   "text": "Study their last 10 corners. You'll know the next one before it's taken.",
+   "from": 1042,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1188,
+   "seg": "S9"
+  }
+ ]
+}

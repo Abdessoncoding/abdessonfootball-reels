@@ -1,0 +1,507 @@
+{
+ "id": "v27",
+ "title": "Compactness: Defend as One Block",
+ "cover": "35 METRES: *THE BLOCK*",
+ "theme": "v2",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 2.923,
+   "en": "Thirty-five metres. That's your whole team.",
+   "ar": "خمسة وثلاثون مترًا… هذا فريقك كله."
+  },
+  {
+   "id": "S2",
+   "start": 3.831,
+   "end": 9.868,
+   "en": "A good defensive block is short. From back line to front line, about thirty-five metres.",
+   "ar": "الكتلة الدفاعية الجيدة قصيرة: من خط الدفاع إلى خط الهجوم نحو خمسة وثلاثين مترًا."
+  },
+  {
+   "id": "S3",
+   "start": 10.775,
+   "end": 17.623,
+   "en": "And narrow. When the ball is on one side, the far winger tucks in. Nobody guards the far touchline.",
+   "ar": "وضيّقة: عندما تكون الكرة في جهة، يدخل الجناح البعيد إلى العمق. لا أحد يحرس خط التماس البعيد."
+  },
+  {
+   "id": "S4",
+   "start": 18.53,
+   "end": 25.037,
+   "en": "Now a stretched team. The front players press high, the back line drops. Sixty metres between them.",
+   "ar": "الآن فريق ممتد: المهاجمون يضغطون عاليًا وخط الدفاع يتراجع. ستون مترًا بينهما."
+  },
+  {
+   "id": "S5",
+   "start": 25.944,
+   "end": 31.896,
+   "en": "Rewind it. Look at the gap between midfield and defence. That's where they receive and turn.",
+   "ar": "أعد اللقطة. انظر إلى الفراغ بين الوسط والدفاع: هناك يستلمون ويستديرون."
+  },
+  {
+   "id": "S6",
+   "start": 32.804,
+   "end": 36.921,
+   "en": "Analysts measure team length and width out of possession, every match.",
+   "ar": "المحلّلون يقيسون طول الفريق وعرضه دون كرة في كل مباراة."
+  },
+  {
+   "id": "S7",
+   "start": 37.828,
+   "end": 42.308,
+   "en": "Three words for your defenders and midfielders: short, narrow, together.",
+   "ar": "ثلاث كلمات لمدافعيك ولاعبي الوسط: قصير، ضيّق، معًا."
+  },
+  {
+   "id": "S8",
+   "start": 43.215,
+   "end": 49.253,
+   "en": "Monday: shadow play with ropes. Eight players keep a thirty-five metre block as the ball moves.",
+   "ar": "يوم الاثنين: لعب ظلّي بالحبال. ثمانية لاعبين يحافظون على كتلة بطول خمسة وثلاثين مترًا مع حركة الكرة."
+  },
+  {
+   "id": "S9",
+   "start": 50.16,
+   "end": 55.6,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football.",
+   "ar": "تريد تطبيق هذا مع فريقك؟ احجز جلسة تدريب عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "35 METRES. *THAT'S* THE WHOLE TEAM.",
+   "kicker": "DEFENSIVE SHAPE",
+   "size": 104,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "SHORT + *NARROW*",
+   "view": [
+    6,
+    72
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      28,
+      53
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      40,
+      53
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      60,
+      42
+     ],
+     [
+      176,
+      60,
+      42
+     ],
+     [
+      200,
+      47,
+      42
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      8,
+      42
+     ],
+     [
+      176,
+      8,
+      42
+     ],
+     [
+      200,
+      6,
+      44
+     ]
+    ],
+    "b8": [
+     [
+      176,
+      26,
+      38
+     ],
+     [
+      200,
+      20,
+      40
+     ]
+    ],
+    "b6": [
+     [
+      176,
+      42,
+      38
+     ],
+     [
+      200,
+      34,
+      40
+     ]
+    ],
+    "o11": [
+     [
+      0,
+      8,
+      47
+     ],
+     [
+      176,
+      8,
+      47
+     ],
+     [
+      196,
+      6,
+      50
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o4"
+    ],
+    [
+     176,
+     "o4"
+    ],
+    [
+     192,
+     "o11"
+    ],
+    [
+     236,
+     "o11"
+    ]
+   ],
+   "gaps": [
+    {
+     "a": [
+      65,
+      19
+     ],
+     "b": [
+      65,
+      53
+     ],
+     "at": 8,
+     "warn": 999,
+     "until": 176
+    },
+    {
+     "a": "b7",
+     "b": "b11",
+     "at": 202,
+     "warn": 999
+    }
+   ],
+   "zones": [
+    {
+     "x": 50,
+     "y": 30,
+     "w": 18,
+     "h": 20,
+     "at": 204,
+     "color": "#22D3EE",
+     "fill": 0.08,
+     "label": "FREE",
+     "dashed": true
+    }
+   ],
+   "chips": [
+    {
+     "text": "≈ 35 m DEEP",
+     "at": 14,
+     "color": "#F5C518",
+     "until": 176
+    },
+    {
+     "text": "FAR WINGER TUCKS IN",
+     "at": 196,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 93,
+   "seg": "S2"
+  },
+  {
+   "type": "board",
+   "header": "STRETCHED → *SPACE*",
+   "view": [
+    6,
+    92
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      28,
+      75
+     ],
+     [
+      30,
+      30,
+      80
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      40,
+      75
+     ],
+     [
+      30,
+      40,
+      80
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      8,
+      60
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      26,
+      56
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      42,
+      56
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      60,
+      60
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      24,
+      18
+     ],
+     [
+      30,
+      24,
+      14
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      44,
+      18
+     ],
+     [
+      30,
+      44,
+      14
+     ]
+    ],
+    "b2": [
+     [
+      0,
+      7,
+      22
+     ],
+     [
+      30,
+      8,
+      17
+     ]
+    ],
+    "b3": [
+     [
+      0,
+      61,
+      22
+     ],
+     [
+      30,
+      60,
+      17
+     ]
+    ],
+    "o10": [
+     [
+      0,
+      40,
+      60
+     ],
+     [
+      20,
+      36,
+      36
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      28,
+      74
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o4"
+    ],
+    [
+     24,
+     "o4"
+    ],
+    [
+     40,
+     "o10"
+    ],
+    [
+     80,
+     "o10"
+    ]
+   ],
+   "gaps": [
+    {
+     "a": [
+      65,
+      15
+     ],
+     "b": [
+      65,
+      78
+     ],
+     "at": 32,
+     "warn": 50,
+     "until": 189
+    }
+   ],
+   "zones": [
+    {
+     "x": 6,
+     "y": 20,
+     "w": 56,
+     "h": 33,
+     "at": 213,
+     "color": "#F5C518",
+     "fill": 0.16,
+     "label": "THE GAP"
+    }
+   ],
+   "rewind": {
+    "at": 189,
+    "until": 209,
+    "to": 0
+   },
+   "spot": [
+    {
+     "id": "o10",
+     "at": 229,
+     "r": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "≈ 60 m · STRETCHED",
+     "at": 34,
+     "color": "#FF4D4F",
+     "until": 189
+    },
+    {
+     "text": "RECEIVE + TURN",
+     "at": 233,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 460,
+   "seg": "S4"
+  },
+  {
+   "type": "stats",
+   "header": "TEAM LENGTH OUT OF POSSESSION",
+   "bars": [
+    {
+     "label": "Your team",
+     "a": 46,
+     "max": 60,
+     "unit": " m",
+     "color": "#FF4D4F"
+    },
+    {
+     "label": "Elite average",
+     "a": 34,
+     "max": 60,
+     "unit": " m",
+     "hl": true
+    }
+   ],
+   "note": "Shorter = more compact. Measured from deepest defender to highest forward.",
+   "from": 817,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "SHORT. *NARROW.* TOGETHER.",
+   "size": 124,
+   "from": 943,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Shadow play with ropes: 8 players hold a 35-metre block as the ball moves.",
+   "from": 1077,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1251,
+   "seg": "S9"
+  }
+ ]
+}

@@ -1,0 +1,438 @@
+{
+ "id": "v11",
+ "title": "Half-Spaces: The Most Dangerous Lane",
+ "cover": "THE *HALF-SPACE* EXPLAINED",
+ "theme": "v2",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.417,
+   "en": "There are five lanes on a football pitch. One of them causes chaos.",
+   "ar": "في ملعب كرة القدم خمسة ممرات، واحد منها يصنع الفوضى."
+  },
+  {
+   "id": "S2",
+   "start": 5.639,
+   "end": 9.884,
+   "en": "Split the pitch vertically: two wings, two half-spaces, and the centre.",
+   "ar": "قسّم الملعب طوليًا: جناحان، وممرّان بينيّان، والعمق."
+  },
+  {
+   "id": "S3",
+   "start": 11.106,
+   "end": 16.375,
+   "en": "Why the half-space? A player here sees the goal, the wing and the centre, all at once.",
+   "ar": "لماذا الممر البيني؟ اللاعب هنا يرى المرمى والجناح والعمق في الوقت نفسه."
+  },
+  {
+   "id": "S4",
+   "start": 17.597,
+   "end": 22.29,
+   "en": "And defenders hate it. Should the full-back step in, or the centre-back step out?",
+   "ar": "والمدافعون يكرهونه: هل يدخل الظهير، أم يخرج قلب الدفاع؟"
+  },
+  {
+   "id": "S5",
+   "start": 23.512,
+   "end": 29.848,
+   "en": "Either way, a gap opens. The centre-back steps out, and the nine runs into the space behind him.",
+   "ar": "في الحالتين تُفتح ثغرة. قلب الدفاع يخرج، والمهاجم ينطلق في المساحة خلفه."
+  },
+  {
+   "id": "S6",
+   "start": 31.07,
+   "end": 36.382,
+   "en": "Rewind it. The real moment was the pass into the half-space, not the final ball.",
+   "ar": "أعد اللقطة. اللحظة الحاسمة كانت التمريرة إلى الممر البيني، لا التمريرة الأخيرة."
+  },
+  {
+   "id": "S7",
+   "start": 37.604,
+   "end": 42.191,
+   "en": "That's why top teams create most of their chances from the two half-spaces.",
+   "ar": "لهذا تصنع الفرق الكبرى معظم فرصها من الممرّين البينيّين."
+  },
+  {
+   "id": "S8",
+   "start": 43.413,
+   "end": 48.938,
+   "en": "Monday rule: in build-up, always have one player between the lines in each half-space.",
+   "ar": "قاعدة يوم الاثنين: عند بناء اللعب، ضع دائمًا لاعبًا بين الخطوط في كل ممر بيني."
+  },
+  {
+   "id": "S9",
+   "start": 50.16,
+   "end": 55.6,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football.",
+   "ar": "تريد تطبيق هذا مع فريقك؟ احجز جلسة تدريب عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "5 LANES. *1* CAUSES CHAOS.",
+   "kicker": "PITCH ZONES",
+   "size": 120,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "THE *5 LANES*",
+   "view": [
+    0,
+    62
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      36,
+      20
+     ],
+     [
+      456,
+      36,
+      20
+     ],
+     [
+      480,
+      44,
+      9
+     ]
+    ],
+    "b8": [
+     [
+      13,
+      46,
+      43.8
+     ],
+     [
+      148,
+      48,
+      26
+     ]
+    ],
+    "o4": [
+     [
+      450,
+      44,
+      16.5
+     ],
+     [
+      464,
+      47,
+      22
+     ]
+    ],
+    "o3": [
+     [
+      302,
+      61,
+      20
+     ],
+     [
+      318,
+      58,
+      22
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     142,
+     "b6"
+    ],
+    [
+     154,
+     "b8"
+    ],
+    [
+     462,
+     "b8"
+    ],
+    [
+     478,
+     44.5,
+     9.5
+    ],
+    [
+     482,
+     "b9"
+    ]
+   ],
+   "zones": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 13.84,
+     "h": 62,
+     "at": 6,
+     "color": "#22D3EE",
+     "fill": 0.1,
+     "label": "W",
+     "until": 140
+    },
+    {
+     "x": 13.84,
+     "y": 0,
+     "w": 11,
+     "h": 62,
+     "at": 12,
+     "color": "#F5C518",
+     "fill": 0.2,
+     "label": "HS",
+     "until": 140
+    },
+    {
+     "x": 24.84,
+     "y": 0,
+     "w": 18.32,
+     "h": 62,
+     "at": 18,
+     "color": "#2F7BFF",
+     "fill": 0.12,
+     "label": "CENTRE",
+     "until": 140
+    },
+    {
+     "x": 43.16,
+     "y": 0,
+     "w": 11,
+     "h": 62,
+     "at": 24,
+     "color": "#F5C518",
+     "fill": 0.2,
+     "label": "HS",
+     "until": 450
+    },
+    {
+     "x": 54.16,
+     "y": 0,
+     "w": 13.84,
+     "h": 62,
+     "at": 30,
+     "color": "#22D3EE",
+     "fill": 0.1,
+     "label": "W",
+     "until": 140
+    }
+   ],
+   "spot": [
+    {
+     "id": "b8",
+     "at": 152,
+     "until": 302,
+     "r": 9
+    },
+    {
+     "id": "b8",
+     "at": 665,
+     "until": 719,
+     "r": 8
+    }
+   ],
+   "lanes": [
+    {
+     "a": "b8",
+     "b": "b7",
+     "at": 156,
+     "until": 302
+    },
+    {
+     "a": "b8",
+     "b": "b9",
+     "at": 160,
+     "until": 302
+    },
+    {
+     "a": "b8",
+     "b": [
+      34,
+      0
+     ],
+     "at": 164,
+     "until": 302,
+     "color": "#F5C518"
+    }
+   ],
+   "rings": [
+    {
+     "id": "o3",
+     "at": 304,
+     "until": 474,
+     "color": "#FF4D4F"
+    },
+    {
+     "id": "o4",
+     "at": 304,
+     "until": 474,
+     "color": "#FF4D4F"
+    }
+   ],
+   "gaps": [
+    {
+     "a": "b8",
+     "b": "o3",
+     "at": 308,
+     "until": 450,
+     "warn": 99
+    },
+    {
+     "a": "b8",
+     "b": "o4",
+     "at": 308,
+     "until": 450,
+     "warn": 99
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      36,
+      20
+     ],
+     "to": [
+      44,
+      10
+     ],
+     "at": 456,
+     "dashed": true,
+     "until": 639
+    },
+    {
+     "from": [
+      48,
+      26
+     ],
+     "to": [
+      44.5,
+      10
+     ],
+     "at": 462,
+     "until": 639
+    }
+   ],
+   "cam": [
+    [
+     450,
+     34,
+     31,
+     1
+    ],
+    [
+     466,
+     44,
+     18,
+     1.45
+    ],
+    [
+     639,
+     44,
+     18,
+     1.45
+    ],
+    [
+     659,
+     34,
+     31,
+     1
+    ]
+   ],
+   "rewind": {
+    "at": 639,
+    "until": 661,
+    "to": 140
+   },
+   "chips": [
+    {
+     "text": "SEES GOAL · WING · CENTRE",
+     "at": 160,
+     "until": 302,
+     "color": "#F5C518"
+    },
+    {
+     "text": "WHO PRESSES HIM?",
+     "at": 306,
+     "until": 450,
+     "color": "#FF4D4F"
+    },
+    {
+     "text": "CB STEPS OUT → RUN BEHIND",
+     "at": 464,
+     "until": 639
+    }
+   ],
+   "from": 138,
+   "seg": "S2"
+  },
+  {
+   "type": "stats",
+   "header": "CHANCES CREATED · BY LANE",
+   "bars": [
+    {
+     "label": "Left wing",
+     "a": 12,
+     "max": 40,
+     "unit": "%"
+    },
+    {
+     "label": "Left half-space",
+     "a": 27,
+     "max": 40,
+     "unit": "%",
+     "hl": true
+    },
+    {
+     "label": "Centre",
+     "a": 19,
+     "max": 40,
+     "unit": "%"
+    },
+    {
+     "label": "Right half-space",
+     "a": 31,
+     "max": 40,
+     "unit": "%",
+     "hl": true
+    },
+    {
+     "label": "Right wing",
+     "a": 11,
+     "max": 40,
+     "unit": "%"
+    }
+   ],
+   "from": 937,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "In build-up, one player between the lines in each half-space. Always.",
+   "from": 1082,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1251,
+   "seg": "S9"
+  }
+ ]
+}

@@ -1,0 +1,345 @@
+{
+ "id": "v47",
+ "title": "Press Resistance: Turning Under Pressure",
+ "cover": "PRESSED FROM *BEHIND*?",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 2.262,
+   "en": "Pressed from behind. Now what?",
+   "ar": "تحت الضغط من الخلف… والآن ماذا؟"
+  },
+  {
+   "id": "S2",
+   "start": 3.962,
+   "end": 8.634,
+   "en": "Press-resistant midfielders keep the ball when pressure arrives from behind.",
+   "ar": "لاعبو الوسط المقاومون للضغط يحتفظون بالكرة عندما يأتي الضغط من الخلف."
+  },
+  {
+   "id": "S3",
+   "start": 10.334,
+   "end": 16.286,
+   "en": "The secret is the first touch: away from pressure, into space, before the defender arrives.",
+   "ar": "السرّ في اللمسة الأولى: بعيدًا عن الضغط، في المساحة، قبل وصول المدافع."
+  },
+  {
+   "id": "S4",
+   "start": 17.986,
+   "end": 23.362,
+   "en": "Rewind it. Watch the scan. He knows where the presser is before the ball arrives.",
+   "ar": "أعد اللقطة وراقب المسح البصري: يعرف مكان الضاغط قبل وصول الكرة."
+  },
+  {
+   "id": "S5",
+   "start": 25.062,
+   "end": 30.139,
+   "en": "Compare two midfielders. One keeps the ball under pressure. One gives it away.",
+   "ar": "قارن بين لاعبَي وسط: أحدهما يحتفظ بالكرة تحت الضغط، والآخر يفقدها."
+  },
+  {
+   "id": "S6",
+   "start": 31.839,
+   "end": 36.853,
+   "en": "And who wants the ball when the pressure's on? Count the passes received under pressure.",
+   "ar": "ومن يطلب الكرة تحت الضغط؟ احسب التمريرات المستلمة تحت الضغط."
+  },
+  {
+   "id": "S7",
+   "start": 38.553,
+   "end": 40.281,
+   "en": "Scan. Open. Escape.",
+   "ar": "امسح، افتح جسدك، وانطلق."
+  },
+  {
+   "id": "S8",
+   "start": 41.981,
+   "end": 47.463,
+   "en": "Train it in tight rondos with a defender behind the receiver. Touch away, then play.",
+   "ar": "درّبها في روندو ضيّق مع مدافع خلف المستلم: لمسة بعيدًا، ثم مرّر."
+  },
+  {
+   "id": "S9",
+   "start": 49.163,
+   "end": 54.603,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football.",
+   "ar": "تريد تطبيق هذا مع فريقك؟ احجز جلسة تدريب عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "PRESSED FROM *BEHIND*. NOW WHAT?",
+   "kicker": "PLAYER ANALYSIS",
+   "size": 112,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "*PRESS* RESISTANCE",
+   "view": [
+    24,
+    84
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "moves": {
+    "b8": [
+     [
+      0,
+      44,
+      52
+     ],
+     [
+      30,
+      44,
+      52
+     ],
+     [
+      52,
+      52,
+      44
+     ],
+     [
+      70,
+      54,
+      36
+     ]
+    ],
+    "o6": [
+     [
+      0,
+      42,
+      38
+     ],
+     [
+      10,
+      42,
+      38
+     ],
+     [
+      40,
+      43,
+      48
+     ],
+     [
+      60,
+      46,
+      46
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b5"
+    ],
+    [
+     10,
+     "b5"
+    ],
+    [
+     30,
+     "b8"
+    ],
+    [
+     70,
+     "b8"
+    ]
+   ],
+   "ramp": [
+    [
+     0,
+     0
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     70,
+     38
+    ],
+    [
+     90,
+     58
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      44,
+      85
+     ],
+     "to": [
+      44,
+      53
+     ],
+     "at": 10
+    },
+    {
+     "from": [
+      44,
+      52
+     ],
+     "to": [
+      53,
+      40
+     ],
+     "at": 60,
+     "dashed": true,
+     "color": "#F5C518"
+    }
+   ],
+   "rewind": {
+    "at": 354,
+    "until": 374,
+    "to": 0
+   },
+   "shadows": [
+    {
+     "from": "b8",
+     "to": [
+      28,
+      46
+     ],
+     "at": 376
+    },
+    {
+     "from": "b8",
+     "to": [
+      58,
+      52
+     ],
+     "at": 386
+    }
+   ],
+   "spot": [
+    {
+     "id": "b8",
+     "at": 374,
+     "r": 8
+    }
+   ],
+   "pens": [
+    {
+     "id": "o6",
+     "at": 30,
+     "color": "#FF4D4F",
+     "until": 354
+    }
+   ],
+   "chips": [
+    {
+     "text": "FIRST TOUCH AWAY ✓",
+     "at": 66,
+     "color": "#22D3EE",
+     "until": 354
+    },
+    {
+     "text": "SCAN · SCAN",
+     "at": 380,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 96,
+   "seg": "S2"
+  },
+  {
+   "type": "versus",
+   "header": "UNDER *PRESSURE*",
+   "labels": [
+    "Ball retention under pressure",
+    "Turns completed / 90",
+    "Dispossessed / 90"
+   ],
+   "units": [
+    "%",
+    "",
+    ""
+   ],
+   "dp": [
+    0,
+    1,
+    1
+   ],
+   "win": [
+    0,
+    0,
+    0
+   ],
+   "a": {
+    "name": "PLAYER A",
+    "sub": "Press-resistant",
+    "rows": [
+     91,
+     6.4,
+     0.6
+    ]
+   },
+   "b": {
+    "name": "PLAYER B",
+    "sub": "Under pressure",
+    "rows": [
+     78,
+     2.1,
+     2.2
+    ]
+   },
+   "from": 624,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "PASSES RECEIVED UNDER PRESSURE / 90",
+   "bars": [
+    {
+     "label": "Player A",
+     "a": 14.2,
+     "max": 16,
+     "dp": 1,
+     "hl": true
+    },
+    {
+     "label": "Player B",
+     "a": 6.0,
+     "max": 16,
+     "dp": 1,
+     "color": "#FF4D4F"
+    }
+   ],
+   "from": 793,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "SCAN. *OPEN.* ESCAPE.",
+   "size": 136,
+   "from": 961,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Tight rondos with a defender behind the receiver. Touch away, then play.",
+   "from": 1047,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1226,
+   "seg": "S9"
+  }
+ ]
+}

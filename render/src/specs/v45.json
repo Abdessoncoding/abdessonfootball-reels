@@ -1,0 +1,293 @@
+{
+ "id": "v45",
+ "title": "Scouting a Centre-Back",
+ "cover": "SCOUTING A *CENTRE-BACK*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.457,
+   "en": "What makes a great centre-back? It depends on your line.",
+   "ar": "ما الذي يصنع قلب دفاع ممتازًا؟ الجواب يعتمد على خطّك الدفاعي."
+  },
+  {
+   "id": "S2",
+   "start": 5.157,
+   "end": 11.045,
+   "en": "Scouts check six things: duels, aerials, pace, passing, line-breaking, and positioning.",
+   "ar": "الكشّافون يتحققون من ستة أشياء: الصراعات، الكرات الهوائية، السرعة، التمرير، كسر الخطوط، والتمركز."
+  },
+  {
+   "id": "S3",
+   "start": 12.745,
+   "end": 15.838,
+   "en": "Player A wins headers and duels. But he's slow.",
+   "ar": "اللاعب أ يكسب الرأسيات والصراعات، لكنه بطيء."
+  },
+  {
+   "id": "S4",
+   "start": 17.538,
+   "end": 22.935,
+   "en": "Against a high line, slow is a problem. Ball over the top, and he loses the race.",
+   "ar": "أمام خط متقدّم، البطء مشكلة: كرة فوق الدفاع، ويخسر السباق."
+  },
+  {
+   "id": "S5",
+   "start": 24.635,
+   "end": 28.241,
+   "en": "Player B: quicker, a better passer, but weaker in the air.",
+   "ar": "اللاعب ب: أسرع، وممرّر أفضل، لكنه أضعف في الكرات الهوائية."
+  },
+  {
+   "id": "S6",
+   "start": 29.941,
+   "end": 35.722,
+   "en": "So the right signing depends on your line height. High line: pace. Low block: aerials.",
+   "ar": "إذن الصفقة الصحيحة تعتمد على ارتفاع خطّك: خط متقدّم يحتاج السرعة، وتكتّل منخفض يحتاج الكرات الهوائية."
+  },
+  {
+   "id": "S7",
+   "start": 37.422,
+   "end": 41.113,
+   "en": "Then watch him without the ball. That's where centre-backs are made.",
+   "ar": "ثم شاهده من دون الكرة، فهناك يُصنع قلب الدفاع."
+  },
+  {
+   "id": "S8",
+   "start": 42.813,
+   "end": 47.165,
+   "en": "Match the centre-back to your line height. Then watch him without the ball.",
+   "ar": "طابق قلب الدفاع مع ارتفاع خطّك، ثم شاهده من دون الكرة."
+  },
+  {
+   "id": "S9",
+   "start": 48.865,
+   "end": 55.179,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "WHAT MAKES A *GREAT* CENTRE-BACK?",
+   "kicker": "RECRUITMENT",
+   "size": 110,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "radar",
+   "header": "THE *CB PROFILE*",
+   "axes": [
+    "Duels",
+    "Aerials",
+    "Pace",
+    "Passing",
+    "Line-breaking",
+    "Positioning"
+   ],
+   "a": {
+    "name": "PLAYER A",
+    "vals": [
+     84,
+     91,
+     48,
+     62,
+     40,
+     77
+    ]
+   },
+   "from": 126,
+   "seg": "S2"
+  },
+  {
+   "type": "board",
+   "header": "HIGH LINE: *THE RACE*",
+   "view": [
+    0,
+    60
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "dir": "down",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "moves": {
+    "b4": [
+     [
+      0,
+      30,
+      34
+     ],
+     [
+      12,
+      30,
+      34
+     ],
+     [
+      56,
+      34,
+      14
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      34,
+      36
+     ],
+     [
+      12,
+      34,
+      36
+     ],
+     [
+      56,
+      35,
+      10
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     40,
+     60
+    ],
+    [
+     12,
+     40,
+     60
+    ],
+    [
+     48,
+     35,
+     12
+    ],
+    [
+     56,
+     "o9"
+    ],
+    [
+     70,
+     "o9"
+    ]
+   ],
+   "ramp": [
+    [
+     0,
+     0
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     70,
+     36
+    ],
+    [
+     90,
+     56
+    ]
+   ],
+   "gaps": [
+    {
+     "a": "b4",
+     "b": "o9",
+     "at": 20,
+     "warn": 3
+    }
+   ],
+   "pens": [
+    {
+     "id": "b4",
+     "at": 6,
+     "color": "#FF4D4F"
+    }
+   ],
+   "chips": [
+    {
+     "text": "LOSES THE FOOT RACE",
+     "at": 60,
+     "color": "#FF4D4F"
+    }
+   ],
+   "from": 435,
+   "seg": "S4"
+  },
+  {
+   "type": "radar",
+   "header": "A vs *B*",
+   "axes": [
+    "Duels",
+    "Aerials",
+    "Pace",
+    "Passing",
+    "Line-breaking",
+    "Positioning"
+   ],
+   "a": {
+    "name": "PLAYER A",
+    "vals": [
+     84,
+     91,
+     48,
+     62,
+     40,
+     77
+    ]
+   },
+   "b": {
+    "name": "PLAYER B",
+    "vals": [
+     70,
+     58,
+     86,
+     84,
+     79,
+     72
+    ]
+   },
+   "bAt": 6,
+   "from": 613,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "HIGH LINE → *PACE*",
+   "size": 136,
+   "sub": "Low block → aerials",
+   "from": 746,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "WATCH HIM *WITHOUT* THE BALL.",
+   "size": 116,
+   "from": 933,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Match the centre-back to your line height. Then watch him without the ball.",
+   "from": 1067,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1219,
+   "seg": "S9"
+  }
+ ]
+}

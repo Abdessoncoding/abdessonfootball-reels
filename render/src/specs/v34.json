@@ -1,0 +1,629 @@
+{
+ "id": "v34",
+ "title": "Inverted Winger vs Traditional Winger",
+ "cover": "CUT INSIDE OR *GO OUTSIDE*?",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.715,
+   "en": "Cut inside, or go outside? Two kinds of winger, two different weapons.",
+   "ar": "يدخل إلى العمق أم يذهب للخارج؟ نوعان من الأجنحة وسلاحان مختلفان."
+  },
+  {
+   "id": "S2",
+   "start": 5.98,
+   "end": 11.249,
+   "en": "A traditional winger stays wide, beats the full-back on the outside, and crosses.",
+   "ar": "الجناح التقليدي يبقى على الطرف، يتجاوز الظهير من الخارج ويرسل العرضية."
+  },
+  {
+   "id": "S3",
+   "start": 12.514,
+   "end": 18.381,
+   "en": "An inverted winger plays on his weaker side, and cuts inside onto his stronger foot to shoot.",
+   "ar": "الجناح المقلوب يلعب على جهة قدمه الأضعف، ويدخل إلى العمق نحو قدمه الأقوى ليسدّد."
+  },
+  {
+   "id": "S4",
+   "start": 19.645,
+   "end": 24.317,
+   "en": "The data shows two jobs: one creates crosses, the other creates shots.",
+   "ar": "البيانات تُظهر مهمتين: واحد يصنع العرضيات، والآخر يصنع التسديدات."
+  },
+  {
+   "id": "S5",
+   "start": 25.582,
+   "end": 30.83,
+   "en": "And when the inverted winger cuts in, he opens the flank for the full-back to overlap.",
+   "ar": "وعندما يدخل الجناح المقلوب إلى العمق، يفتح الرواق للظهير ليتداخل من الخارج."
+  },
+  {
+   "id": "S6",
+   "start": 32.094,
+   "end": 38.409,
+   "en": "To defend him, show him outside, onto his weaker foot. Block the inside lane with your body.",
+   "ar": "للدفاع ضدّه، وجّهه إلى الخارج نحو قدمه الأضعف، وأغلق الممر الداخلي بجسمك."
+  },
+  {
+   "id": "S7",
+   "start": 39.674,
+   "end": 41.252,
+   "en": "Show him his weak foot.",
+   "ar": "وجّهه نحو قدمه الضعيفة."
+  },
+  {
+   "id": "S8",
+   "start": 42.517,
+   "end": 48.021,
+   "en": "Scout the winger's strong foot before the game. It tells your full-back which way to show him.",
+   "ar": "اعرف القدم القوية للجناح قبل المباراة، فهي تخبر ظهيرك إلى أين يوجّهه."
+  },
+  {
+   "id": "S9",
+   "start": 49.285,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "CUT INSIDE OR *GO OUTSIDE*?",
+   "kicker": "PLAYER ROLES",
+   "size": 116,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "THE *TRADITIONAL* WINGER",
+   "view": [
+    0,
+    50
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down",
+    "block": "low"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      60,
+      24
+     ],
+     [
+      10,
+      60,
+      24
+     ],
+     [
+      44,
+      65,
+      5
+     ]
+    ],
+    "o3": [
+     [
+      0,
+      61,
+      20
+     ],
+     [
+      30,
+      60,
+      14
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     46,
+     "b7"
+    ],
+    [
+     62,
+     36,
+     7
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      60,
+      24
+     ],
+     "to": [
+      65,
+      6
+     ],
+     "at": 10,
+     "dashed": true
+    },
+    {
+     "from": [
+      65,
+      5
+     ],
+     "to": [
+      36,
+      7
+     ],
+     "at": 46,
+     "ctrl": [
+      52,
+      0
+     ],
+     "color": "#F5C518"
+    }
+   ],
+   "pens": [
+    {
+     "id": "b7",
+     "at": 6
+    }
+   ],
+   "chips": [
+    {
+     "text": "OUTSIDE → CROSS",
+     "at": 20,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 147,
+   "seg": "S2"
+  },
+  {
+   "type": "board",
+   "header": "THE *INVERTED* WINGER",
+   "view": [
+    0,
+    50
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down",
+    "block": "low"
+   },
+   "moves": {
+    "b11": [
+     [
+      0,
+      8,
+      24
+     ],
+     [
+      10,
+      8,
+      24
+     ],
+     [
+      42,
+      24,
+      17
+     ]
+    ],
+    "o2": [
+     [
+      0,
+      7,
+      20
+     ],
+     [
+      30,
+      12,
+      21
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b11"
+    ],
+    [
+     44,
+     "b11"
+    ],
+    [
+     56,
+     31,
+     0
+    ]
+   ],
+   "ramp": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     40
+    ],
+    [
+     80,
+     52
+    ],
+    [
+     100,
+     72
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      8,
+      24
+     ],
+     "to": [
+      23.5,
+      17.5
+     ],
+     "at": 10,
+     "dashed": true,
+     "ctrl": [
+      12,
+      16
+     ]
+    },
+    {
+     "from": [
+      24,
+      17
+     ],
+     "to": [
+      31,
+      0.5
+     ],
+     "at": 72,
+     "color": "#F5C518"
+    }
+   ],
+   "pens": [
+    {
+     "id": "b11",
+     "at": 8
+    }
+   ],
+   "shake": [
+    86
+   ],
+   "chips": [
+    {
+     "text": "INSIDE → STRONG FOOT → SHOT",
+     "at": 30,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 310,
+   "seg": "S3"
+  },
+  {
+   "type": "versus",
+   "header": "TWO WINGERS, *TWO JOBS*",
+   "labels": [
+    "Crosses / 90",
+    "Shots / 90",
+    "xG + xA / 90"
+   ],
+   "units": [
+    "",
+    "",
+    ""
+   ],
+   "dp": [
+    1,
+    1,
+    2
+   ],
+   "win": [
+    0,
+    1,
+    1
+   ],
+   "a": {
+    "name": "TRADITIONAL",
+    "sub": "Stays wide",
+    "rows": [
+     6.1,
+     1.2,
+     0.31
+    ]
+   },
+   "b": {
+    "name": "INVERTED",
+    "sub": "Cuts inside",
+    "rows": [
+     1.8,
+     3.4,
+     0.46
+    ]
+   },
+   "from": 488,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "HE CUTS IN → *FB OVERLAPS*",
+   "view": [
+    0,
+    70
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down",
+    "block": "low"
+   },
+   "moves": {
+    "b11": [
+     [
+      0,
+      8,
+      24
+     ],
+     [
+      6,
+      8,
+      24
+     ],
+     [
+      34,
+      22,
+      18
+     ]
+    ],
+    "b3": [
+     [
+      0,
+      7,
+      67.6
+     ],
+     [
+      6,
+      7,
+      67.6
+     ],
+     [
+      50,
+      5,
+      16
+     ]
+    ],
+    "o2": [
+     [
+      0,
+      7,
+      20
+     ],
+     [
+      30,
+      13,
+      21
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b11"
+    ],
+    [
+     36,
+     "b11"
+    ],
+    [
+     52,
+     5.5,
+     16.5
+    ],
+    [
+     54,
+     "b3"
+    ],
+    [
+     80,
+     "b3"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      7,
+      67
+     ],
+     "to": [
+      5,
+      17
+     ],
+     "at": 6,
+     "dashed": true,
+     "frames": 14
+    },
+    {
+     "from": [
+      22,
+      18
+     ],
+     "to": [
+      5.5,
+      16.5
+     ],
+     "at": 36
+    }
+   ],
+   "zones": [
+    {
+     "x": 0,
+     "y": 8,
+     "w": 12,
+     "h": 26,
+     "at": 30,
+     "color": "#22D3EE",
+     "fill": 0.15,
+     "label": "OPEN"
+    }
+   ],
+   "pens": [
+    {
+     "id": "b3",
+     "at": 50
+    }
+   ],
+   "from": 637,
+   "seg": "S5"
+  },
+  {
+   "type": "board",
+   "header": "DEFEND IT: *SHOW HIM OUTSIDE*",
+   "view": [
+    0,
+    50
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down",
+    "block": "low"
+   },
+   "moves": {
+    "b11": [
+     [
+      0,
+      8,
+      26
+     ],
+     [
+      20,
+      8,
+      26
+     ],
+     [
+      46,
+      5,
+      12
+     ]
+    ],
+    "o2": [
+     [
+      0,
+      7,
+      20
+     ],
+     [
+      16,
+      12,
+      23
+     ],
+     [
+      46,
+      8,
+      14
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b11"
+    ],
+    [
+     60,
+     "b11"
+    ]
+   ],
+   "shadows": [
+    {
+     "from": "o2",
+     "to": [
+      26,
+      18
+     ],
+     "at": 16
+    }
+   ],
+   "lanes": [
+    {
+     "a": "b11",
+     "b": [
+      24,
+      17
+     ],
+     "at": 20,
+     "blocked": true
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      8,
+      26
+     ],
+     "to": [
+      5,
+      13
+     ],
+     "at": 22,
+     "dashed": true,
+     "color": "#FF4D4F"
+    }
+   ],
+   "chips": [
+    {
+     "text": "INSIDE LANE BLOCKED",
+     "at": 24,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 799,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "SHOW HIM HIS *WEAK* FOOT.",
+   "size": 124,
+   "from": 989,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Scout the winger's strong foot. It tells your full-back which way to show him.",
+   "from": 1060,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1229,
+   "seg": "S9"
+  }
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "id": "v33",
+ "title": "Box Occupation: 5 Zones on Every Cross",
+ "cover": "ONE CROSS. *FIVE* ZONES.",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.862,
+   "en": "One cross. Five zones. Most teams fill only two.",
+   "ar": "عرضية واحدة، وخمس مناطق، ومعظم الفرق تملأ اثنتين فقط."
+  },
+  {
+   "id": "S2",
+   "start": 5.351,
+   "end": 9.745,
+   "en": "When the ball goes wide, most teams send everyone to the same spot.",
+   "ar": "عندما تذهب الكرة إلى الطرف، ترسل معظم الفرق الجميع إلى المكان نفسه."
+  },
+  {
+   "id": "S3",
+   "start": 11.234,
+   "end": 18.402,
+   "en": "Elite teams fill five zones: near post, far post, penalty spot, the cutback, and the edge of the box.",
+   "ar": "الفرق النخبوية تملأ خمس مناطق: القائم القريب، القائم البعيد، نقطة الجزاء، منطقة الإرجاع، وحافة المنطقة."
+  },
+  {
+   "id": "S4",
+   "start": 19.89,
+   "end": 24.413,
+   "en": "Each runner has one job. And timing matters: arrive, don't wait.",
+   "ar": "لكل راكض مهمة واحدة. والتوقيت مهم: اصل، لا تنتظر."
+  },
+  {
+   "id": "S5",
+   "start": 25.902,
+   "end": 30.36,
+   "en": "Replay it. The goal comes from the zone nobody marks: the cutback.",
+   "ar": "أعد اللقطة: الهدف يأتي من المنطقة التي لا يراقبها أحد، منطقة الإرجاع."
+  },
+  {
+   "id": "S6",
+   "start": 31.849,
+   "end": 35.86,
+   "en": "Analysts count how many zones are filled at the moment of each cross.",
+   "ar": "المحلّلون يحسبون عدد المناطق المشغولة لحظة كل عرضية."
+  },
+  {
+   "id": "S7",
+   "start": 37.348,
+   "end": 40.335,
+   "en": "Five zones. Five jobs. Every cross.",
+   "ar": "خمس مناطق، خمس مهام، في كل عرضية."
+  },
+  {
+   "id": "S8",
+   "start": 41.823,
+   "end": 47.797,
+   "en": "Train crossing drills with five runners and five zones. Score only from a filled zone.",
+   "ar": "درّب العرضيات بخمسة راكضين وخمس مناطق. لا يُحتسب الهدف إلا من منطقة مشغولة."
+  },
+  {
+   "id": "S9",
+   "start": 49.285,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "ONE CROSS. *FIVE* ZONES.",
+   "kicker": "ATTACKING THE BOX",
+   "size": 128,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "EVERYONE IN *ONE ZONE*",
+   "view": [
+    0,
+    40
+   ],
+   "maxH": 720,
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down",
+    "block": "low"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      62,
+      14
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      18
+     ],
+     [
+      30,
+      35,
+      9
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      22,
+      30
+     ],
+     [
+      34,
+      33,
+      10
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      30
+     ],
+     [
+      34,
+      37,
+      10
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      12,
+      20
+     ],
+     [
+      34,
+      31,
+      9
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     60,
+     "b7"
+    ]
+   ],
+   "pens": [
+    {
+     "pos": [
+      34,
+      9.5
+     ],
+     "at": 36,
+     "r": 5,
+     "color": "#FF4D4F"
+    }
+   ],
+   "chips": [
+    {
+     "text": "4 RUNNERS · 1 ZONE ✕",
+     "at": 40,
+     "color": "#FF4D4F"
+    }
+   ],
+   "from": 131,
+   "seg": "S2"
+  },
+  {
+   "type": "board",
+   "header": "THE *5 ZONES*",
+   "view": [
+    0,
+    40
+   ],
+   "maxH": 720,
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down",
+    "block": "low"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      62,
+      14
+     ]
+    ],
+    "b9": [
+     [
+      7,
+      34,
+      18
+     ],
+     [
+      239,
+      41,
+      4
+     ]
+    ],
+    "b11": [
+     [
+      13,
+      12,
+      20
+     ],
+     [
+      239,
+      26,
+      4
+     ]
+    ],
+    "b10": [
+     [
+      19,
+      22,
+      30
+     ],
+     [
+      243,
+      34,
+      10
+     ]
+    ],
+    "b8": [
+     [
+      25,
+      46,
+      30
+     ],
+     [
+      249,
+      43,
+      13.5
+     ]
+    ],
+    "b6": [
+     [
+      31,
+      34,
+      40
+     ],
+     [
+      253,
+      34,
+      19.5
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     253,
+     "b7"
+    ],
+    [
+     265,
+     62,
+     4
+    ],
+    [
+     267,
+     "b7"
+    ],
+    [
+     279,
+     43,
+     13.5
+    ],
+    [
+     281,
+     "b8"
+    ],
+    [
+     291,
+     "b8"
+    ],
+    [
+     301,
+     36,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "x": 38,
+     "y": 1.5,
+     "w": 7,
+     "h": 5,
+     "at": 9,
+     "color": "#F5C518",
+     "fill": 0.2,
+     "label": "NEAR"
+    },
+    {
+     "x": 23,
+     "y": 1.5,
+     "w": 7,
+     "h": 5,
+     "at": 19,
+     "color": "#F5C518",
+     "fill": 0.2,
+     "label": "FAR"
+    },
+    {
+     "x": 31,
+     "y": 7.5,
+     "w": 6,
+     "h": 5,
+     "at": 29,
+     "color": "#F5C518",
+     "fill": 0.2,
+     "label": "SPOT"
+    },
+    {
+     "x": 39,
+     "y": 11,
+     "w": 8,
+     "h": 5,
+     "at": 39,
+     "color": "#22D3EE",
+     "fill": 0.22,
+     "label": "CUT"
+    },
+    {
+     "x": 28,
+     "y": 17,
+     "w": 12,
+     "h": 5,
+     "at": 49,
+     "color": "#F5C518",
+     "fill": 0.2,
+     "label": "EDGE"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      62,
+      14
+     ],
+     "to": [
+      62,
+      5
+     ],
+     "at": 253,
+     "dashed": true
+    },
+    {
+     "from": [
+      62,
+      4.5
+     ],
+     "to": [
+      43,
+      13.5
+     ],
+     "at": 267,
+     "color": "#F5C518"
+    },
+    {
+     "from": [
+      43,
+      13
+     ],
+     "to": [
+      36,
+      0.5
+     ],
+     "at": 291,
+     "color": "#F5C518"
+    }
+   ],
+   "shake": [
+    299
+   ],
+   "tilt": [
+    [
+     3,
+     0
+    ],
+    [
+     43,
+     24
+    ],
+    [
+     370,
+     24
+    ],
+    [
+     380,
+     0
+    ]
+   ],
+   "var": {
+    "at": 374,
+    "src": 259,
+    "label": "VAR · THE CUTBACK"
+   },
+   "chips": [
+    {
+     "text": "NEAR · FAR · SPOT · CUT · EDGE",
+     "at": 51,
+     "color": "#F5C518",
+     "until": 279
+    },
+    {
+     "text": "GOAL FROM THE CUTBACK",
+     "at": 301,
+     "color": "#22D3EE"
+    }
+   ],
+   "from": 278,
+   "seg": "S3"
+  },
+  {
+   "type": "stats",
+   "header": "ZONES FILLED PER CROSS",
+   "bars": [
+    {
+     "label": "Your team",
+     "a": 2.1,
+     "max": 5,
+     "dp": 1,
+     "color": "#FF4D4F"
+    },
+    {
+     "label": "Elite average",
+     "a": 4.2,
+     "max": 5,
+     "dp": 1,
+     "hl": true
+    }
+   ],
+   "from": 793,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "NEAR. FAR. SPOT. *CUTBACK.* EDGE.",
+   "size": 104,
+   "from": 931,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Crossing drills: five runners, five zones. Score only from a filled zone.",
+   "from": 1043,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1229,
+   "seg": "S9"
+  }
+ ]
+}

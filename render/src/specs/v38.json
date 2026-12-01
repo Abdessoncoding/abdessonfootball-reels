@@ -1,0 +1,405 @@
+{
+ "id": "v38",
+ "title": "The One-Two: Give, Go, Get It Back",
+ "cover": "THE *ONE-TWO*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 1.707,
+   "en": "Give it. Go. Get it back.",
+   "ar": "مرّرها، انطلق، واستعدها."
+  },
+  {
+   "id": "S2",
+   "start": 3.407,
+   "end": 8.122,
+   "en": "The one-two: pass, sprint past your defender, and get the ball straight back.",
+   "ar": "التمريرة الثنائية: مرّر، اركض متجاوزًا مدافعك، واستلم الكرة مباشرة."
+  },
+  {
+   "id": "S3",
+   "start": 9.822,
+   "end": 14.75,
+   "en": "It beats a defender who watches the ball. The moment he turns his head, you're gone.",
+   "ar": "تهزم المدافع الذي يراقب الكرة. لحظة يدير رأسه، تكون قد رحلت."
+  },
+  {
+   "id": "S4",
+   "start": 16.45,
+   "end": 20.781,
+   "en": "The wall player's job: one touch, firm, into space, not to feet.",
+   "ar": "مهمة اللاعب الجدار: لمسة واحدة، قوية، في المساحة لا في القدم."
+  },
+  {
+   "id": "S5",
+   "start": 22.481,
+   "end": 25.894,
+   "en": "Elite possession teams complete more than twice as many.",
+   "ar": "فرق الاستحواذ النخبوية تُكمل أكثر من ضعفها."
+  },
+  {
+   "id": "S6",
+   "start": 27.594,
+   "end": 33.269,
+   "en": "Best place to use it: just outside the box, where defenders can't afford to dive in.",
+   "ar": "أفضل مكان لاستخدامها: خارج المنطقة مباشرة، حيث لا يستطيع المدافعون المجازفة."
+  },
+  {
+   "id": "S7",
+   "start": 34.969,
+   "end": 39.065,
+   "en": "Or the advanced version: the wall finds a third runner instead.",
+   "ar": "أو النسخة المتقدمة: الجدار يجد راكضًا ثالثًا بدلًا من الإعادة."
+  },
+  {
+   "id": "S8",
+   "start": 40.765,
+   "end": 44.583,
+   "en": "Train one-twos with a rule: the wall gets one touch only.",
+   "ar": "درّب التمريرات الثنائية بقاعدة: الجدار له لمسة واحدة فقط."
+  },
+  {
+   "id": "S9",
+   "start": 46.283,
+   "end": 51.723,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football.",
+   "ar": "تريد تطبيق هذا مع فريقك؟ احجز جلسة تدريب عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "GIVE IT. *GO.* GET IT BACK.",
+   "kicker": "COMBINATIONS",
+   "size": 124,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "THE *ONE-TWO*",
+   "view": [
+    10,
+    60
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "moves": {
+    "b8": [
+     [
+      0,
+      46,
+      44
+     ],
+     [
+      10,
+      46,
+      44
+     ],
+     [
+      40,
+      46,
+      22
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      36,
+      32
+     ]
+    ],
+    "o6": [
+     [
+      0,
+      42,
+      38
+     ],
+     [
+      18,
+      40,
+      36
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b8"
+    ],
+    [
+     8,
+     "b8"
+    ],
+    [
+     18,
+     "b9"
+    ],
+    [
+     26,
+     "b9"
+    ],
+    [
+     40,
+     46.5,
+     22.5
+    ],
+    [
+     42,
+     "b8"
+    ],
+    [
+     70,
+     "b8"
+    ]
+   ],
+   "ramp": [
+    [
+     0,
+     0
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     62,
+     34
+    ],
+    [
+     80,
+     52
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      46,
+      44
+     ],
+     "to": [
+      36.5,
+      33
+     ],
+     "at": 8
+    },
+    {
+     "from": [
+      46,
+      44
+     ],
+     "to": [
+      46,
+      23
+     ],
+     "at": 12,
+     "dashed": true
+    },
+    {
+     "from": [
+      36,
+      32
+     ],
+     "to": [
+      46.3,
+      23
+     ],
+     "at": 26,
+     "color": "#F5C518"
+    }
+   ],
+   "pens": [
+    {
+     "id": "b8",
+     "at": 50
+    }
+   ],
+   "var": {
+    "at": 170,
+    "src": 8,
+    "label": "REPLAY · HIS EYES"
+   },
+   "spot": [
+    {
+     "id": "o6",
+     "at": 164,
+     "r": 6,
+     "until": 224
+    }
+   ],
+   "chips": [
+    {
+     "text": "DEFENDER WATCHES THE BALL",
+     "at": 168,
+     "color": "#FF4D4F"
+    }
+   ],
+   "from": 82,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONE TOUCH. *INTO SPACE.*",
+   "size": 124,
+   "from": 408,
+   "seg": "S4"
+  },
+  {
+   "type": "stats",
+   "header": "ONE-TWOS COMPLETED / GAME",
+   "bars": [
+    {
+     "label": "Average team",
+     "a": 7,
+     "max": 22,
+     "color": "#7D8DB0"
+    },
+    {
+     "label": "Elite possession team",
+     "a": 19,
+     "max": 22,
+     "hl": true
+    }
+   ],
+   "from": 559,
+   "seg": "S5"
+  },
+  {
+   "type": "board",
+   "header": "EDGE OF THE *BOX*",
+   "view": [
+    0,
+    40
+   ],
+   "maxH": 720,
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down",
+    "block": "low"
+   },
+   "moves": {
+    "b10": [
+     [
+      0,
+      24,
+      24
+     ],
+     [
+      10,
+      24,
+      24
+     ],
+     [
+      34,
+      25,
+      11
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      31,
+      18
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b10"
+    ],
+    [
+     8,
+     "b10"
+    ],
+    [
+     16,
+     "b9"
+    ],
+    [
+     22,
+     "b9"
+    ],
+    [
+     34,
+     25.5,
+     11.5
+    ],
+    [
+     36,
+     "b10"
+    ],
+    [
+     42,
+     "b10"
+    ],
+    [
+     52,
+     32,
+     0
+    ]
+   ],
+   "cam": [
+    [
+     0,
+     34,
+     20,
+     1
+    ],
+    [
+     30,
+     28,
+     12,
+     1.5
+    ]
+   ],
+   "shake": [
+    52
+   ],
+   "chips": [
+    {
+     "text": "GIVE · GO · SHOOT",
+     "at": 20,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 687,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "OR FIND THE *THIRD MAN*.",
+   "size": 124,
+   "from": 871,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Train one-twos with one rule: the wall gets one touch only.",
+   "from": 1016,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1154,
+   "seg": "S9"
+  }
+ ]
+}

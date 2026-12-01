@@ -1,0 +1,362 @@
+{
+ "id": "v25",
+ "title": "Line-Breaking Passes",
+ "cover": "1 PASS. *6* PLAYERS OUT.",
+ "theme": "v2",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 2.817,
+   "en": "One pass. Six players out of the game.",
+   "ar": "تمريرة واحدة، وستة لاعبين خارج اللعب."
+  },
+  {
+   "id": "S2",
+   "start": 4.117,
+   "end": 8.341,
+   "en": "A line-breaking pass goes through a defensive line, not around it.",
+   "ar": "التمريرة الكاسرة للخطوط تمرّ عبر الخط الدفاعي، لا حوله."
+  },
+  {
+   "id": "S3",
+   "start": 9.641,
+   "end": 15.123,
+   "en": "Count the players it takes out: two strikers, four midfielders. Six, with one pass.",
+   "ar": "عُدّ اللاعبين الذين تتجاوزهم: مهاجمان وأربعة لاعبي وسط. ستة بتمريرة واحدة."
+  },
+  {
+   "id": "S4",
+   "start": 16.423,
+   "end": 20.882,
+   "en": "The receiver turns, and now it's your attackers against the back four.",
+   "ar": "المستلم يستدير، والآن مهاجموك أمام خط الدفاع الرباعي فقط."
+  },
+  {
+   "id": "S5",
+   "start": 22.182,
+   "end": 25.254,
+   "en": "Top teams play far more of them than everyone else.",
+   "ar": "الفرق الكبرى تلعب عددًا أكبر بكثير منها مقارنة بالجميع."
+  },
+  {
+   "id": "S6",
+   "start": 26.554,
+   "end": 32.229,
+   "en": "And analysts track who plays them. Two centre-backs: one breaks lines, one plays safe.",
+   "ar": "والمحلّلون يتابعون من يلعبها: قلبا دفاع، أحدهما يكسر الخطوط والآخر يلعب بأمان."
+  },
+  {
+   "id": "S7",
+   "start": 33.529,
+   "end": 40.142,
+   "en": "Pass completion can lie. Ninety-three percent sounds great, until half the passes go backwards.",
+   "ar": "نسبة التمرير قد تكذب: ثلاثة وتسعون بالمئة تبدو رائعة، حتى ترى أن نصف التمريرات للخلف."
+  },
+  {
+   "id": "S8",
+   "start": 41.442,
+   "end": 45.943,
+   "en": "Judge passers by the lines they break, not the percentage they complete.",
+   "ar": "احكم على الممرّرين بالخطوط التي يكسرونها، لا بالنسبة التي يكملونها."
+  },
+  {
+   "id": "S9",
+   "start": 47.243,
+   "end": 53.558,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "1 PASS. *6* PLAYERS OUT OF THE GAME.",
+   "kicker": "PASSING ANALYSIS",
+   "size": 104,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "THROUGH, NOT *AROUND*",
+   "view": [
+    12,
+    72
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "moves": {
+    "b6": [
+     [
+      0,
+      34,
+      62
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      18
+     ],
+     [
+      8,
+      34,
+      18
+     ],
+     [
+      30,
+      33,
+      31
+     ],
+     [
+      315,
+      33,
+      31
+     ],
+     [
+      351,
+      34,
+      20
+     ]
+    ],
+    "b7": [
+     [
+      317,
+      60,
+      21.4
+     ],
+     [
+      351,
+      52,
+      16
+     ]
+    ],
+    "b11": [
+     [
+      317,
+      8,
+      21.4
+     ],
+     [
+      351,
+      18,
+      16
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     32,
+     "b6"
+    ],
+    [
+     46,
+     "b9"
+    ],
+    [
+     351,
+     "b9"
+    ]
+   ],
+   "lines": [
+    {
+     "y": 56,
+     "at": 6,
+     "color": "#B9C8E6",
+     "label": "STRIKERS"
+    },
+    {
+     "y": 40,
+     "at": 10,
+     "color": "#B9C8E6",
+     "label": "MIDFIELD"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      62
+     ],
+     "to": [
+      33.2,
+      32
+     ],
+     "at": 32,
+     "color": "#F5C518",
+     "w": 7
+    },
+    {
+     "from": [
+      60,
+      21
+     ],
+     "to": [
+      52,
+      16.5
+     ],
+     "at": 317,
+     "dashed": true
+    },
+    {
+     "from": [
+      8,
+      21
+     ],
+     "to": [
+      18,
+      16.5
+     ],
+     "at": 317,
+     "dashed": true
+    }
+   ],
+   "dim": [
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "b5",
+    "b6",
+    "b7",
+    "b8",
+    "b9",
+    "b10",
+    "b11",
+    "o1",
+    "o2",
+    "o3",
+    "o4",
+    "o5"
+   ],
+   "dimAt": 141,
+   "cam": [
+    [
+     311,
+     34,
+     42,
+     1
+    ],
+    [
+     335,
+     34,
+     26,
+     1.4
+    ]
+   ],
+   "chips": [
+    {
+     "text": "6 PLAYERS BYPASSED",
+     "at": 145,
+     "color": "#F5C518",
+     "until": 311
+    },
+    {
+     "text": "ATTACK vs BACK FOUR",
+     "at": 327,
+     "color": "#22D3EE"
+    }
+   ],
+   "from": 100,
+   "seg": "S2"
+  },
+  {
+   "type": "stats",
+   "header": "LINE-BREAKING PASSES / GAME",
+   "bars": [
+    {
+     "label": "Bottom-half teams",
+     "a": 18,
+     "max": 36,
+     "color": "#7D8DB0"
+    },
+    {
+     "label": "Top-half teams",
+     "a": 31,
+     "max": 36,
+     "hl": true
+    }
+   ],
+   "from": 552,
+   "seg": "S5"
+  },
+  {
+   "type": "versus",
+   "header": "WHO *BREAKS* LINES?",
+   "labels": [
+    "Line-breaking passes / 90",
+    "Pass completion",
+    "Passes backwards"
+   ],
+   "units": [
+    "",
+    "%",
+    "%"
+   ],
+   "dp": [
+    1,
+    0,
+    0
+   ],
+   "win": [
+    0,
+    1,
+    0
+   ],
+   "a": {
+    "name": "CB A",
+    "sub": "Line breaker",
+    "rows": [
+     9.4,
+     87,
+     22
+    ]
+   },
+   "b": {
+    "name": "CB B",
+    "sub": "Safe passer",
+    "rows": [
+     3.1,
+     93,
+     48
+    ]
+   },
+   "from": 661,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "93% CAN *LIE*.",
+   "size": 170,
+   "sub": "Half the passes went backwards",
+   "from": 835,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Judge passers by the lines they break, not the percentage they complete.",
+   "from": 1033,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1178,
+   "seg": "S9"
+  }
+ ]
+}

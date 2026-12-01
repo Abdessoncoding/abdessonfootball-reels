@@ -1,0 +1,307 @@
+{
+ "id": "v48",
+ "title": "Positional Play: 5 Rules",
+ "cover": "POSITIONAL PLAY: *5 RULES*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 5.633,
+   "en": "Five rules of positional play. Master them, and pressing stops working against you.",
+   "ar": "خمس قواعد للعب التمركزي. أتقنها، ولن ينجح الضغط ضدّك."
+  },
+  {
+   "id": "S2",
+   "start": 7.196,
+   "end": 11.697,
+   "en": "Rule five: stretch the pitch. Someone always holds each touchline.",
+   "ar": "القاعدة الخامسة: وسّع الملعب. هناك دائمًا من يحتل كل خط تماس."
+  },
+  {
+   "id": "S3",
+   "start": 13.261,
+   "end": 18.615,
+   "en": "Rule four: never stand on the same line as a teammate, across or up the pitch.",
+   "ar": "الرابعة: لا تقف على الخط نفسه مع زميل، عرضيًا أو طوليًا."
+  },
+  {
+   "id": "S4",
+   "start": 20.178,
+   "end": 23.656,
+   "en": "Rule three: occupy the spaces between their lines.",
+   "ar": "الثالثة: احتل المساحات بين خطوطهم."
+  },
+  {
+   "id": "S5",
+   "start": 25.219,
+   "end": 29.528,
+   "en": "Rule two: create triangles, so there's always a third-man option.",
+   "ar": "الثانية: اصنع مثلثات، ليكون هناك دائمًا خيار اللاعب الثالث."
+  },
+  {
+   "id": "S6",
+   "start": 31.092,
+   "end": 35.465,
+   "en": "And rule one: find the free man. Move the ball until he appears.",
+   "ar": "والأولى: جِد اللاعب الحر. حرّك الكرة حتى يظهر."
+  },
+  {
+   "id": "S7",
+   "start": 37.028,
+   "end": 41.103,
+   "en": "Put them together, and the opponent can't press every option at once.",
+   "ar": "اجمعها معًا، ولن يستطيع الخصم الضغط على كل الخيارات في وقت واحد."
+  },
+  {
+   "id": "S8",
+   "start": 42.666,
+   "end": 47.786,
+   "en": "Use a lane grid in training. Two players in the same lane? Freeze and fix it.",
+   "ar": "استخدم شبكة ممرات في التدريب. لاعبان في الممر نفسه؟ أوقف اللعب وصحّح."
+  },
+  {
+   "id": "S9",
+   "start": 49.349,
+   "end": 55.6,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football.",
+   "ar": "تريد أن تدرّب عينك كمحلّل؟ ابدأ برنامج الإرشاد عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "5 RULES OF *POSITIONAL PLAY*",
+   "kicker": "COUNTDOWN",
+   "size": 110,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "rank",
+   "rank": 5,
+   "big": "STRETCH THE *PITCH*",
+   "kicker": "RULE",
+   "from": 177,
+   "seg": "S2"
+  },
+  {
+   "type": "rank",
+   "rank": 4,
+   "big": "NEVER THE *SAME LINE*",
+   "kicker": "RULE",
+   "from": 329,
+   "seg": "S3"
+  },
+  {
+   "type": "rank",
+   "rank": 3,
+   "big": "BETWEEN THE *LINES*",
+   "kicker": "RULE",
+   "from": 501,
+   "seg": "S4"
+  },
+  {
+   "type": "rank",
+   "rank": 2,
+   "big": "MAKE *TRIANGLES*",
+   "kicker": "RULE",
+   "from": 627,
+   "seg": "S5"
+  },
+  {
+   "type": "rank",
+   "rank": 1,
+   "big": "FIND THE *FREE MAN*",
+   "kicker": "RULE",
+   "from": 774,
+   "seg": "S6"
+  },
+  {
+   "type": "board",
+   "header": "ALL *5 RULES*",
+   "view": [
+    0,
+    70
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      66,
+      24
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      2,
+      24
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      44
+     ],
+     [
+      20,
+      48,
+      31
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      22,
+      44
+     ],
+     [
+      20,
+      20,
+      31
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      15.8
+     ],
+     [
+      20,
+      34,
+      22
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     24,
+     "b6"
+    ],
+    [
+     36,
+     "b8"
+    ],
+    [
+     70,
+     "b8"
+    ]
+   ],
+   "zones": [
+    {
+     "x": 13.84,
+     "y": 0,
+     "w": 11,
+     "h": 70,
+     "at": 4,
+     "color": "#F5C518",
+     "fill": 0.08,
+     "dashed": true
+    },
+    {
+     "x": 43.16,
+     "y": 0,
+     "w": 11,
+     "h": 70,
+     "at": 4,
+     "color": "#F5C518",
+     "fill": 0.08,
+     "dashed": true
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "w": 3.5,
+     "h": 70,
+     "at": 8,
+     "color": "#22D3EE",
+     "fill": 0.18
+    },
+    {
+     "x": 64.5,
+     "y": 0,
+     "w": 3.5,
+     "h": 70,
+     "at": 8,
+     "color": "#22D3EE",
+     "fill": 0.18
+    }
+   ],
+   "lanes": [
+    {
+     "a": "b6",
+     "b": "b8",
+     "at": 26,
+     "color": "#22D3EE"
+    },
+    {
+     "a": "b8",
+     "b": "b9",
+     "at": 30,
+     "color": "#22D3EE"
+    },
+    {
+     "a": "b9",
+     "b": "b6",
+     "at": 34,
+     "color": "#22D3EE"
+    }
+   ],
+   "pens": [
+    {
+     "id": "b8",
+     "at": 40
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     20
+    ]
+   ],
+   "chips": [
+    {
+     "text": "FREE MAN ✓",
+     "at": 42,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 923,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Use a lane grid. Two players in the same lane? Freeze and fix it.",
+   "from": 1064,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1231,
+   "seg": "S9"
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "id": "v51",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed4",
+ "title": "The 6-Second Rule",
+ "cover": "THE *6-SECOND* RULE",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.073,
+   "en": "You just lost the ball. You have six seconds."
+  },
+  {
+   "id": "S2",
+   "start": 4.777,
+   "end": 9.748,
+   "en": "The moment you lose it, the opponent is at his weakest. He's looking down, not up."
+  },
+  {
+   "id": "S3",
+   "start": 11.453,
+   "end": 16.765,
+   "en": "So the nearest three players jump on the ball at once. Ball, man and passing lane."
+  },
+  {
+   "id": "S4",
+   "start": 18.469,
+   "end": 23.952,
+   "en": "Watch it: the pass goes astray, and our eight, nine and ten close him in a triangle."
+  },
+  {
+   "id": "S5",
+   "start": 25.656,
+   "end": 29.56,
+   "en": "No forward pass is on. He turns back, and we win it again."
+  },
+  {
+   "id": "S6",
+   "start": 31.265,
+   "end": 36.278,
+   "en": "Teams that counter-press win the ball back far faster, and much closer to goal."
+  },
+  {
+   "id": "S7",
+   "start": 37.983,
+   "end": 42.292,
+   "en": "After six seconds, stop. If you haven't won it, drop into your shape."
+  },
+  {
+   "id": "S8",
+   "start": 43.997,
+   "end": 48.455,
+   "en": "Six seconds of fire, then back into shape. Train it with a stopwatch."
+  },
+  {
+   "id": "S9",
+   "start": 50.16,
+   "end": 55.6,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "YOU LOST IT. *6* SECONDS.",
+   "kicker": "COUNTER-PRESS",
+   "size": 118,
+   "count": {
+    "from": 6,
+    "to": 0,
+    "dur": 60,
+    "suffix": "s",
+    "top": 900
+   },
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "HE'S LOOKING *DOWN*, NOT UP.",
+   "size": 118,
+   "from": 116,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "BALL · MAN · *LANE*.",
+   "size": 124,
+   "sub": "The nearest three jump together",
+   "from": 283,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *TRIANGLE* CLOSES",
+   "view": [
+    4,
+    56
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b8": [
+     [
+      0,
+      46,
+      43.800000000000004
+     ],
+     [
+      26,
+      46,
+      43.800000000000004
+     ],
+     [
+      44,
+      42.9,
+      39.3
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      15.800000000000011
+     ],
+     [
+      26,
+      34,
+      15.800000000000011
+     ],
+     [
+      44,
+      41.5,
+      36.5
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      22,
+      43.800000000000004
+     ],
+     [
+      26,
+      22,
+      43.800000000000004
+     ],
+     [
+      44,
+      40.5,
+      38.4
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b8"
+    ],
+    [
+     8,
+     "b8"
+    ],
+    [
+     22,
+     "o6"
+    ],
+    [
+     258,
+     "o6"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      46,
+      43.800000000000004
+     ],
+     "to": [
+      42.6,
+      38.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "BALL LOST",
+     "at": 12,
+     "color": "#FF4D4F"
+    },
+    {
+     "text": "3 PLAYERS JUMP",
+     "at": 30,
+     "color": "#F5C518"
+    }
+   ],
+   "pens": [
+    {
+     "id": "o6",
+     "at": 32
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 459,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "NO WAY *FORWARD*",
+   "view": [
+    4,
+    56
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      34,
+      15.800000000000011
+     ],
+     [
+      26,
+      34,
+      15.800000000000011
+     ],
+     [
+      44,
+      42.5,
+      18.5
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      22,
+      43.800000000000004
+     ],
+     [
+      26,
+      22,
+      43.800000000000004
+     ],
+     [
+      48,
+      30,
+      30
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o6"
+    ],
+    [
+     8,
+     "o6"
+    ],
+    [
+     22,
+     "o4"
+    ],
+    [
+     52,
+     "o4"
+    ],
+    [
+     66,
+     "b9"
+    ],
+    [
+     270,
+     "b9"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      42,
+      38
+     ],
+     "to": [
+      44.6,
+      19.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      22,
+      43.800000000000004
+     ],
+     "to": [
+      30,
+      30
+     ],
+     "at": 26,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      44,
+      19
+     ],
+     "to": [
+      43.1,
+      19.1
+     ],
+     "at": 52,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "FORCED BACK",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "WON AGAIN ✓",
+     "at": 56,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    66
+   ],
+   "bursts": [
+    {
+     "at": 66,
+     "pos": [
+      43.1,
+      19.1
+     ]
+    }
+   ],
+   "from": 638,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "TIME TO WIN THE BALL BACK",
+   "bars": [
+    {
+     "label": "No counter-press",
+     "a": 14,
+     "max": 20,
+     "unit": "s"
+    },
+    {
+     "label": "Counter-press",
+     "a": 6,
+     "max": 20,
+     "unit": "s",
+     "hl": true
+    }
+   ],
+   "from": 779,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "AFTER 6: *DROP*.",
+   "size": 150,
+   "sub": "No win? Back into shape.",
+   "from": 947,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Six seconds of fire, then back into shape. Train it with a stopwatch.",
+   "from": 1097,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1251,
+   "seg": "S9"
+  }
+ ]
+}

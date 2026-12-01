@@ -1,0 +1,291 @@
+{
+ "id": "v06",
+ "title": "xG Explained: Why the Losing Team Played Better",
+ "cover": "xG: WHY THE *LOSER* WON",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.926,
+   "en": "They lost one-nil. The analyst says they were the better team.",
+   "ar": "خسروا بهدف دون رد، والمحلّل يقول إنهم كانوا الفريق الأفضل."
+  },
+  {
+   "id": "S2",
+   "start": 5.049,
+   "end": 8.1,
+   "en": "Here's why. Expected goals, or xG.",
+   "ar": "والسبب: الأهداف المتوقعة، أو xG."
+  },
+  {
+   "id": "S3",
+   "start": 9.223,
+   "end": 14.556,
+   "en": "Every shot gets a value from zero to one: how often that chance becomes a goal.",
+   "ar": "كل تسديدة تأخذ قيمة بين صفر وواحد: كم مرة تتحوّل هذه الفرصة إلى هدف."
+  },
+  {
+   "id": "S4",
+   "start": 15.68,
+   "end": 22.25,
+   "en": "A penalty is worth about 0.76. A shot from thirty metres, about 0.03.",
+   "ar": "ركلة الجزاء قيمتها نحو 0.76، وتسديدة من ثلاثين مترًا نحو 0.03."
+  },
+  {
+   "id": "S5",
+   "start": 23.374,
+   "end": 30.627,
+   "en": "Now the match. Blue: eighteen shots, 2.4 xG. Orange: four shots, 0.5.",
+   "ar": "الآن المباراة: الأزرق ثماني عشرة تسديدة و2.4 xG. البرتقالي أربع تسديدات و0.5."
+  },
+  {
+   "id": "S6",
+   "start": 31.75,
+   "end": 35.953,
+   "en": "Orange scored their one big chance. Blue missed all three of theirs.",
+   "ar": "البرتقالي سجّل فرصته الكبيرة الوحيدة، والأزرق أهدر فرصه الكبيرة الثلاث."
+  },
+  {
+   "id": "S7",
+   "start": 37.076,
+   "end": 41.236,
+   "en": "One result can be luck. Ten matches of xG is a trend.",
+   "ar": "نتيجة واحدة قد تكون حظًا، أما xG في عشر مباريات فهو اتجاه."
+  },
+  {
+   "id": "S8",
+   "start": 42.359,
+   "end": 48.162,
+   "en": "Judge the process, not just the score. Keep creating big chances and the goals will come.",
+   "ar": "احكم على الأداء لا على النتيجة وحدها. استمر في صناعة الفرص الكبيرة وستأتي الأهداف."
+  },
+  {
+   "id": "S9",
+   "start": 49.285,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "FULL TIME",
+   "big": "BLUE 0 – *1* ORANGE",
+   "size": 116,
+   "sub": "...but Blue played better?",
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "title",
+   "kicker": "EXPECTED GOALS",
+   "big": "*xG*",
+   "size": 300,
+   "from": 123,
+   "seg": "S2"
+  },
+  {
+   "type": "shotmap",
+   "header": "EVERY SHOT = A PROBABILITY",
+   "legend": true,
+   "stagger": 14,
+   "shots": [
+    {
+     "x": 34,
+     "y": 11,
+     "xg": 0.76,
+     "label": "0.76 PEN"
+    },
+    {
+     "x": 31,
+     "y": 31,
+     "xg": 0.03,
+     "label": "0.03"
+    },
+    {
+     "x": 43,
+     "y": 5.5,
+     "xg": 0.45,
+     "label": "0.45"
+    },
+    {
+     "x": 22,
+     "y": 13,
+     "xg": 0.12,
+     "label": "0.12"
+    }
+   ],
+   "from": 228,
+   "seg": "S3"
+  },
+  {
+   "type": "stats",
+   "header": "THE MATCH",
+   "legend": [
+    "Blue",
+    "Orange"
+   ],
+   "bars": [
+    {
+     "label": "Shots",
+     "a": 18,
+     "b": 4,
+     "max": 20
+    },
+    {
+     "label": "xG",
+     "a": 2.4,
+     "b": 0.5,
+     "max": 3,
+     "dp": 1
+    },
+    {
+     "label": "Big chances",
+     "a": 3,
+     "b": 1,
+     "max": 4
+    },
+    {
+     "label": "Goals",
+     "a": 0,
+     "b": 1,
+     "max": 4
+    }
+   ],
+   "from": 581,
+   "seg": "S5"
+  },
+  {
+   "type": "shotmap",
+   "header": "BLUE'S 18 SHOTS · *3 BIG CHANCES MISSED*",
+   "shots": [
+    {
+     "x": 26,
+     "y": 12,
+     "xg": 0.12
+    },
+    {
+     "x": 42,
+     "y": 14,
+     "xg": 0.09
+    },
+    {
+     "x": 36,
+     "y": 18,
+     "xg": 0.08
+    },
+    {
+     "x": 31,
+     "y": 13,
+     "xg": 0.11
+    },
+    {
+     "x": 22,
+     "y": 20,
+     "xg": 0.05
+    },
+    {
+     "x": 48,
+     "y": 22,
+     "xg": 0.04
+    },
+    {
+     "x": 34,
+     "y": 21,
+     "xg": 0.06
+    },
+    {
+     "x": 40,
+     "y": 12,
+     "xg": 0.1
+    },
+    {
+     "x": 28,
+     "y": 16,
+     "xg": 0.07
+    },
+    {
+     "x": 30,
+     "y": 29,
+     "xg": 0.03
+    },
+    {
+     "x": 44,
+     "y": 25,
+     "xg": 0.05
+    },
+    {
+     "x": 35,
+     "y": 14,
+     "xg": 0.09
+    },
+    {
+     "x": 20,
+     "y": 13,
+     "xg": 0.06
+    },
+    {
+     "x": 38,
+     "y": 27,
+     "xg": 0.04
+    },
+    {
+     "x": 46,
+     "y": 17,
+     "xg": 0.06
+    },
+    {
+     "x": 33,
+     "y": 8,
+     "xg": 0.55,
+     "big": true,
+     "miss": true,
+     "label": "0.55"
+    },
+    {
+     "x": 38,
+     "y": 10,
+     "xg": 0.42,
+     "big": true,
+     "miss": true,
+     "label": "0.42"
+    },
+    {
+     "x": 30,
+     "y": 7,
+     "xg": 0.38,
+     "big": true,
+     "miss": true,
+     "label": "0.38"
+    }
+   ],
+   "stagger": 3,
+   "showTotal": true,
+   "legend": true,
+   "from": 791,
+   "seg": "S6"
+  },
+  {
+   "type": "title",
+   "big": "1 GAME = *LUCK*",
+   "size": 120,
+   "sub": "10 GAMES = TREND",
+   "from": 924,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Judge the process, not just the score. Big chances bring goals.",
+   "from": 1056,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1229,
+   "seg": "S9"
+  }
+ ]
+}

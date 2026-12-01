@@ -1,0 +1,553 @@
+{
+ "id": "v03",
+ "title": "The Inverted Full-Back, Explained",
+ "cover": "THE *INVERTED* FULL-BACK",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 2.625,
+   "en": "Why is the right-back standing in midfield?",
+   "ar": "لماذا يقف الظهير الأيمن في وسط الملعب؟"
+  },
+  {
+   "id": "S2",
+   "start": 3.925,
+   "end": 10.901,
+   "en": "This is an inverted full-back. In possession, he steps inside, next to the six, and the whole shape changes.",
+   "ar": "هذا ظهير مقلوب. عند الاستحواذ يدخل إلى العمق بجانب لاعب الارتكاز، فيتغيّر شكل الفريق بالكامل."
+  },
+  {
+   "id": "S3",
+   "start": 12.201,
+   "end": 17.747,
+   "en": "Now it's three at the back and two in midfield. A three-two base that stops counter-attacks.",
+   "ar": "الآن ثلاثة في الخلف واثنان في الوسط: قاعدة ثلاثة-اثنان تمنع الهجمات المرتدة."
+  },
+  {
+   "id": "S4",
+   "start": 19.047,
+   "end": 21.863,
+   "en": "And the winger gets the whole flank to himself.",
+   "ar": "والجناح يحصل على الرواق كاملًا لنفسه."
+  },
+  {
+   "id": "S5",
+   "start": 23.163,
+   "end": 31.633,
+   "en": "The data shows the role. More passes, more touches in midfield, far fewer crosses. He's a midfielder who starts at right-back.",
+   "ar": "البيانات توضّح الدور: تمريرات أكثر، لمسات أكثر في الوسط، وعرضيات أقل بكثير. إنه لاعب وسط يبدأ في مركز الظهير الأيمن."
+  },
+  {
+   "id": "S6",
+   "start": 32.933,
+   "end": 36.538,
+   "en": "How do you stop him? Press him the moment he steps inside.",
+   "ar": "كيف توقفه؟ اضغط عليه لحظة دخوله إلى العمق."
+  },
+  {
+   "id": "S7",
+   "start": 37.838,
+   "end": 41.742,
+   "en": "And keep your winger high, to attack the space he left behind.",
+   "ar": "وأبقِ جناحك متقدّمًا ليهاجم المساحة التي تركها خلفه."
+  },
+  {
+   "id": "S8",
+   "start": 43.042,
+   "end": 47.757,
+   "en": "Read the full-back's first step inside. It reveals their whole build-up shape.",
+   "ar": "اقرأ أول خطوة للظهير نحو العمق، فهي تكشف شكل بنائهم للعب بالكامل."
+  },
+  {
+   "id": "S9",
+   "start": 49.057,
+   "end": 54.497,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football.",
+   "ar": "تريد تطبيق هذا مع فريقك؟ احجز جلسة تدريب عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "PLAYER ROLE",
+   "big": "WHY IS THE *RIGHT-BACK* IN MIDFIELD?",
+   "size": 96,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "THE *INVERTED* FULL-BACK",
+   "view": [
+    30,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b2": [
+     [
+      4,
+      61,
+      80
+     ],
+     [
+      36,
+      44,
+      68
+     ]
+    ],
+    "b6": [
+     [
+      4,
+      34,
+      72
+     ],
+     [
+      36,
+      30,
+      70
+     ]
+    ],
+    "b3": [
+     [
+      210,
+      7,
+      80
+     ],
+     [
+      230,
+      12,
+      82
+     ]
+    ],
+    "b7": [
+     [
+      210,
+      60,
+      47
+     ],
+     [
+      234,
+      64,
+      45
+     ]
+    ],
+    "b11": [
+     [
+      210,
+      8,
+      47
+     ],
+     [
+      234,
+      4,
+      45
+     ]
+    ],
+    "b8": [
+     [
+      210,
+      46,
+      63
+     ],
+     [
+      234,
+      46,
+      52
+     ]
+    ],
+    "b10": [
+     [
+      210,
+      22,
+      63
+     ],
+     [
+      234,
+      24,
+      52
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b5"
+    ],
+    [
+     36,
+     "b5"
+    ],
+    [
+     48,
+     "b2"
+    ],
+    [
+     385,
+     "b2"
+    ],
+    [
+     401,
+     "b7"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      61,
+      80
+     ],
+     "to": [
+      44.5,
+      68.5
+     ],
+     "at": 4,
+     "dashed": true
+    },
+    {
+     "from": [
+      44,
+      68
+     ],
+     "to": [
+      63.5,
+      46
+     ],
+     "at": 385
+    }
+   ],
+   "rings": [
+    {
+     "id": "b2",
+     "at": 4,
+     "until": 381
+    },
+    {
+     "id": "b7",
+     "at": 397
+    }
+   ],
+   "zones": [
+    {
+     "x": 9,
+     "y": 79,
+     "w": 40,
+     "h": 10,
+     "at": 232,
+     "color": "#22D3EE",
+     "fill": 0.14,
+     "label": "3"
+    },
+    {
+     "x": 24,
+     "y": 63,
+     "w": 26,
+     "h": 12,
+     "at": 240,
+     "color": "#F5C518",
+     "fill": 0.14,
+     "label": "2"
+    },
+    {
+     "x": 55,
+     "y": 34,
+     "w": 13,
+     "h": 40,
+     "at": 391,
+     "color": "#22D3EE",
+     "fill": 0.12,
+     "label": "FLANK"
+    }
+   ],
+   "chips": [
+    {
+     "text": "STEPS INSIDE",
+     "at": 20,
+     "until": 210
+    },
+    {
+     "text": "3-2 REST DEFENCE",
+     "at": 240,
+     "until": 381
+    },
+    {
+     "text": "WINGER: FULL WIDTH",
+     "at": 395
+    }
+   ],
+   "from": 95,
+   "seg": "S2"
+  },
+  {
+   "type": "stats",
+   "header": "INVERTED vs CLASSIC FULL-BACK",
+   "legend": [
+    "Inverted FB",
+    "Classic FB"
+   ],
+   "bars": [
+    {
+     "label": "Pass completion",
+     "a": 91,
+     "b": 78,
+     "max": 100,
+     "unit": "%"
+    },
+    {
+     "label": "Touches in midfield / 90",
+     "a": 38,
+     "b": 14,
+     "max": 45
+    },
+    {
+     "label": "Crosses / 90",
+     "a": 1.2,
+     "b": 5.8,
+     "max": 7,
+     "dp": 1
+    }
+   ],
+   "from": 576,
+   "seg": "S5"
+  },
+  {
+   "type": "board",
+   "header": "HOW TO *STOP* HIM",
+   "view": [
+    30,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-2-3-1",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b2": [
+     [
+      0,
+      44,
+      68
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      30,
+      70
+     ]
+    ],
+    "b3": [
+     [
+      0,
+      12,
+      82
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      64,
+      45
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      4,
+      45
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      52
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      24,
+      52
+     ]
+    ],
+    "o10": [
+     [
+      6,
+      34,
+      52
+     ],
+     [
+      26,
+      41,
+      63
+     ]
+    ],
+    "o11": [
+     [
+      0,
+      58,
+      50
+     ],
+     [
+      136,
+      58,
+      50
+     ],
+     [
+      166,
+      60,
+      76
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b5"
+    ],
+    [
+     6,
+     "b5"
+    ],
+    [
+     18,
+     "b2"
+    ],
+    [
+     128,
+     "b2"
+    ],
+    [
+     134,
+     "o10"
+    ],
+    [
+     140,
+     "o10"
+    ],
+    [
+     158,
+     60.5,
+     74
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      52
+     ],
+     "to": [
+      41,
+      62
+     ],
+     "at": 6,
+     "dashed": true
+    },
+    {
+     "from": [
+      42,
+      64
+     ],
+     "to": [
+      60,
+      73
+     ],
+     "at": 140
+    },
+    {
+     "from": [
+      58,
+      50
+     ],
+     "to": [
+      60,
+      75
+     ],
+     "at": 136,
+     "dashed": true
+    }
+   ],
+   "lanes": [
+    {
+     "a": "b2",
+     "b": "b7",
+     "at": 28,
+     "blocked": true,
+     "until": 126
+    }
+   ],
+   "rings": [
+    {
+     "id": "o10",
+     "at": 6,
+     "until": 126
+    },
+    {
+     "id": "o11",
+     "at": 130
+    }
+   ],
+   "bursts": [
+    {
+     "at": 134,
+     "pos": "o10"
+    }
+   ],
+   "zones": [
+    {
+     "x": 54,
+     "y": 68,
+     "w": 14,
+     "h": 20,
+     "at": 128,
+     "label": "EMPTY"
+    }
+   ],
+   "chips": [
+    {
+     "text": "PRESS AS HE STEPS IN",
+     "at": 10,
+     "until": 126
+    },
+    {
+     "text": "BALL WON → ATTACK THE SPACE",
+     "at": 136,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 820,
+   "seg": "S6"
+  },
+  {
+   "type": "takeaway",
+   "text": "Read the full-back's first step inside. It reveals their whole build-up.",
+   "from": 1073,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1223,
+   "seg": "S9"
+  }
+ ]
+}

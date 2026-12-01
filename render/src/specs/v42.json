@@ -1,0 +1,386 @@
+{
+ "id": "v42",
+ "title": "Wing-Backs: One Player, Two Jobs",
+ "cover": "THE *WING-BACK*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 2.731,
+   "en": "One player. Two jobs. The whole flank.",
+   "ar": "لاعب واحد، مهمتان، والرواق كله."
+  },
+  {
+   "id": "S2",
+   "start": 4.431,
+   "end": 7.653,
+   "en": "The wing-back: a full-back and a winger in one player.",
+   "ar": "الظهير الجناح: ظهير وجناح في لاعب واحد."
+  },
+  {
+   "id": "S3",
+   "start": 9.353,
+   "end": 13.641,
+   "en": "In possession, he holds the width high, so the winger can play inside.",
+   "ar": "مع الكرة، يحافظ على العرض في الأمام، ليلعب الجناح في العمق."
+  },
+  {
+   "id": "S4",
+   "start": 15.341,
+   "end": 19.565,
+   "en": "Out of possession, he drops, and the back three becomes a back five.",
+   "ar": "من دون الكرة، يتراجع، فيتحول الخط الثلاثي إلى خماسي."
+  },
+  {
+   "id": "S5",
+   "start": 21.265,
+   "end": 24.763,
+   "en": "That's why wing-backs cover more ground than almost anyone.",
+   "ar": "لهذا يقطع الأظهرة الأجنحة مسافات أكثر من أي لاعب تقريبًا."
+  },
+  {
+   "id": "S6",
+   "start": 26.463,
+   "end": 31.178,
+   "en": "The weakness: the space behind him when he's high. That's where opponents counter.",
+   "ar": "نقطة الضعف: المساحة خلفه عندما يتقدّم. هناك تضرب المرتدات."
+  },
+  {
+   "id": "S7",
+   "start": 32.878,
+   "end": 35.31,
+   "en": "Width in attack. Five in defence.",
+   "ar": "عرض في الهجوم، وخمسة في الدفاع."
+  },
+  {
+   "id": "S8",
+   "start": 37.01,
+   "end": 41.831,
+   "en": "Pick wing-backs for engine and recovery speed first. Crossing comes second.",
+   "ar": "اختر الأظهرة الأجنحة للياقة وسرعة العودة أولًا، والعرضيات تأتي ثانيًا."
+  },
+  {
+   "id": "S9",
+   "start": 43.531,
+   "end": 48.971,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football.",
+   "ar": "تريد تطبيق هذا مع فريقك؟ احجز جلسة تدريب عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "ONE PLAYER. *TWO* JOBS.",
+   "kicker": "3-4-3",
+   "size": 130,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "THE *WING-BACK*",
+   "view": [
+    10,
+    105
+   ],
+   "blue": {
+    "f": "3-4-3",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "moves": {
+    "b2": [
+     [
+      126,
+      62,
+      65
+     ],
+     [
+      156,
+      64,
+      26
+     ],
+     [
+      276,
+      64,
+      26
+     ],
+     [
+      312,
+      62,
+      86
+     ]
+    ],
+    "b3": [
+     [
+      276,
+      6,
+      65
+     ],
+     [
+      312,
+      6,
+      86
+     ]
+    ],
+    "b7": [
+     [
+      126,
+      56,
+      47
+     ],
+     [
+      156,
+      48,
+      28
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b5"
+    ],
+    [
+     80,
+     "b5"
+    ]
+   ],
+   "pens": [
+    {
+     "id": "b2",
+     "at": 8,
+     "until": 126
+    }
+   ],
+   "gaps": [
+    {
+     "a": [
+      62,
+      65
+     ],
+     "b": "b2",
+     "at": 130,
+     "warn": 999,
+     "until": 276
+    }
+   ],
+   "zones": [
+    {
+     "x": 54,
+     "y": 14,
+     "w": 14,
+     "h": 30,
+     "at": 156,
+     "color": "#22D3EE",
+     "fill": 0.14,
+     "label": "WIDTH",
+     "until": 276
+    }
+   ],
+   "lines": [
+    {
+     "y": 86,
+     "at": 312,
+     "label": "BACK FIVE",
+     "color": "#F5C518"
+    }
+   ],
+   "tilt": [
+    [
+     296,
+     0
+    ],
+    [
+     320,
+     22
+    ]
+   ],
+   "chips": [
+    {
+     "text": "IN POSSESSION: HIGH + WIDE",
+     "at": 146,
+     "until": 276,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "OUT OF POSSESSION: BACK FIVE",
+     "at": 314,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 108,
+   "seg": "S2"
+  },
+  {
+   "type": "stats",
+   "header": "DISTANCE COVERED / GAME (km)",
+   "bars": [
+    {
+     "label": "Wing-back",
+     "a": 11.4,
+     "max": 13,
+     "dp": 1,
+     "hl": true
+    },
+    {
+     "label": "Striker",
+     "a": 10.1,
+     "max": 13,
+     "dp": 1
+    },
+    {
+     "label": "Centre-back",
+     "a": 9.6,
+     "max": 13,
+     "dp": 1
+    }
+   ],
+   "from": 529,
+   "seg": "S5"
+  },
+  {
+   "type": "board",
+   "header": "THE *WEAKNESS*",
+   "view": [
+    20,
+    105
+   ],
+   "blue": {
+    "f": "3-4-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "moves": {
+    "b2": [
+     [
+      0,
+      64,
+      30
+     ]
+    ],
+    "o3": [
+     [
+      0,
+      61,
+      24
+     ],
+     [
+      14,
+      61,
+      24
+     ],
+     [
+      50,
+      62,
+      72
+     ]
+    ],
+    "o6": [
+     [
+      0,
+      42,
+      38
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     44,
+     36
+    ],
+    [
+     6,
+     "o6"
+    ],
+    [
+     14,
+     "o6"
+    ],
+    [
+     34,
+     62,
+     62
+    ],
+    [
+     40,
+     "o3"
+    ],
+    [
+     60,
+     "o3"
+    ]
+   ],
+   "ramp": [
+    [
+     0,
+     0
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     50,
+     26
+    ],
+    [
+     70,
+     46
+    ]
+   ],
+   "zones": [
+    {
+     "x": 52,
+     "y": 52,
+     "w": 16,
+     "h": 30,
+     "at": 10,
+     "label": "EMPTY"
+    }
+   ],
+   "pens": [
+    {
+     "id": "o3",
+     "at": 46,
+     "color": "#FF4D4F"
+    }
+   ],
+   "shake": [
+    62
+   ],
+   "from": 659,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "WIDTH IN ATTACK. *FIVE* IN DEFENCE.",
+   "size": 112,
+   "from": 819,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Pick wing-backs for engine and recovery speed. Crossing comes second.",
+   "from": 922,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1085,
+   "seg": "S9"
+  }
+ ]
+}

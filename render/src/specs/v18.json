@@ -1,0 +1,207 @@
+{
+ "id": "v18",
+ "title": "Radar Charts: Scout a Midfielder",
+ "cover": "SCOUT WITH *RADARS*",
+ "theme": "v2",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.094,
+   "en": "Two midfielders. One signing. Who do you pick?",
+   "ar": "لاعبا وسط، وصفقة واحدة. من تختار؟"
+  },
+  {
+   "id": "S2",
+   "start": 4.394,
+   "end": 10.047,
+   "en": "Radar charts compare a player with everyone else in the same position, as percentiles.",
+   "ar": "مخططات الرادار تقارن اللاعب بكل لاعبي مركزه، على شكل نسب مئوية."
+  },
+  {
+   "id": "S3",
+   "start": 11.347,
+   "end": 16.083,
+   "en": "Player A: elite passing and progression. But defending? Bottom thirty percent.",
+   "ar": "اللاعب أ: تمرير وتقدّم بالكرة من النخبة. لكن الدفاع؟ ضمن أدنى ثلاثين بالمئة."
+  },
+  {
+   "id": "S4",
+   "start": 17.383,
+   "end": 22.909,
+   "en": "Player B is the opposite. A ball-winner: tackles, interceptions, aerial duels.",
+   "ar": "اللاعب ب عكسه تمامًا: مستخلص كرات، تدخلات، اعتراضات، وصراعات هوائية."
+  },
+  {
+   "id": "S5",
+   "start": 24.209,
+   "end": 27.643,
+   "en": "Same position on paper. Completely different players.",
+   "ar": "المركز نفسه على الورق، لكنهما لاعبان مختلفان تمامًا."
+  },
+  {
+   "id": "S6",
+   "start": 28.943,
+   "end": 35.578,
+   "en": "So which one? It depends on your game model. A possession side needs A. A pressing side needs B.",
+   "ar": "إذن أيّهما؟ يعتمد على نموذج لعبك: فريق الاستحواذ يحتاج أ، وفريق الضغط يحتاج ب."
+  },
+  {
+   "id": "S7",
+   "start": 36.878,
+   "end": 40.099,
+   "en": "Data narrows the list. Video makes the decision.",
+   "ar": "البيانات تضيّق القائمة، والفيديو يتخذ القرار."
+  },
+  {
+   "id": "S8",
+   "start": 41.399,
+   "end": 47.799,
+   "en": "Never sign from a radar alone. Match the profile to your game model, then watch full matches.",
+   "ar": "لا تتعاقد بناءً على الرادار وحده. طابق الملف مع نموذج لعبك، ثم شاهد مباريات كاملة."
+  },
+  {
+   "id": "S9",
+   "start": 49.099,
+   "end": 55.414,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "2 MIDFIELDERS. *1* SIGNING.",
+   "kicker": "PLAYER SCOUTING",
+   "size": 124,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "radar",
+   "header": "PERCENTILE *RADAR*",
+   "axes": [
+    "Passing",
+    "Progression",
+    "Chance creation",
+    "Dribbling",
+    "Defending",
+    "Aerials"
+   ],
+   "a": {
+    "name": "PLAYER A",
+    "vals": [
+     92,
+     88,
+     74,
+     61,
+     28,
+     35
+    ]
+   },
+   "from": 107,
+   "seg": "S2"
+  },
+  {
+   "type": "radar",
+   "header": "A vs *B*",
+   "axes": [
+    "Passing",
+    "Progression",
+    "Chance creation",
+    "Dribbling",
+    "Defending",
+    "Aerials"
+   ],
+   "a": {
+    "name": "PLAYER A",
+    "vals": [
+     92,
+     88,
+     74,
+     61,
+     28,
+     35
+    ]
+   },
+   "b": {
+    "name": "PLAYER B",
+    "vals": [
+     55,
+     41,
+     30,
+     38,
+     91,
+     77
+    ]
+   },
+   "bAt": 8,
+   "from": 432,
+   "seg": "S4"
+  },
+  {
+   "type": "versus",
+   "header": "WHICH *FITS* YOUR MODEL?",
+   "labels": [
+    "Progressive passes / 90",
+    "Tackles + interceptions / 90",
+    "Pass completion"
+   ],
+   "units": [
+    "",
+    "",
+    "%"
+   ],
+   "dp": [
+    1,
+    1,
+    0
+   ],
+   "win": [
+    0,
+    1,
+    0
+   ],
+   "a": {
+    "name": "PLAYER A",
+    "sub": "Progressor · possession",
+    "rows": [
+     8.4,
+     3.1,
+     91
+    ]
+   },
+   "b": {
+    "name": "PLAYER B",
+    "sub": "Ball-winner · pressing",
+    "rows": [
+     3.2,
+     7.6,
+     82
+    ]
+   },
+   "from": 721,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "DATA NARROWS. *VIDEO* DECIDES.",
+   "size": 118,
+   "from": 919,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Never sign from a radar alone. Match the profile, then watch full matches.",
+   "from": 1032,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1224,
+   "seg": "S9"
+  }
+ ]
+}

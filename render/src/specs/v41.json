@@ -1,0 +1,253 @@
+{
+ "id": "v41",
+ "title": "5 Mistakes Young Defenders Make",
+ "cover": "5 MISTAKES YOUNG *DEFENDERS* MAKE",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 5.249,
+   "en": "Five mistakes every young defender makes. Number one is the easiest to fix.",
+   "ar": "خمسة أخطاء يرتكبها كل مدافع شاب. والأول هو الأسهل في الإصلاح."
+  },
+  {
+   "id": "S2",
+   "start": 6.721,
+   "end": 11.884,
+   "en": "Five: ball watching. Eyes on the ball, and the runner disappears behind you.",
+   "ar": "الخامس: مراقبة الكرة فقط. عيناك على الكرة، والراكض يختفي خلفك."
+  },
+  {
+   "id": "S3",
+   "start": 13.357,
+   "end": 18.114,
+   "en": "Four: standing square. Stand side-on, so you can turn and run either way.",
+   "ar": "الرابع: الوقوف بشكل مستقيم. قف جانبيًا لتستطيع الاستدارة والركض في أي اتجاه."
+  },
+  {
+   "id": "S4",
+   "start": 19.586,
+   "end": 23.597,
+   "en": "Three: diving in. Stay on your feet, delay, and wait for help.",
+   "ar": "الثالث: الاندفاع. ابقَ على قدميك، أخِّر، وانتظر المساعدة."
+  },
+  {
+   "id": "S5",
+   "start": 25.07,
+   "end": 30.104,
+   "en": "Two: losing the line. One defender drops deeper and plays everyone onside.",
+   "ar": "الثاني: كسر الخط. مدافع واحد يتراجع فيجعل الجميع في وضعية سليمة."
+  },
+  {
+   "id": "S6",
+   "start": 31.577,
+   "end": 36.654,
+   "en": "And number one: silence. Defenders who don't talk get caught by every run.",
+   "ar": "والأول: الصمت. المدافعون الذين لا يتكلمون تفاجئهم كل انطلاقة."
+  },
+  {
+   "id": "S7",
+   "start": 38.127,
+   "end": 42.692,
+   "en": "Here's number five in action. One look at the ball, and the striker is gone.",
+   "ar": "هذا هو الخطأ الخامس عمليًا: نظرة واحدة إلى الكرة، والمهاجم رحل."
+  },
+  {
+   "id": "S8",
+   "start": 44.165,
+   "end": 48.687,
+   "en": "Fix one per week: eyes, body shape, patience, the line, and the voice.",
+   "ar": "أصلح خطأً واحدًا كل أسبوع: العينان، وضعية الجسم، الصبر، الخط، والصوت."
+  },
+  {
+   "id": "S9",
+   "start": 50.16,
+   "end": 55.6,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football.",
+   "ar": "تريد تطبيق هذا مع فريقك؟ احجز جلسة تدريب عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "5 MISTAKES EVERY YOUNG *DEFENDER* MAKES",
+   "kicker": "COUNTDOWN",
+   "size": 104,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "rank",
+   "rank": 5,
+   "big": "BALL *WATCHING*",
+   "kicker": "MISTAKE",
+   "from": 165,
+   "seg": "S2"
+  },
+  {
+   "type": "rank",
+   "rank": 4,
+   "big": "STANDING *SQUARE*",
+   "kicker": "MISTAKE",
+   "from": 331,
+   "seg": "S3"
+  },
+  {
+   "type": "rank",
+   "rank": 3,
+   "big": "DIVING *IN*",
+   "kicker": "MISTAKE",
+   "from": 487,
+   "seg": "S4"
+  },
+  {
+   "type": "rank",
+   "rank": 2,
+   "big": "LOSING THE *LINE*",
+   "kicker": "MISTAKE",
+   "from": 624,
+   "seg": "S5"
+  },
+  {
+   "type": "rank",
+   "rank": 1,
+   "big": "*SILENCE*",
+   "kicker": "MISTAKE",
+   "from": 786,
+   "seg": "S6"
+  },
+  {
+   "type": "board",
+   "header": "#5 *IN ACTION*",
+   "view": [
+    0,
+    50
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "moves": {
+    "o9": [
+     [
+      0,
+      36,
+      18
+     ],
+     [
+      16,
+      36,
+      18
+     ],
+     [
+      50,
+      30,
+      7
+     ]
+    ],
+    "o8": [
+     [
+      0,
+      46,
+      40
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      30,
+      20
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o8"
+    ],
+    [
+     26,
+     "o8"
+    ],
+    [
+     44,
+     30.5,
+     8
+    ],
+    [
+     50,
+     "o9"
+    ]
+   ],
+   "ramp": [
+    [
+     0,
+     0
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     56,
+     30
+    ],
+    [
+     76,
+     50
+    ]
+   ],
+   "shadows": [
+    {
+     "from": "b5",
+     "to": "o8",
+     "at": 6
+    }
+   ],
+   "pens": [
+    {
+     "id": "o9",
+     "at": 20,
+     "color": "#FF4D4F"
+    }
+   ],
+   "shake": [
+    72
+   ],
+   "chips": [
+    {
+     "text": "EYES ON THE BALL",
+     "at": 8,
+     "color": "#FF4D4F"
+    },
+    {
+     "text": "RUNNER GONE",
+     "at": 40,
+     "color": "#FF4D4F"
+    }
+   ],
+   "from": 950,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Fix one per week: eyes, body shape, patience, the line, the voice.",
+   "from": 1101,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1251,
+   "seg": "S9"
+  }
+ ]
+}

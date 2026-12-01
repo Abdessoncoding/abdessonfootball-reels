@@ -1,0 +1,402 @@
+{
+ "id": "v22",
+ "title": "Overlap or Underlap?",
+ "cover": "OVERLAP OR *UNDERLAP*?",
+ "theme": "v2",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.862,
+   "en": "Outside, or inside? One run decides the attack.",
+   "ar": "من الخارج أم من الداخل؟ انطلاقة واحدة تحسم الهجمة."
+  },
+  {
+   "id": "S2",
+   "start": 5.162,
+   "end": 9.109,
+   "en": "The overlap: the full-back runs around the outside of the winger.",
+   "ar": "التداخل الخارجي: الظهير يركض حول الجناح من الخارج."
+  },
+  {
+   "id": "S3",
+   "start": 10.409,
+   "end": 14.675,
+   "en": "The defender has to choose: stay with the winger, or follow the runner.",
+   "ar": "على المدافع أن يختار: يبقى مع الجناح أم يتبع الراكض."
+  },
+  {
+   "id": "S4",
+   "start": 15.975,
+   "end": 20.605,
+   "en": "The underlap: the run goes inside, between the full-back and the centre-back.",
+   "ar": "التداخل الداخلي: الانطلاقة إلى الداخل، بين الظهير وقلب الدفاع."
+  },
+  {
+   "id": "S5",
+   "start": 21.905,
+   "end": 27.665,
+   "en": "Overlaps create crosses. Underlaps create cutbacks, which are usually better chances.",
+   "ar": "التداخل الخارجي يصنع العرضيات، والداخلي يصنع الإرجاعات، وهي غالبًا فرص أفضل."
+  },
+  {
+   "id": "S6",
+   "start": 28.965,
+   "end": 35.407,
+   "en": "So read the defender. If the full-back tucks inside, overlap. If he stays wide, underlap.",
+   "ar": "إذن اقرأ المدافع: إذا دخل الظهير إلى العمق فتداخل من الخارج، وإذا بقي على الطرف فتداخل من الداخل."
+  },
+  {
+   "id": "S7",
+   "start": 36.707,
+   "end": 40.462,
+   "en": "Train both runs, and let the defender's position choose.",
+   "ar": "درّب الانطلاقتين، ودع موقع المدافع يختار."
+  },
+  {
+   "id": "S8",
+   "start": 41.762,
+   "end": 45.965,
+   "en": "Don't pick the run before the game. Let the full-back's position pick it.",
+   "ar": "لا تختر الانطلاقة قبل المباراة. دع موقع الظهير يختارها."
+  },
+  {
+   "id": "S9",
+   "start": 47.265,
+   "end": 52.705,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football.",
+   "ar": "تريد تطبيق هذا مع فريقك؟ احجز جلسة تدريب عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "OUTSIDE OR *INSIDE*?",
+   "kicker": "WIDE COMBINATIONS",
+   "size": 140,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "THE *OVERLAP*",
+   "view": [
+    0,
+    62
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down",
+    "block": "low"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      58,
+      30
+     ],
+     [
+      20,
+      56,
+      27
+     ]
+    ],
+    "b2": [
+     [
+      0,
+      60,
+      52
+     ],
+     [
+      8,
+      60,
+      52
+     ],
+     [
+      48,
+      65,
+      13
+     ]
+    ],
+    "o3": [
+     [
+      0,
+      61,
+      20
+     ],
+     [
+      134,
+      61,
+      20
+     ],
+     [
+      154,
+      59,
+      24
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     50,
+     "b7"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      60,
+      52
+     ],
+     "to": [
+      65,
+      14
+     ],
+     "at": 8,
+     "dashed": true,
+     "ctrl": [
+      68,
+      32
+     ],
+     "frames": 14
+    }
+   ],
+   "lanes": [
+    {
+     "a": "b7",
+     "b": "b2",
+     "at": 50,
+     "color": "#22D3EE"
+    }
+   ],
+   "rings": [
+    {
+     "id": "o3",
+     "at": 134,
+     "color": "#FF4D4F"
+    }
+   ],
+   "chips": [
+    {
+     "text": "AROUND THE OUTSIDE",
+     "at": 14,
+     "until": 134
+    },
+    {
+     "text": "STAY OR FOLLOW?",
+     "at": 138,
+     "color": "#FF4D4F"
+    }
+   ],
+   "from": 126,
+   "seg": "S2"
+  },
+  {
+   "type": "board",
+   "header": "THE *UNDERLAP*",
+   "view": [
+    0,
+    62
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down",
+    "block": "low"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      62,
+      30
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      44
+     ],
+     [
+      8,
+      46,
+      44
+     ],
+     [
+      46,
+      52,
+      13
+     ]
+    ],
+    "o3": [
+     [
+      0,
+      61,
+      20
+     ],
+     [
+      20,
+      62,
+      24
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     36,
+     "b7"
+    ],
+    [
+     52,
+     52.5,
+     13.5
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      46,
+      44
+     ],
+     "to": [
+      52,
+      14
+     ],
+     "at": 8,
+     "dashed": true
+    },
+    {
+     "from": [
+      62,
+      30
+     ],
+     "to": [
+      52.5,
+      14
+     ],
+     "at": 36
+    }
+   ],
+   "gaps": [
+    {
+     "a": "o3",
+     "b": "o4",
+     "at": 10,
+     "warn": 13
+    }
+   ],
+   "zones": [
+    {
+     "x": 46,
+     "y": 6,
+     "w": 12,
+     "h": 14,
+     "at": 20,
+     "color": "#F5C518",
+     "fill": 0.2,
+     "label": "HS"
+    }
+   ],
+   "chips": [
+    {
+     "text": "BETWEEN FB AND CB",
+     "at": 16,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 396,
+   "seg": "S4"
+  },
+  {
+   "type": "versus",
+   "header": "OVERLAP vs *UNDERLAP*",
+   "labels": [
+    "Ends in a cross",
+    "Ends in a cutback",
+    "xG per attack"
+   ],
+   "units": [
+    "%",
+    "%",
+    ""
+   ],
+   "dp": [
+    0,
+    0,
+    2
+   ],
+   "win": [
+    0,
+    1,
+    1
+   ],
+   "a": {
+    "name": "OVERLAP",
+    "sub": "Outside run",
+    "rows": [
+     64,
+     12,
+     0.06
+    ]
+   },
+   "b": {
+    "name": "UNDERLAP",
+    "sub": "Inside run",
+    "rows": [
+     18,
+     47,
+     0.14
+    ]
+   },
+   "from": 545,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "FB TUCKS IN → *OVERLAP*",
+   "size": 104,
+   "sub": "FB stays wide → underlap",
+   "from": 721,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "TRAIN *BOTH* RUNS.",
+   "size": 130,
+   "from": 915,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Don't pick the run before the game. Let the full-back's position pick it.",
+   "from": 1041,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1179,
+   "seg": "S9"
+  }
+ ]
+}

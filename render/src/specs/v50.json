@@ -1,0 +1,768 @@
+{
+ "id": "v50",
+ "title": "Match Story: One Half-Time Change",
+ "cover": "ONE CHANGE. *THREE POINTS.*",
+ "theme": "v3",
+ "hud": {
+  "home": "BLUE",
+  "away": "ORG",
+  "events": [
+   [
+    113,
+    "12",
+    "0-0"
+   ],
+   [
+    277,
+    "27",
+    "0-1",
+    true
+   ],
+   [
+    430,
+    "HT",
+    "0-1"
+   ],
+   [
+    606,
+    "58",
+    "1-1",
+    true
+   ],
+   [
+    766,
+    "81",
+    "2-1",
+    true
+   ],
+   [
+    935,
+    "FT",
+    "2-1"
+   ]
+  ]
+ },
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.073,
+   "en": "Nil-one down at half-time. Then one change.",
+   "ar": "متأخرون بهدف بين الشوطين… ثم تغيير واحد."
+  },
+  {
+   "id": "S2",
+   "start": 4.521,
+   "end": 9.62,
+   "en": "Twelve minutes in. Orange press high, and our build-up keeps getting stuck on the left.",
+   "ar": "الدقيقة الثانية عشرة: البرتقالي يضغط عاليًا، وبناؤنا يتعطّل باستمرار على اليسار."
+  },
+  {
+   "id": "S3",
+   "start": 11.069,
+   "end": 15.741,
+   "en": "Twenty-seven minutes. The ball is lost on the left again. Goal, Orange.",
+   "ar": "الدقيقة السابعة والعشرون: نفقد الكرة على اليسار مجددًا. هدف للبرتقالي."
+  },
+  {
+   "id": "S4",
+   "start": 17.189,
+   "end": 22.778,
+   "en": "Half-time analysis: they press with two, so we add a third at the back. The six drops.",
+   "ar": "تحليل ما بين الشوطين: يضغطون باثنين، فنضيف ثالثًا في الخلف. لاعب الارتكاز ينزل."
+  },
+  {
+   "id": "S5",
+   "start": 24.227,
+   "end": 29.198,
+   "en": "Fifty-eight minutes. The free centre-back carries it forward. Through ball. One-one.",
+   "ar": "الدقيقة الثامنة والخمسون: قلب الدفاع الحر يتقدّم بالكرة. تمريرة بينية. التعادل."
+  },
+  {
+   "id": "S6",
+   "start": 30.646,
+   "end": 35.958,
+   "en": "Eighty-one minutes. Orange tire, and the press slows. A third-man run. Two-one.",
+   "ar": "الدقيقة الحادية والثمانون: البرتقالي يتعب والضغط يتباطأ. انطلاقة اللاعب الثالث. هدفان لهدف."
+  },
+  {
+   "id": "S7",
+   "start": 37.407,
+   "end": 42.079,
+   "en": "One half-time change, from one piece of analysis. That's the job.",
+   "ar": "تغيير واحد بين الشوطين، من تحليل واحد. هذا هو العمل."
+  },
+  {
+   "id": "S8",
+   "start": 43.527,
+   "end": 47.837,
+   "en": "Analysis isn't a report. It's the change you make at half-time.",
+   "ar": "التحليل ليس تقريرًا، بل التغيير الذي تصنعه بين الشوطين."
+  },
+  {
+   "id": "S9",
+   "start": 49.285,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "0–1 DOWN. *THEN* ONE CHANGE.",
+   "kicker": "MATCH STORY",
+   "size": 118,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "12′ · *STUCK ON THE LEFT*",
+   "view": [
+    44,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down",
+    "block": "high"
+   },
+   "moves": {
+    "o9": [
+     [
+      0,
+      28,
+      70
+     ],
+     [
+      20,
+      22,
+      82
+     ]
+    ],
+    "o7": [
+     [
+      0,
+      8,
+      64
+     ],
+     [
+      24,
+      8,
+      76
+     ]
+    ],
+    "o8": [
+     [
+      0,
+      26,
+      62
+     ],
+     [
+      24,
+      20,
+      70
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b4"
+    ],
+    [
+     10,
+     "b4"
+    ],
+    [
+     24,
+     "b3"
+    ],
+    [
+     70,
+     "b3"
+    ]
+   ],
+   "zones": [
+    {
+     "x": 0,
+     "y": 66,
+     "w": 26,
+     "h": 22,
+     "at": 28,
+     "label": "TRAP"
+    }
+   ],
+   "pens": [
+    {
+     "id": "b3",
+     "at": 30,
+     "color": "#FF4D4F"
+    }
+   ],
+   "from": 110,
+   "seg": "S2"
+  },
+  {
+   "type": "board",
+   "header": "27′ · *GOAL, ORANGE*",
+   "view": [
+    30,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down",
+    "block": "high"
+   },
+   "moves": {
+    "b3": [
+     [
+      0,
+      7,
+      80
+     ]
+    ],
+    "o7": [
+     [
+      0,
+      8,
+      76
+     ],
+     [
+      6,
+      8,
+      78
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      22,
+      82
+     ],
+     [
+      10,
+      22,
+      82
+     ],
+     [
+      40,
+      30,
+      96
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b3"
+    ],
+    [
+     6,
+     "b3"
+    ],
+    [
+     10,
+     8,
+     79
+    ],
+    [
+     12,
+     "o7"
+    ],
+    [
+     18,
+     "o7"
+    ],
+    [
+     32,
+     30,
+     95
+    ],
+    [
+     34,
+     "o9"
+    ],
+    [
+     40,
+     "o9"
+    ],
+    [
+     50,
+     33,
+     105
+    ]
+   ],
+   "ramp": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     70,
+     42
+    ],
+    [
+     90,
+     62
+    ]
+   ],
+   "bursts": [
+    {
+     "at": 10,
+     "pos": [
+      8,
+      79
+     ],
+     "color": "#FF4D4F"
+    }
+   ],
+   "shake": [
+    84
+   ],
+   "chips": [
+    {
+     "text": "BALL LOST ON THE LEFT",
+     "at": 12,
+     "color": "#FF4D4F"
+    }
+   ],
+   "from": 274,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "HALF-TIME · *SIX DROPS*",
+   "view": [
+    50,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down",
+    "block": "high"
+   },
+   "moves": {
+    "b6": [
+     [
+      0,
+      34,
+      72
+     ],
+     [
+      10,
+      34,
+      72
+     ],
+     [
+      36,
+      34,
+      87
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      24,
+      85
+     ],
+     [
+      10,
+      24,
+      85
+     ],
+     [
+      36,
+      14,
+      83
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      44,
+      85
+     ],
+     [
+      10,
+      44,
+      85
+     ],
+     [
+      36,
+      54,
+      83
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      28,
+      70
+     ],
+     [
+      30,
+      26,
+      78
+     ]
+    ],
+    "o10": [
+     [
+      0,
+      40,
+      70
+     ],
+     [
+      30,
+      42,
+      78
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     80,
+     "b6"
+    ]
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     24
+    ]
+   ],
+   "zones": [
+    {
+     "x": 8,
+     "y": 78,
+     "w": 52,
+     "h": 12,
+     "at": 40,
+     "color": "#22D3EE",
+     "fill": 0.15,
+     "label": "3 v 2"
+    }
+   ],
+   "pens": [
+    {
+     "id": "b6",
+     "at": 38
+    }
+   ],
+   "from": 427,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "58′ · *1–1*",
+   "view": [
+    10,
+    100
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "moves": {
+    "b4": [
+     [
+      0,
+      14,
+      83
+     ],
+     [
+      36,
+      18,
+      62
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      43
+     ],
+     [
+      36,
+      34,
+      43
+     ],
+     [
+      60,
+      38,
+      18
+     ]
+    ],
+    "o8": [
+     [
+      0,
+      26,
+      38
+     ],
+     [
+      30,
+      22,
+      52
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b4"
+    ],
+    [
+     36,
+     "b4"
+    ],
+    [
+     54,
+     38,
+     19
+    ],
+    [
+     58,
+     "b9"
+    ],
+    [
+     66,
+     "b9"
+    ],
+    [
+     76,
+     35,
+     10
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      14,
+      83
+     ],
+     "to": [
+      18,
+      63
+     ],
+     "at": 4,
+     "dashed": true
+    },
+    {
+     "from": [
+      18,
+      62
+     ],
+     "to": [
+      38,
+      19.5
+     ],
+     "at": 36,
+     "color": "#F5C518"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     30,
+     55,
+     1
+    ],
+    [
+     50,
+     36,
+     22,
+     1.4
+    ]
+   ],
+   "shake": [
+    76
+   ],
+   "chips": [
+    {
+     "text": "FREE CB CARRIES",
+     "at": 10,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 603,
+   "seg": "S5"
+  },
+  {
+   "type": "board",
+   "header": "81′ · *2–1*",
+   "view": [
+    0,
+    70
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "moves": {
+    "b6": [
+     [
+      0,
+      34,
+      56
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      22
+     ],
+     [
+      10,
+      36,
+      36
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      46
+     ],
+     [
+      16,
+      46,
+      46
+     ],
+     [
+      46,
+      44,
+      18
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     12,
+     "b6"
+    ],
+    [
+     24,
+     "b9"
+    ],
+    [
+     30,
+     "b9"
+    ],
+    [
+     44,
+     44.5,
+     19
+    ],
+    [
+     46,
+     "b8"
+    ],
+    [
+     52,
+     "b8"
+    ],
+    [
+     62,
+     36,
+     0
+    ]
+   ],
+   "ramp": [
+    [
+     0,
+     0
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     70,
+     40
+    ],
+    [
+     90,
+     60
+    ]
+   ],
+   "shake": [
+    84
+   ],
+   "pens": [
+    {
+     "id": "b8",
+     "at": 30
+    }
+   ],
+   "chips": [
+    {
+     "text": "THIRD-MAN RUN",
+     "at": 32,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 763,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "*ONE* CHANGE. THREE POINTS.",
+   "size": 128,
+   "from": 932,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Analysis isn't a report. It's the change you make at half-time.",
+   "from": 1085,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1229,
+   "seg": "S9"
+  }
+ ]
+}

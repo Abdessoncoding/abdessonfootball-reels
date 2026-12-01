@@ -1,0 +1,499 @@
+{
+ "id": "v08",
+ "title": "Anatomy of a Counter-Attack",
+ "cover": "3 PASSES. 10 SECONDS. *GOAL.*",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 2.369,
+   "en": "Ten seconds. Three passes. Goal.",
+   "ar": "عشر ثوانٍ. ثلاث تمريرات. هدف."
+  },
+  {
+   "id": "S2",
+   "start": 3.669,
+   "end": 9.386,
+   "en": "It starts with a regain. Ball won in midfield, with their full-backs high and their shape stretched.",
+   "ar": "تبدأ باستعادة الكرة في الوسط، والظهيران عند الخصم متقدّمان وشكلهم الدفاعي ممتد."
+  },
+  {
+   "id": "S3",
+   "start": 10.686,
+   "end": 15.23,
+   "en": "Pass one: forward, immediately. The first look is always vertical.",
+   "ar": "التمريرة الأولى: للأمام فورًا. النظرة الأولى دائمًا عمودية."
+  },
+  {
+   "id": "S4",
+   "start": 16.53,
+   "end": 20.562,
+   "en": "Pass two: the nine lays it off to a runner. The third-man run.",
+   "ar": "التمريرة الثانية: المهاجم يُسقطها للاعب القادم من الخلف. انطلاقة اللاعب الثالث."
+  },
+  {
+   "id": "S5",
+   "start": 21.862,
+   "end": 25.318,
+   "en": "Pass three: into the space behind the full-back. Finish.",
+   "ar": "التمريرة الثالثة: في المساحة خلف الظهير. ثم الإنهاء."
+  },
+  {
+   "id": "S6",
+   "start": 26.618,
+   "end": 32.847,
+   "en": "Analysts track it: counters per game, seconds from regain to shot, and how many end in a goal.",
+   "ar": "المحلّلون يتابعون ذلك: عدد المرتدات في المباراة، والثواني من الاستعادة حتى التسديد، وكم منها ينتهي بهدف."
+  },
+  {
+   "id": "S7",
+   "start": 34.147,
+   "end": 39.097,
+   "en": "Wide runners make it work. Watch the winger: fifty metres in six seconds.",
+   "ar": "الأجنحة هي سرّ النجاح. راقب الجناح: خمسون مترًا في ست ثوانٍ."
+  },
+  {
+   "id": "S8",
+   "start": 40.397,
+   "end": 45.559,
+   "en": "Counters are trained, not lucky. Play the first pass forward within two seconds.",
+   "ar": "المرتدات تُدرَّب ولا تأتي بالحظ. مرّر الكرة الأولى للأمام خلال ثانيتين."
+  },
+  {
+   "id": "S9",
+   "start": 46.859,
+   "end": 53.174,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "COUNTER-ATTACK ANATOMY",
+   "big": "10 SECONDS. 3 PASSES. *GOAL.*",
+   "size": 100,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "THE *COUNTER*",
+   "view": [
+    0,
+    75
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "o2": [
+     [
+      0,
+      6,
+      52
+     ]
+    ],
+    "o3": [
+     [
+      186,
+      62,
+      52
+     ],
+     [
+      488,
+      61,
+      32
+     ]
+    ],
+    "o8": [
+     [
+      0,
+      22,
+      50
+     ]
+    ],
+    "o10": [
+     [
+      0,
+      46,
+      50
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      26,
+      67
+     ],
+     [
+      18,
+      30,
+      60
+     ]
+    ],
+    "b8": [
+     [
+      182,
+      42,
+      67
+     ],
+     [
+      334,
+      37,
+      42
+     ]
+    ],
+    "b7": [
+     [
+      182,
+      60,
+      63
+     ],
+     [
+      474,
+      59,
+      24
+     ],
+     [
+      492,
+      50,
+      12
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o8"
+    ],
+    [
+     8,
+     "o8"
+    ],
+    [
+     20,
+     30.5,
+     60.5
+    ],
+    [
+     22,
+     "b6"
+    ],
+    [
+     180,
+     "b6"
+    ],
+    [
+     192,
+     "b9"
+    ],
+    [
+     328,
+     "b9"
+    ],
+    [
+     338,
+     "b8"
+    ],
+    [
+     460,
+     "b8"
+    ],
+    [
+     474,
+     58.5,
+     24
+    ],
+    [
+     476,
+     "b7"
+    ],
+    [
+     492,
+     "b7"
+    ],
+    [
+     502,
+     33,
+     -0.5
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      30,
+      60
+     ],
+     "to": [
+      40,
+      50
+     ],
+     "at": 180
+    },
+    {
+     "from": [
+      40,
+      49
+     ],
+     "to": [
+      37,
+      43
+     ],
+     "at": 328
+    },
+    {
+     "from": [
+      42,
+      67
+     ],
+     "to": [
+      37,
+      43.5
+     ],
+     "at": 184,
+     "dashed": true
+    },
+    {
+     "from": [
+      60,
+      63
+     ],
+     "to": [
+      59,
+      25
+     ],
+     "at": 186,
+     "dashed": true,
+     "frames": 14
+    },
+    {
+     "from": [
+      37,
+      42
+     ],
+     "to": [
+      58.5,
+      25
+     ],
+     "at": 460
+    },
+    {
+     "from": [
+      51,
+      13
+     ],
+     "to": [
+      33,
+      0.5
+     ],
+     "at": 492,
+     "color": "#F5C518"
+    }
+   ],
+   "zones": [
+    {
+     "x": 0,
+     "y": 20,
+     "w": 12,
+     "h": 28,
+     "at": 26,
+     "label": "SPACE",
+     "until": 478
+    },
+    {
+     "x": 56,
+     "y": 20,
+     "w": 12,
+     "h": 28,
+     "at": 26,
+     "label": "SPACE",
+     "until": 478
+    }
+   ],
+   "bursts": [
+    {
+     "at": 20,
+     "pos": [
+      30,
+      60
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "text": "REGAIN · 0.0 s",
+     "at": 20,
+     "until": 178,
+     "color": "#F5C518"
+    },
+    {
+     "text": "PASS 1 · VERTICAL",
+     "at": 180,
+     "until": 324
+    },
+    {
+     "text": "PASS 2 · THIRD MAN",
+     "at": 328,
+     "until": 458
+    },
+    {
+     "text": "PASS 3 · BEHIND THE FULL-BACK",
+     "at": 460,
+     "until": 496
+    },
+    {
+     "text": "GOAL · 9.8 s",
+     "at": 498,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 89,
+   "seg": "S2"
+  },
+  {
+   "type": "stats",
+   "header": "COUNTER-ATTACK DATA",
+   "bars": [
+    {
+     "label": "Counters per game",
+     "a": 6.2,
+     "max": 8,
+     "dp": 1
+    },
+    {
+     "label": "Seconds: regain → shot",
+     "a": 9.4,
+     "max": 15,
+     "dp": 1,
+     "unit": " s"
+    },
+    {
+     "label": "Goals from counters (% of total)",
+     "a": 31,
+     "max": 40,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 662,
+   "seg": "S6"
+  },
+  {
+   "type": "board",
+   "header": "THE *WINGER'S SPRINT*",
+   "view": [
+    0,
+    75
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "o2": [
+     [
+      0,
+      6,
+      52
+     ]
+    ],
+    "o3": [
+     [
+      0,
+      62,
+      52
+     ]
+    ],
+    "o8": [
+     [
+      0,
+      22,
+      50
+     ]
+    ],
+    "o10": [
+     [
+      0,
+      46,
+      50
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      60,
+      63
+     ],
+     [
+      6,
+      60,
+      63
+     ],
+     [
+      157,
+      60,
+      13
+     ]
+    ]
+   },
+   "dim": [
+    "b7"
+   ],
+   "dimAt": 4,
+   "gaps": [
+    {
+     "a": [
+      60,
+      63
+     ],
+     "b": "b7",
+     "at": 8,
+     "warn": 999
+    }
+   ],
+   "rings": [
+    {
+     "id": "b7",
+     "at": 4
+    }
+   ],
+   "chips": [
+    {
+     "text": "50 m IN 6 s ≈ 30 km/h",
+     "at": 30,
+     "color": "#F5C518"
+    }
+   ],
+   "dataTag": true,
+   "from": 851,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Counters are trained, not lucky. First pass forward within 2 seconds.",
+   "from": 1007,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1168,
+   "seg": "S9"
+  }
+ ]
+}

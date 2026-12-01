@@ -1,0 +1,730 @@
+{
+ "id": "v36",
+ "title": "Defending Crosses: The 3 Danger Zones",
+ "cover": "DEFEND CROSSES: *3 ZONES*",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.329,
+   "en": "Three zones decide whether a cross becomes a goal.",
+   "ar": "ثلاث مناطق تحسم إن كانت العرضية ستصبح هدفًا."
+  },
+  {
+   "id": "S2",
+   "start": 4.748,
+   "end": 9.185,
+   "en": "Near post, far post, and the cutback zone around the penalty spot.",
+   "ar": "القائم القريب، القائم البعيد، ومنطقة الإرجاع حول نقطة الجزاء."
+  },
+  {
+   "id": "S3",
+   "start": 10.605,
+   "end": 15.789,
+   "en": "Most goals from crosses come from the near post and the cutback, not the far post.",
+   "ar": "معظم أهداف العرضيات تأتي من القائم القريب ومنطقة الإرجاع، لا من القائم البعيد."
+  },
+  {
+   "id": "S4",
+   "start": 17.208,
+   "end": 25.122,
+   "en": "Two versions. Left: the line drops and the cutback opens. Right: the line holds, and a midfielder screens the cutback.",
+   "ar": "نسختان: يسارًا، الخط يتراجع فتُفتح منطقة الإرجاع. يمينًا، الخط يثبت ولاعب وسط يحمي منطقة الإرجاع."
+  },
+  {
+   "id": "S5",
+   "start": 26.542,
+   "end": 31.598,
+   "en": "The near post needs an owner: one defender attacks every ball into that zone.",
+   "ar": "القائم القريب يحتاج إلى مالك: مدافع واحد يهاجم كل كرة تصل إلى تلك المنطقة."
+  },
+  {
+   "id": "S6",
+   "start": 33.017,
+   "end": 37.924,
+   "en": "Own the near post, screen the cutback, and the far post belongs to the keeper.",
+   "ar": "امتلك القائم القريب، احمِ منطقة الإرجاع، والقائم البعيد للحارس."
+  },
+  {
+   "id": "S7",
+   "start": 39.343,
+   "end": 43.226,
+   "en": "Track it every match: who wins the first contact in your box.",
+   "ar": "تابع ذلك في كل مباراة: من يكسب أول لمسة في منطقتك."
+  },
+  {
+   "id": "S8",
+   "start": 44.645,
+   "end": 47.866,
+   "en": "Hold the line, screen the cutback, own the near post.",
+   "ar": "اثبت على الخط، احمِ منطقة الإرجاع، وامتلك القائم القريب."
+  },
+  {
+   "id": "S9",
+   "start": 49.285,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "3 ZONES *WIN* OR LOSE GAMES.",
+   "kicker": "DEFENDING CROSSES",
+   "size": 116,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "THE *DANGER ZONES*",
+   "view": [
+    0,
+    34
+   ],
+   "maxH": 700,
+   "blue": {
+    "f": "4-4-2",
+    "dir": "down",
+    "block": "low"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "moves": {
+    "o7": [
+     [
+      0,
+      62,
+      8
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o7"
+    ],
+    [
+     80,
+     "o7"
+    ]
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     26
+    ]
+   ],
+   "zones": [
+    {
+     "x": 37,
+     "y": 1,
+     "w": 8,
+     "h": 6,
+     "at": 6,
+     "label": "NEAR"
+    },
+    {
+     "x": 22,
+     "y": 1,
+     "w": 9,
+     "h": 6,
+     "at": 16,
+     "color": "#F5C518",
+     "fill": 0.2,
+     "label": "FAR"
+    },
+    {
+     "x": 28,
+     "y": 9,
+     "w": 12,
+     "h": 7,
+     "at": 26,
+     "label": "CUTBACK"
+    }
+   ],
+   "from": 116,
+   "seg": "S2"
+  },
+  {
+   "type": "stats",
+   "header": "GOALS FROM CROSSES · BY ZONE",
+   "bars": [
+    {
+     "label": "Near post",
+     "a": 41,
+     "max": 60,
+     "unit": "%",
+     "hl": true
+    },
+    {
+     "label": "Cutback",
+     "a": 34,
+     "max": 60,
+     "unit": "%",
+     "hl": true
+    },
+    {
+     "label": "Far post",
+     "a": 25,
+     "max": 60,
+     "unit": "%"
+    }
+   ],
+   "from": 262,
+   "seg": "S3"
+  },
+  {
+   "type": "split",
+   "header": "LINE DROPS vs *LINE HOLDS*",
+   "left": {
+    "label": "LINE DROPS",
+    "view": [
+     0,
+     30
+    ],
+    "maxH": 600,
+    "blue": {
+     "f": "4-4-2",
+     "dir": "down",
+     "block": "low"
+    },
+    "orange": {
+     "f": "4-3-3",
+     "dir": "up",
+     "block": "high"
+    },
+    "note": "CUTBACK OPEN → GOAL",
+    "noteAt": 50,
+    "moves": {
+     "o7": [
+      [
+       0,
+       62,
+       8
+      ]
+     ],
+     "o9": [
+      [
+       0,
+       36,
+       10
+      ],
+      [
+       30,
+       39,
+       5
+      ]
+     ],
+     "o10": [
+      [
+       0,
+       30,
+       12
+      ],
+      [
+       30,
+       27,
+       6
+      ]
+     ],
+     "o8": [
+      [
+       0,
+       40,
+       20
+      ],
+      [
+       30,
+       36,
+       13
+      ]
+     ],
+     "o11": [
+      [
+       0,
+       14,
+       22
+      ]
+     ],
+     "o6": [
+      [
+       0,
+       30,
+       26
+      ]
+     ],
+     "b2": [
+      [
+       0,
+       26,
+       10
+      ],
+      [
+       30,
+       27,
+       3
+      ]
+     ],
+     "b5": [
+      [
+       0,
+       31,
+       9
+      ],
+      [
+       30,
+       32,
+       3
+      ]
+     ],
+     "b4": [
+      [
+       0,
+       38,
+       9
+      ],
+      [
+       30,
+       38,
+       3
+      ]
+     ],
+     "b3": [
+      [
+       0,
+       50,
+       10
+      ],
+      [
+       30,
+       46,
+       4
+      ]
+     ],
+     "b6": [
+      [
+       0,
+       34,
+       18
+      ],
+      [
+       30,
+       34,
+       7
+      ]
+     ]
+    },
+    "ball": [
+     [
+      0,
+      "o7"
+     ],
+     [
+      34,
+      "o7"
+     ],
+     [
+      46,
+      36,
+      13.5
+     ],
+     [
+      48,
+      "o8"
+     ],
+     [
+      56,
+      "o8"
+     ],
+     [
+      66,
+      34,
+      0
+     ]
+    ],
+    "zones": [
+     {
+      "x": 28,
+      "y": 9,
+      "w": 12,
+      "h": 7,
+      "at": 36,
+      "label": "OPEN"
+     }
+    ]
+   },
+   "right": {
+    "label": "LINE HOLDS",
+    "view": [
+     0,
+     30
+    ],
+    "maxH": 600,
+    "blue": {
+     "f": "4-4-2",
+     "dir": "down",
+     "block": "low"
+    },
+    "orange": {
+     "f": "4-3-3",
+     "dir": "up",
+     "block": "high"
+    },
+    "note": "CUTBACK SCREENED ✓",
+    "noteAt": 50,
+    "moves": {
+     "o7": [
+      [
+       0,
+       62,
+       8
+      ]
+     ],
+     "o9": [
+      [
+       0,
+       36,
+       10
+      ],
+      [
+       30,
+       39,
+       5
+      ]
+     ],
+     "o10": [
+      [
+       0,
+       30,
+       12
+      ],
+      [
+       30,
+       27,
+       6
+      ]
+     ],
+     "o8": [
+      [
+       0,
+       40,
+       20
+      ],
+      [
+       30,
+       36,
+       13
+      ]
+     ],
+     "o11": [
+      [
+       0,
+       14,
+       22
+      ]
+     ],
+     "o6": [
+      [
+       0,
+       30,
+       26
+      ]
+     ],
+     "b2": [
+      [
+       0,
+       26,
+       7
+      ]
+     ],
+     "b5": [
+      [
+       0,
+       31,
+       6
+      ]
+     ],
+     "b4": [
+      [
+       0,
+       37,
+       6
+      ]
+     ],
+     "b3": [
+      [
+       0,
+       44,
+       7
+      ]
+     ],
+     "b6": [
+      [
+       0,
+       34,
+       18
+      ],
+      [
+       30,
+       35,
+       12.5
+      ]
+     ]
+    },
+    "ball": [
+     [
+      0,
+      "o7"
+     ],
+     [
+      34,
+      "o7"
+     ],
+     [
+      46,
+      35.5,
+      13
+     ],
+     [
+      48,
+      "b6"
+     ],
+     [
+      70,
+      "b6"
+     ]
+    ],
+    "zones": [
+     {
+      "x": 28,
+      "y": 9,
+      "w": 12,
+      "h": 7,
+      "at": 36,
+      "color": "#22D3EE",
+      "fill": 0.2,
+      "label": "SCREEN"
+     }
+    ]
+   },
+   "from": 427,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "OWN THE *NEAR POST*",
+   "view": [
+    0,
+    30
+   ],
+   "maxH": 620,
+   "xview": [
+    14,
+    68
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "dir": "down",
+    "block": "low"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "moves": {
+    "o7": [
+     [
+      0,
+      62,
+      8
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      36,
+      10
+     ],
+     [
+      30,
+      39,
+      5
+     ]
+    ],
+    "o10": [
+     [
+      0,
+      30,
+      12
+     ],
+     [
+      30,
+      27,
+      6
+     ]
+    ],
+    "o8": [
+     [
+      0,
+      40,
+      20
+     ],
+     [
+      30,
+      36,
+      13
+     ]
+    ],
+    "o11": [
+     [
+      0,
+      14,
+      22
+     ]
+    ],
+    "o6": [
+     [
+      0,
+      30,
+      26
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      40,
+      3.5
+     ],
+     [
+      30,
+      40,
+      3.5
+     ],
+     [
+      40,
+      40,
+      4.5
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o7"
+    ],
+    [
+     24,
+     "o7"
+    ],
+    [
+     40,
+     40.5,
+     4.5
+    ],
+    [
+     44,
+     52,
+     20
+    ]
+   ],
+   "ramp": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     60,
+     36
+    ],
+    [
+     80,
+     56
+    ]
+   ],
+   "pens": [
+    {
+     "id": "b4",
+     "at": 6
+    }
+   ],
+   "bursts": [
+    {
+     "at": 62,
+     "pos": [
+      40,
+      4.5
+     ],
+     "color": "#22D3EE"
+    }
+   ],
+   "chips": [
+    {
+     "text": "FIRST CONTACT: OURS ✓",
+     "at": 66,
+     "color": "#22D3EE"
+    }
+   ],
+   "from": 661,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "OWN THE *NEAR POST*.",
+   "size": 128,
+   "sub": "Screen the cutback. Far post = keeper.",
+   "from": 822,
+   "seg": "S6"
+  },
+  {
+   "type": "stats",
+   "header": "FIRST CONTACT WON IN OUR BOX",
+   "bars": [
+    {
+     "label": "Your team",
+     "a": 54,
+     "max": 100,
+     "unit": "%",
+     "color": "#FF4D4F"
+    },
+    {
+     "label": "Target",
+     "a": 70,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "from": 981,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Hold the line. Screen the cutback. Own the near post.",
+   "from": 1113,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1229,
+   "seg": "S9"
+  }
+ ]
+}

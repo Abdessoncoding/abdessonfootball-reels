@@ -1,0 +1,372 @@
+{
+ "id": "v20",
+ "title": "The Sweeper Keeper",
+ "cover": "THE *SWEEPER* KEEPER",
+ "theme": "v2",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.073,
+   "en": "Your goalkeeper is your eleventh outfield player.",
+   "ar": "حارس مرماك هو لاعبك الحادي عشر في الملعب."
+  },
+  {
+   "id": "S2",
+   "start": 4.773,
+   "end": 8.613,
+   "en": "A high defensive line leaves a huge space behind it.",
+   "ar": "خط الدفاع المتقدّم يترك مساحة ضخمة خلفه."
+  },
+  {
+   "id": "S3",
+   "start": 10.313,
+   "end": 14.387,
+   "en": "Who covers it? The goalkeeper. He starts higher, well off his line.",
+   "ar": "من يغطّيها؟ الحارس. يبدأ متقدّمًا، بعيدًا عن خط مرماه."
+  },
+  {
+   "id": "S4",
+   "start": 16.087,
+   "end": 20.695,
+   "en": "Ball over the top. He reads it early, and sweeps it up outside his box.",
+   "ar": "كرة طويلة فوق الدفاع: يقرؤها مبكرًا ويقطعها خارج منطقته."
+  },
+  {
+   "id": "S5",
+   "start": 22.395,
+   "end": 26.406,
+   "en": "Then he starts the attack. First pass forward, within two seconds.",
+   "ar": "ثم يبدأ الهجمة: أول تمريرة للأمام خلال ثانيتين."
+  },
+  {
+   "id": "S6",
+   "start": 28.106,
+   "end": 33.738,
+   "en": "Compare the profiles. One keeper defends his box. The other defends the whole half.",
+   "ar": "قارن بين الملفين: حارس يدافع عن منطقته، وآخر يدافع عن نصف الملعب كاملًا."
+  },
+  {
+   "id": "S7",
+   "start": 35.438,
+   "end": 41.475,
+   "en": "Train them together: keepers inside your rondos, and high-line games where the keeper must sweep.",
+   "ar": "درّبهم معًا: الحراس داخل الروندو، وألعاب بخط متقدّم يجب أن يقطع فيها الحارس الكرات."
+  },
+  {
+   "id": "S8",
+   "start": 43.175,
+   "end": 46.375,
+   "en": "A high line only works with a keeper who sweeps.",
+   "ar": "الخط المتقدّم لا ينجح إلا مع حارس يقطع الكرات."
+  },
+  {
+   "id": "S9",
+   "start": 48.075,
+   "end": 53.515,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football.",
+   "ar": "تريد تطبيق هذا مع فريقك؟ احجز جلسة تدريب عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "YOUR KEEPER IS YOUR *11th* OUTFIELD PLAYER",
+   "kicker": "GOALKEEPING",
+   "size": 96,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "HIGH LINE + *SWEEPER*",
+   "view": [
+    0,
+    75
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "down",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "moves": {
+    "b1": [
+     [
+      0,
+      34,
+      6
+     ],
+     [
+      142,
+      34,
+      6
+     ],
+     [
+      166,
+      34,
+      17
+     ],
+     [
+      296,
+      34,
+      17
+     ],
+     [
+      316,
+      37,
+      20
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      34,
+      43
+     ],
+     [
+      292,
+      34,
+      43
+     ],
+     [
+      322,
+      37,
+      22
+     ]
+    ],
+    "o6": [
+     [
+      0,
+      34,
+      72
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      22,
+      61.2
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o6"
+    ],
+    [
+     290,
+     "o6"
+    ],
+    [
+     316,
+     37.5,
+     21
+    ],
+    [
+     318,
+     "b1"
+    ],
+    [
+     448,
+     "b1"
+    ],
+    [
+     470,
+     "b8"
+    ]
+   ],
+   "zones": [
+    {
+     "x": 0,
+     "y": 4,
+     "w": 68,
+     "h": 25,
+     "at": 10,
+     "label": "SPACE",
+     "until": 164
+    }
+   ],
+   "lines": [
+    {
+     "y": 30.4,
+     "at": 6,
+     "label": "HIGH LINE"
+    }
+   ],
+   "rings": [
+    {
+     "id": "b1",
+     "at": 144
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      72
+     ],
+     "to": [
+      37.5,
+      21
+     ],
+     "at": 290,
+     "ctrl": [
+      44,
+      36
+     ],
+     "color": "#FFFFFF"
+    },
+    {
+     "from": [
+      34,
+      6
+     ],
+     "to": [
+      34,
+      16
+     ],
+     "at": 144,
+     "dashed": true
+    },
+    {
+     "from": [
+      37,
+      20
+     ],
+     "to": [
+      22,
+      60
+     ],
+     "at": 448,
+     "color": "#F5C518"
+    }
+   ],
+   "bursts": [
+    {
+     "at": 318,
+     "pos": [
+      37,
+      20
+     ],
+     "color": "#22D3EE"
+    }
+   ],
+   "cam": [
+    [
+     296,
+     34,
+     37,
+     1
+    ],
+    [
+     314,
+     36,
+     22,
+     1.55
+    ],
+    [
+     446,
+     36,
+     22,
+     1.55
+    ],
+    [
+     464,
+     34,
+     37,
+     1
+    ]
+   ],
+   "chips": [
+    {
+     "text": "KEEPER STARTS HIGH",
+     "at": 152,
+     "until": 286
+    },
+    {
+     "text": "SWEPT ✓",
+     "at": 320,
+     "color": "#22D3EE",
+     "until": 444
+    },
+    {
+     "text": "FIRST PASS FORWARD · 2 s",
+     "at": 452,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 116,
+   "seg": "S2"
+  },
+  {
+   "type": "versus",
+   "header": "SWEEPER vs *TRADITIONAL*",
+   "labels": [
+    "Actions outside box / 90",
+    "Avg. distance from goal",
+    "Pass completion"
+   ],
+   "units": [
+    "",
+    " m",
+    "%"
+   ],
+   "dp": [
+    1,
+    0,
+    0
+   ],
+   "win": [
+    0,
+    0,
+    0
+   ],
+   "a": {
+    "name": "SWEEPER",
+    "sub": "High line keeper",
+    "rows": [
+     1.6,
+     17,
+     88
+    ]
+   },
+   "b": {
+    "name": "TRADITIONAL",
+    "sub": "Line keeper",
+    "rows": [
+     0.3,
+     9,
+     64
+    ]
+   },
+   "from": 700,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "KEEPERS IN THE *RONDO*.",
+   "size": 118,
+   "sub": "High-line games: the keeper must sweep",
+   "from": 883,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "A high line only works with a keeper who sweeps. Train them together.",
+   "from": 1076,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1199,
+   "seg": "S9"
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "id": "v07",
+ "title": "Pressing Traps: How to Steal the Ball",
+ "cover": "HOW PRESSING *TRAPS* WORK",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 1.878,
+   "en": "They want you to play that pass.",
+   "ar": "إنهم يريدونك أن تلعب هذه التمريرة."
+  },
+  {
+   "id": "S2",
+   "start": 3.178,
+   "end": 9.322,
+   "en": "This is a pressing trap. The striker curves his run to block the switch, and shows them the touchline.",
+   "ar": "هذا فخّ ضغط. المهاجم يقوّس ركضه ليغلق طريق نقل اللعب، ويدفعهم نحو خط التماس."
+  },
+  {
+   "id": "S3",
+   "start": 10.622,
+   "end": 14.697,
+   "en": "The only pass left goes wide, to the full-back. That's the trigger.",
+   "ar": "التمريرة الوحيدة المتبقية إلى الطرف، نحو الظهير. هذه إشارة الضغط."
+  },
+  {
+   "id": "S4",
+   "start": 15.997,
+   "end": 21.799,
+   "en": "Now everyone jumps. Winger, eight, full-back. The touchline is the extra defender.",
+   "ar": "الآن يقفز الجميع: الجناح، لاعب الوسط، والظهير. خط التماس هو المدافع الإضافي."
+  },
+  {
+   "id": "S5",
+   "start": 23.099,
+   "end": 26.043,
+   "en": "Ball won high. Eight seconds later, a shot.",
+   "ar": "استعادة الكرة في الأمام، وبعد ثماني ثوانٍ تسديدة."
+  },
+  {
+   "id": "S6",
+   "start": 27.343,
+   "end": 33.807,
+   "en": "Measure it. This team wins the ball in the final third nine times a game. League average is five.",
+   "ar": "قِسها: هذا الفريق يستعيد الكرة في الثلث الأخير تسع مرات في المباراة، ومتوسط الدوري خمس."
+  },
+  {
+   "id": "S7",
+   "start": 35.107,
+   "end": 40.057,
+   "en": "And if they lose it again? Five seconds of counter-press, then drop into shape.",
+   "ar": "وإذا فقدوها مجددًا؟ خمس ثوانٍ من الضغط العكسي، ثم العودة إلى الشكل الدفاعي."
+  },
+  {
+   "id": "S8",
+   "start": 41.357,
+   "end": 48.29,
+   "en": "Monday drill: a six versus four rondo on the touchline. When the ball goes wide, everyone jumps.",
+   "ar": "تمرين يوم الاثنين: روندو ستة ضد أربعة بجانب خط التماس. عندما تذهب الكرة للطرف، يقفز الجميع."
+  },
+  {
+   "id": "S9",
+   "start": 49.59,
+   "end": 55.03,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football.",
+   "ar": "تريد تطبيق هذا مع فريقك؟ احجز جلسة تدريب عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "PRESSING TRAPS",
+   "big": "THEY *WANT* YOU TO PLAY THAT PASS",
+   "size": 96,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "THE *TRAP*",
+   "view": [
+    44,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "down"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "up"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      30,
+      80
+     ],
+     [
+      4,
+      30,
+      80
+     ],
+     [
+      26,
+      40,
+      87
+     ]
+    ],
+    "b11": [
+     [
+      326,
+      60,
+      83.6
+     ],
+     [
+      342,
+      62,
+      79
+     ]
+    ],
+    "b10": [
+     [
+      326,
+      46,
+      61.2
+     ],
+     [
+      344,
+      57,
+      65
+     ],
+     [
+      507,
+      59,
+      66
+     ]
+    ],
+    "b3": [
+     [
+      326,
+      61,
+      37.4
+     ],
+     [
+      348,
+      62,
+      54
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o5"
+    ],
+    [
+     194,
+     "o5"
+    ],
+    [
+     206,
+     "o2"
+    ],
+    [
+     501,
+     "o2"
+    ],
+    [
+     511,
+     59,
+     66.5
+    ],
+    [
+     513,
+     "b10"
+    ],
+    [
+     523,
+     "b10"
+    ],
+    [
+     535,
+     "b9"
+    ],
+    [
+     541,
+     "b9"
+    ],
+    [
+     553,
+     35,
+     104.5
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      30,
+      80
+     ],
+     "to": [
+      39.5,
+      86.5
+     ],
+     "at": 4,
+     "dashed": true,
+     "ctrl": [
+      30,
+      89
+     ]
+    },
+    {
+     "from": "o5",
+     "to": [
+      61,
+      81
+     ],
+     "at": 194
+    },
+    {
+     "from": [
+      60,
+      83.6
+     ],
+     "to": [
+      62,
+      79.5
+     ],
+     "at": 326,
+     "dashed": true
+    },
+    {
+     "from": [
+      46,
+      61.2
+     ],
+     "to": [
+      57,
+      64.5
+     ],
+     "at": 326,
+     "dashed": true
+    },
+    {
+     "from": [
+      61,
+      37.4
+     ],
+     "to": [
+      62,
+      53
+     ],
+     "at": 326,
+     "dashed": true
+    },
+    {
+     "from": [
+      59,
+      66
+     ],
+     "to": [
+      40,
+      86.5
+     ],
+     "at": 523
+    },
+    {
+     "from": [
+      41,
+      88
+     ],
+     "to": [
+      35,
+      104
+     ],
+     "at": 541,
+     "color": "#F5C518"
+    }
+   ],
+   "lanes": [
+    {
+     "a": "o5",
+     "b": "o4",
+     "at": 26,
+     "blocked": true,
+     "until": 324
+    }
+   ],
+   "shadows": [
+    {
+     "from": "b9",
+     "to": "o4",
+     "at": 26
+    }
+   ],
+   "rings": [
+    {
+     "id": "b9",
+     "at": 4,
+     "until": 190
+    },
+    {
+     "id": "o2",
+     "at": 206,
+     "color": "#FF4D4F",
+     "until": 511
+    }
+   ],
+   "zones": [
+    {
+     "x": 48,
+     "y": 58,
+     "w": 20,
+     "h": 32,
+     "at": 336,
+     "label": "TRAP",
+     "until": 521
+    }
+   ],
+   "bursts": [
+    {
+     "at": 511,
+     "pos": [
+      59,
+      66
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "text": "STRIKER BLOCKS THE SWITCH",
+     "at": 12,
+     "until": 190
+    },
+    {
+     "text": "TRIGGER: PASS TO FULL-BACK",
+     "at": 200,
+     "until": 509
+    },
+    {
+     "text": "BALL WON",
+     "at": 511,
+     "color": "#F5C518",
+     "until": 541
+    },
+    {
+     "text": "SHOT · 8 s",
+     "at": 543,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 76,
+   "seg": "S2"
+  },
+  {
+   "type": "stats",
+   "header": "REGAINS IN THE FINAL THIRD",
+   "bars": [
+    {
+     "label": "League average",
+     "a": 5.1,
+     "max": 11,
+     "dp": 1,
+     "color": "#7D8DB0"
+    },
+    {
+     "label": "This team",
+     "a": 9.3,
+     "max": 11,
+     "dp": 1,
+     "hl": true
+    }
+   ],
+   "note": "Track it every match: where you win the ball decides how close you start to goal.",
+   "from": 681,
+   "seg": "S6"
+  },
+  {
+   "type": "title",
+   "kicker": "LOST IT AGAIN?",
+   "big": "5-SECOND *COUNTER-PRESS*",
+   "size": 96,
+   "timer": 5,
+   "from": 875,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Monday drill: 6 v 4 rondo on the touchline. Ball goes wide → everyone jumps.",
+   "from": 1031,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1237,
+   "seg": "S9"
+  }
+ ]
+}

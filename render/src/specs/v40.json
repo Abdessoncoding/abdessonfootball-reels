@@ -1,0 +1,566 @@
+{
+ "id": "v40",
+ "title": "Goal Kicks: Short or Long?",
+ "cover": "GOAL KICKS: *SHORT OR LONG*?",
+ "theme": "v3",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.777,
+   "en": "Goal kick. Short, or long? The answer is in their press.",
+   "ar": "ركلة مرمى: قصيرة أم طويلة؟ الجواب في ضغطهم."
+  },
+  {
+   "id": "S2",
+   "start": 5.444,
+   "end": 11.78,
+   "en": "Since the law change, players can receive goal kicks inside the box. Most teams now play short.",
+   "ar": "منذ تعديل القانون، يمكن استلام ركلة المرمى داخل المنطقة، ومعظم الفرق تلعبها قصيرة الآن."
+  },
+  {
+   "id": "S3",
+   "start": 13.447,
+   "end": 18.866,
+   "en": "Short invites the press. Beat it, and you attack ten players with space behind them.",
+   "ar": "القصيرة تستدعي الضغط. تجاوزه، وستهاجم عشرة لاعبين خلفهم مساحة."
+  },
+  {
+   "id": "S4",
+   "start": 20.533,
+   "end": 24.757,
+   "en": "Long avoids risk, but you win the first header less than half the time.",
+   "ar": "الطويلة تتجنّب المخاطرة، لكنك تكسب الرأسية الأولى في أقل من نصف الحالات."
+  },
+  {
+   "id": "S5",
+   "start": 26.424,
+   "end": 30.862,
+   "en": "Same goal kick, two plans. Long: header lost. Short: press beaten.",
+   "ar": "ركلة المرمى نفسها وخطتان: الطويلة، رأسية خاسرة. القصيرة، ضغط مُتجاوَز."
+  },
+  {
+   "id": "S6",
+   "start": 32.529,
+   "end": 35.494,
+   "en": "So analysts count their pressers on your goal kicks.",
+   "ar": "لذلك يحسب المحلّلون عدد ضاغطيهم على ركلات مرماك."
+  },
+  {
+   "id": "S7",
+   "start": 37.162,
+   "end": 41.706,
+   "en": "Three or fewer, go short. Four or more, go long to your strongest header.",
+   "ar": "ثلاثة أو أقل: العب قصيرًا. أربعة أو أكثر: العب طويلًا نحو أقوى لاعبيك في الرأسيات."
+  },
+  {
+   "id": "S8",
+   "start": 43.373,
+   "end": 47.618,
+   "en": "Decide your goal-kick plan from their pressing numbers, not from habit.",
+   "ar": "حدّد خطة ركلة المرمى من أرقام ضغطهم، لا من العادة."
+  },
+  {
+   "id": "S9",
+   "start": 49.285,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "SHORT OR *LONG*?",
+   "kicker": "GOAL KICKS",
+   "size": 160,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "THE *SHORT* GOAL KICK",
+   "view": [
+    56,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "dir": "down",
+    "block": "high"
+   },
+   "moves": {
+    "b1": [
+     [
+      0,
+      34,
+      100
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      24,
+      85
+     ],
+     [
+      24,
+      22,
+      96
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      44,
+      85
+     ],
+     [
+      24,
+      46,
+      96
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      34,
+      72
+     ],
+     [
+      24,
+      34,
+      86
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     34,
+     99.5
+    ],
+    [
+     60,
+     34,
+     99.5
+    ]
+   ],
+   "zones": [
+    {
+     "x": 13.84,
+     "y": 88.5,
+     "w": 40.32,
+     "h": 16.5,
+     "at": 10,
+     "color": "#22D3EE",
+     "fill": 0.1,
+     "label": "RECEIVE IN THE BOX",
+     "dashed": true
+    }
+   ],
+   "from": 133,
+   "seg": "S2"
+  },
+  {
+   "type": "board",
+   "header": "BEAT THE *PRESS*",
+   "view": [
+    40,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "dir": "down",
+    "block": "high"
+   },
+   "moves": {
+    "b1": [
+     [
+      0,
+      34,
+      100
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      22,
+      96
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      46,
+      96
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      34,
+      86
+     ],
+     [
+      30,
+      30,
+      80
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      34,
+      89.2
+     ],
+     [
+      16,
+      42,
+      94
+     ]
+    ],
+    "o11": [
+     [
+      0,
+      60,
+      83.6
+     ],
+     [
+      20,
+      50,
+      92
+     ]
+    ],
+    "b2": [
+     [
+      0,
+      61,
+      80
+     ],
+     [
+      20,
+      62,
+      72
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     34,
+     99.5
+    ],
+    [
+     6,
+     34,
+     99.5
+    ],
+    [
+     16,
+     "b5"
+    ],
+    [
+     24,
+     "b5"
+    ],
+    [
+     36,
+     "b6"
+    ],
+    [
+     44,
+     "b6"
+    ],
+    [
+     56,
+     "b10"
+    ],
+    [
+     80,
+     "b10"
+    ]
+   ],
+   "ramp": [
+    [
+     0,
+     0
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     60,
+     38
+    ],
+    [
+     80,
+     58
+    ]
+   ],
+   "pens": [
+    {
+     "id": "b10",
+     "at": 70
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      46,
+      96
+     ],
+     "to": [
+      30.5,
+      80.5
+     ],
+     "at": 24
+    },
+    {
+     "from": [
+      30,
+      80
+     ],
+     "to": [
+      22.5,
+      63.5
+     ],
+     "at": 50,
+     "color": "#F5C518"
+    }
+   ],
+   "chips": [
+    {
+     "text": "PRESS BEATEN → ATTACK SPACE",
+     "at": 72,
+     "color": "#22D3EE"
+    }
+   ],
+   "from": 333,
+   "seg": "S3"
+  },
+  {
+   "type": "stats",
+   "header": "GOAL KICK OUTCOMES",
+   "bars": [
+    {
+     "label": "Short: ball reaches halfway",
+     "a": 58,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    },
+    {
+     "label": "Long: first header won",
+     "a": 44,
+     "max": 100,
+     "unit": "%",
+     "color": "#FF4D4F"
+    }
+   ],
+   "from": 510,
+   "seg": "S4"
+  },
+  {
+   "type": "split",
+   "header": "SAME KICK. *TWO PLANS.*",
+   "left": {
+    "label": "LONG",
+    "view": [
+     30,
+     105
+    ],
+    "blue": {
+     "f": "4-3-3",
+     "dir": "up"
+    },
+    "orange": {
+     "f": "4-4-2",
+     "dir": "down"
+    },
+    "note": "HEADER LOST ✕",
+    "noteAt": 44,
+    "moves": {
+     "b9": [
+      [
+       0,
+       34,
+       43
+      ],
+      [
+       30,
+       36,
+       44
+      ]
+     ],
+     "o4": [
+      [
+       0,
+       44,
+       19
+      ],
+      [
+       30,
+       37,
+       42
+      ]
+     ]
+    },
+    "ball": [
+     [
+      0,
+      34,
+      99.5
+     ],
+     [
+      6,
+      34,
+      99.5
+     ],
+     [
+      40,
+      36,
+      43
+     ],
+     [
+      52,
+      30,
+      52
+     ]
+    ],
+    "bursts": [
+     {
+      "at": 40,
+      "pos": [
+       36,
+       43
+      ],
+      "color": "#FF4D4F"
+     }
+    ]
+   },
+   "right": {
+    "label": "SHORT",
+    "view": [
+     30,
+     105
+    ],
+    "blue": {
+     "f": "4-3-3",
+     "dir": "up"
+    },
+    "orange": {
+     "f": "4-4-2",
+     "dir": "down",
+     "block": "high"
+    },
+    "note": "PRESS BEATEN ✓",
+    "noteAt": 44,
+    "moves": {
+     "b4": [
+      [
+       0,
+       22,
+       96
+      ]
+     ],
+     "b5": [
+      [
+       0,
+       46,
+       96
+      ]
+     ],
+     "b6": [
+      [
+       0,
+       34,
+       86
+      ],
+      [
+       26,
+       30,
+       80
+      ]
+     ]
+    },
+    "ball": [
+     [
+      0,
+      34,
+      99.5
+     ],
+     [
+      6,
+      34,
+      99.5
+     ],
+     [
+      16,
+      "b5"
+     ],
+     [
+      24,
+      "b5"
+     ],
+     [
+      36,
+      "b6"
+     ],
+     [
+      44,
+      "b6"
+     ],
+     [
+      56,
+      "b10"
+     ],
+     [
+      80,
+      "b10"
+     ]
+    ]
+   },
+   "from": 658,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "COUNT THEIR *PRESSERS*.",
+   "size": 128,
+   "from": 810,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "≤ 3 → *SHORT*",
+   "size": 150,
+   "sub": "4 or more → long, to your best header",
+   "from": 926,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Decide your goal-kick plan from their pressing numbers, not from habit.",
+   "from": 1081,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1229,
+   "seg": "S9"
+  }
+ ]
+}

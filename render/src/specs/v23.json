@@ -1,0 +1,422 @@
+{
+ "id": "v23",
+ "title": "Defending Transitions: Delay, Don't Dive",
+ "cover": "DELAY. *DON'T DIVE.*",
+ "theme": "v2",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 1.323,
+   "en": "Don't dive in.",
+   "ar": "لا تندفع."
+  },
+  {
+   "id": "S2",
+   "start": 3.023,
+   "end": 7.269,
+   "en": "You just lost the ball. Two attackers, one defender. What do you do?",
+   "ar": "فقدت الكرة للتو: مهاجمان ومدافع واحد. ماذا تفعل؟"
+  },
+  {
+   "id": "S3",
+   "start": 8.969,
+   "end": 12.467,
+   "en": "Most defenders dive in. One pass, and you're beaten.",
+   "ar": "معظم المدافعين يندفعون. تمريرة واحدة وتُهزم."
+  },
+  {
+   "id": "S4",
+   "start": 14.167,
+   "end": 19.778,
+   "en": "Rewind. This time, delay. Back off, stay goal-side, and show him away from the runner.",
+   "ar": "أعد اللقطة. هذه المرة: أخِّر. تراجع، ابقَ بين المهاجم والمرمى، ووجّهه بعيدًا عن زميله."
+  },
+  {
+   "id": "S5",
+   "start": 21.478,
+   "end": 25.553,
+   "en": "Three seconds later your teammates are back. Now it's two against two.",
+   "ar": "بعد ثلاث ثوانٍ يعود زملاؤك، فتصبح اثنين ضد اثنين."
+  },
+  {
+   "id": "S6",
+   "start": 27.253,
+   "end": 31.669,
+   "en": "The numbers back it up: diving in concedes a shot far more often.",
+   "ar": "الأرقام تؤكد ذلك: الاندفاع يمنح الخصم تسديدة أكثر بكثير."
+  },
+  {
+   "id": "S7",
+   "start": 33.369,
+   "end": 37.486,
+   "en": "Three words: delay, deny the pass, direct him away from goal.",
+   "ar": "ثلاث كلمات: أخِّر، امنع التمريرة، ووجّهه بعيدًا عن المرمى."
+  },
+  {
+   "id": "S8",
+   "start": 39.186,
+   "end": 45.031,
+   "en": "Monday drill: one versus two to goal. The defender wins if he survives three seconds.",
+   "ar": "تمرين يوم الاثنين: واحد ضد اثنين نحو المرمى. المدافع يفوز إذا صمد ثلاث ثوانٍ."
+  },
+  {
+   "id": "S9",
+   "start": 46.731,
+   "end": 52.171,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football.",
+   "ar": "تريد تطبيق هذا مع فريقك؟ احجز جلسة تدريب عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "DON'T *DIVE* IN.",
+   "kicker": "DEFENSIVE TRANSITION",
+   "size": 160,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "1 v 2: *DIVE OR DELAY?*",
+   "view": [
+    0,
+    80
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "down",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "moves": {
+    "b5": [
+     [
+      0,
+      30,
+      32
+     ],
+     [
+      151,
+      30,
+      32
+     ],
+     [
+      165,
+      34,
+      47
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      50,
+      70
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      42,
+      72
+     ]
+    ],
+    "b2": [
+     [
+      0,
+      10,
+      66
+     ]
+    ],
+    "b3": [
+     [
+      0,
+      60,
+      66
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      34,
+      54
+     ],
+     [
+      167,
+      34,
+      54
+     ],
+     [
+      181,
+      35,
+      50
+     ]
+    ],
+    "o7": [
+     [
+      0,
+      14,
+      52
+     ],
+     [
+      171,
+      14,
+      52
+     ],
+     [
+      211,
+      22,
+      18
+     ]
+    ],
+    "o11": [
+     [
+      0,
+      56,
+      60
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o9"
+    ],
+    [
+     167,
+     "o9"
+    ],
+    [
+     179,
+     15,
+     44
+    ],
+    [
+     183,
+     "o7"
+    ],
+    [
+     211,
+     "o7"
+    ]
+   ],
+   "rewind": {
+    "at": 281,
+    "until": 303,
+    "to": 0
+   },
+   "alt": {
+    "b5": [
+     [
+      0,
+      30,
+      32
+     ],
+     [
+      33,
+      30,
+      32
+     ],
+     [
+      93,
+      31,
+      24
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      34,
+      54
+     ],
+     [
+      23,
+      34,
+      54
+     ],
+     [
+      103,
+      33,
+      36
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      42,
+      72
+     ],
+     [
+      23,
+      42,
+      72
+     ],
+     [
+      113,
+      36,
+      38
+     ]
+    ],
+    "b2": [
+     [
+      0,
+      10,
+      66
+     ],
+     [
+      23,
+      10,
+      66
+     ],
+     [
+      113,
+      16,
+      36
+     ]
+    ],
+    "o7": [
+     [
+      0,
+      14,
+      52
+     ],
+     [
+      23,
+      14,
+      52
+     ],
+     [
+      113,
+      16,
+      32
+     ]
+    ]
+   },
+   "altBall": [
+    [
+     0,
+     "o9"
+    ],
+    [
+     123,
+     "o9"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      30,
+      32
+     ],
+     "to": [
+      34,
+      46
+     ],
+     "at": 151,
+     "dashed": true,
+     "color": "#FF4D4F",
+     "until": 281
+    },
+    {
+     "from": [
+      34,
+      54
+     ],
+     "to": [
+      15,
+      45
+     ],
+     "at": 167,
+     "until": 281
+    }
+   ],
+   "gaps": [
+    {
+     "a": "b5",
+     "b": "o9",
+     "at": 305,
+     "warn": 999,
+     "until": 474
+    }
+   ],
+   "rings": [
+    {
+     "id": "b5",
+     "at": 4
+    }
+   ],
+   "chips": [
+    {
+     "text": "DIVES IN ✕",
+     "at": 157,
+     "color": "#FF4D4F",
+     "until": 281
+    },
+    {
+     "text": "DELAY · GOAL-SIDE",
+     "at": 307,
+     "color": "#F5C518",
+     "until": 464
+    },
+    {
+     "text": "HELP ARRIVES → 2 v 2 ✓",
+     "at": 468,
+     "color": "#22D3EE"
+    }
+   ],
+   "from": 73,
+   "seg": "S2"
+  },
+  {
+   "type": "stats",
+   "header": "1 v 2 SITUATIONS",
+   "legend": [
+    "Dive in",
+    "Delay"
+   ],
+   "bars": [
+    {
+     "label": "Counter ends in a shot",
+     "a": 61,
+     "b": 24,
+     "max": 80,
+     "unit": "%"
+    },
+    {
+     "label": "Defender beaten 1v1",
+     "a": 48,
+     "b": 17,
+     "max": 80,
+     "unit": "%"
+    }
+   ],
+   "from": 678,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "DELAY. *DENY.* DIRECT.",
+   "size": 130,
+   "sub": "Stay goal-side. Show him away.",
+   "from": 831,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Monday drill: 1 v 2 to goal. The defender wins by surviving 3 seconds.",
+   "from": 977,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1165,
+   "seg": "S9"
+  }
+ ]
+}

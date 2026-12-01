@@ -1,0 +1,497 @@
+{
+ "id": "v15",
+ "title": "The Third-Man Run",
+ "cover": "THE *THIRD-MAN* RUN",
+ "theme": "v2",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 2.177,
+   "en": "A to B. B to C. Goal.",
+   "ar": "من أ إلى ب، ومن ب إلى ج. هدف."
+  },
+  {
+   "id": "S2",
+   "start": 3.877,
+   "end": 8.058,
+   "en": "Player A wants to find C, but the lane is blocked by a midfielder.",
+   "ar": "اللاعب أ يريد الوصول إلى ج، لكن الممر مغلق بلاعب وسط."
+  },
+  {
+   "id": "S3",
+   "start": 9.758,
+   "end": 13.257,
+   "en": "So A plays to B: the player who can see the run coming.",
+   "ar": "لذلك يمرّر أ إلى ب: اللاعب الذي يرى الانطلاقة القادمة."
+  },
+  {
+   "id": "S4",
+   "start": 14.957,
+   "end": 19.757,
+   "en": "B plays it first time, into C, already running. That's the third man.",
+   "ar": "ب يمرّرها من لمسة واحدة إلى ج المنطلق أصلًا. هذا هو اللاعب الثالث."
+  },
+  {
+   "id": "S5",
+   "start": 21.457,
+   "end": 28.475,
+   "en": "Rewind it and watch the defenders. They all watch the ball. Nobody tracks the runner who wasn't involved yet.",
+   "ar": "أعد اللقطة وراقب المدافعين: الجميع يراقب الكرة، ولا أحد يتابع اللاعب الذي لم يشارك بعد."
+  },
+  {
+   "id": "S6",
+   "start": 30.175,
+   "end": 35.509,
+   "en": "Possession teams use it all game. Elite sides can complete three times as many.",
+   "ar": "فرق الاستحواذ تستخدمها طوال المباراة، والفرق النخبوية تنفّذ منها ثلاثة أضعاف."
+  },
+  {
+   "id": "S7",
+   "start": 37.209,
+   "end": 41.049,
+   "en": "On a pass network, third-man play shows up as triangles.",
+   "ar": "على شبكة التمريرات، يظهر لعب اللاعب الثالث على شكل مثلثات."
+  },
+  {
+   "id": "S8",
+   "start": 42.749,
+   "end": 48.359,
+   "en": "Coach it: in every rondo, reward the pass to the third player, not the obvious one.",
+   "ar": "درّبها: في كل روندو كافئ التمريرة إلى اللاعب الثالث، لا التمريرة الواضحة."
+  },
+  {
+   "id": "S9",
+   "start": 50.059,
+   "end": 55.499,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football.",
+   "ar": "تريد تطبيق هذا مع فريقك؟ احجز جلسة تدريب عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "A → B. B → C. *GOAL.*",
+   "kicker": "COMBINATION PLAY",
+   "size": 130,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "THE *THIRD MAN*",
+   "view": [
+    14,
+    74
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "moves": {
+    "b6": [
+     [
+      0,
+      34,
+      60
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      22
+     ],
+     [
+      150,
+      34,
+      22
+     ],
+     [
+      166,
+      36,
+      40
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      50
+     ],
+     [
+      170,
+      46,
+      50
+     ],
+     [
+      300,
+      46,
+      25
+     ]
+    ],
+    "o6": [
+     [
+      0,
+      42,
+      38
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     162,
+     "b6"
+    ],
+    [
+     176,
+     "b9"
+    ],
+    [
+     284,
+     "b9"
+    ],
+    [
+     298,
+     46.5,
+     26
+    ],
+    [
+     302,
+     "b8"
+    ],
+    [
+     320,
+     "b8"
+    ]
+   ],
+   "lanes": [
+    {
+     "a": "b6",
+     "b": [
+      46,
+      26
+     ],
+     "at": 8,
+     "blocked": true,
+     "until": 160
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      60
+     ],
+     "to": [
+      36,
+      41
+     ],
+     "at": 162
+    },
+    {
+     "from": [
+      46,
+      50
+     ],
+     "to": [
+      46,
+      26
+     ],
+     "at": 172,
+     "dashed": true
+    },
+    {
+     "from": [
+      36,
+      40
+     ],
+     "to": [
+      46.3,
+      26.5
+     ],
+     "at": 284
+    }
+   ],
+   "rings": [
+    {
+     "id": "b6",
+     "at": 4,
+     "color": "#22D3EE",
+     "until": 162
+    },
+    {
+     "id": "b9",
+     "at": 164,
+     "color": "#22D3EE",
+     "until": 288
+    },
+    {
+     "id": "b8",
+     "at": 290
+    }
+   ],
+   "spot": [
+    {
+     "id": "b8",
+     "at": 466,
+     "r": 8
+    }
+   ],
+   "rewind": {
+    "at": 442,
+    "until": 464,
+    "to": 150
+   },
+   "chips": [
+    {
+     "text": "A → C: BLOCKED",
+     "at": 10,
+     "color": "#FF4D4F",
+     "until": 160
+    },
+    {
+     "text": "A → B",
+     "at": 164,
+     "until": 280
+    },
+    {
+     "text": "B → C (THIRD MAN)",
+     "at": 286,
+     "color": "#F5C518",
+     "until": 442
+    },
+    {
+     "text": "NOBODY TRACKS C",
+     "at": 472,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 94,
+   "seg": "S2"
+  },
+  {
+   "type": "stats",
+   "header": "THIRD-MAN COMBINATIONS / GAME",
+   "bars": [
+    {
+     "label": "Average team",
+     "a": 4.1,
+     "max": 14,
+     "dp": 1,
+     "color": "#7D8DB0"
+    },
+    {
+     "label": "Elite possession team",
+     "a": 11.8,
+     "max": 14,
+     "dp": 1,
+     "hl": true
+    }
+   ],
+   "from": 751,
+   "seg": "S6"
+  },
+  {
+   "type": "network",
+   "header": "TRIANGLES = *THIRD-MAN PLAY*",
+   "nodes": {
+    "1": [
+     34,
+     99,
+     30
+    ],
+    "2": [
+     60,
+     76,
+     62
+    ],
+    "5": [
+     43,
+     85,
+     70
+    ],
+    "4": [
+     25,
+     85,
+     66
+    ],
+    "3": [
+     8,
+     76,
+     58
+    ],
+    "6": [
+     34,
+     68,
+     90
+    ],
+    "8": [
+     46,
+     52,
+     74
+    ],
+    "10": [
+     22,
+     52,
+     68
+    ],
+    "7": [
+     60,
+     32,
+     44
+    ],
+    "9": [
+     34,
+     28,
+     36
+    ],
+    "11": [
+     8,
+     32,
+     46
+    ]
+   },
+   "edges": [
+    [
+     "1",
+     "5",
+     8
+    ],
+    [
+     "1",
+     "4",
+     7
+    ],
+    [
+     "5",
+     "4",
+     14
+    ],
+    [
+     "5",
+     "2",
+     16
+    ],
+    [
+     "4",
+     "3",
+     15
+    ],
+    [
+     "5",
+     "6",
+     22
+    ],
+    [
+     "4",
+     "6",
+     20
+    ],
+    [
+     "6",
+     "8",
+     24
+    ],
+    [
+     "6",
+     "10",
+     21
+    ],
+    [
+     "2",
+     "8",
+     14
+    ],
+    [
+     "3",
+     "10",
+     13
+    ],
+    [
+     "8",
+     "7",
+     15
+    ],
+    [
+     "10",
+     "11",
+     14
+    ],
+    [
+     "8",
+     "9",
+     18
+    ],
+    [
+     "10",
+     "9",
+     12
+    ],
+    [
+     "6",
+     "9",
+     16
+    ],
+    [
+     "7",
+     "9",
+     8
+    ],
+    [
+     "11",
+     "9",
+     7
+    ],
+    [
+     "2",
+     "7",
+     12
+    ],
+    [
+     "3",
+     "11",
+     11
+    ]
+   ],
+   "hot": [
+    "6-9",
+    "8-9",
+    "6-8"
+   ],
+   "hotAt": 30,
+   "key": "9",
+   "chips": [
+    {
+     "text": "6 → 9 → 8",
+     "at": 34,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 927,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "In every rondo, reward the pass to the third player, not the obvious one.",
+   "from": 1066,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1248,
+   "seg": "S9"
+  }
+ ]
+}

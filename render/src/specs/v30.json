@@ -1,0 +1,352 @@
+{
+ "id": "v30",
+ "title": "Analyse a Match Like a Pro: 5 Steps",
+ "cover": "ANALYSE A MATCH IN *5 STEPS*",
+ "theme": "v2",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.798,
+   "en": "Ninety minutes of football. Five steps to make sense of it.",
+   "ar": "تسعون دقيقة من كرة القدم، وخمس خطوات لفهمها."
+  },
+  {
+   "id": "S2",
+   "start": 5.098,
+   "end": 9.194,
+   "en": "Step one: the shape. Average positions in and out of possession.",
+   "ar": "الخطوة الأولى: الشكل. متوسط المراكز مع الكرة ومن دونها."
+  },
+  {
+   "id": "S3",
+   "start": 10.494,
+   "end": 17.107,
+   "en": "Step two: split the game into phases. Build-up, progression, final third, transitions, set pieces.",
+   "ar": "الخطوة الثانية: قسّم المباراة إلى مراحل: البناء، التقدّم، الثلث الأخير، التحولات، والكرات الثابتة."
+  },
+  {
+   "id": "S4",
+   "start": 18.407,
+   "end": 21.074,
+   "en": "Step three: tag the key moments, and count them.",
+   "ar": "الخطوة الثالثة: ضع وسمًا للحظات المهمة، واحسبها."
+  },
+  {
+   "id": "S5",
+   "start": 22.374,
+   "end": 26.982,
+   "en": "Step four: find the patterns. Where do they win the ball? Where do they lose it?",
+   "ar": "الخطوة الرابعة: اكتشف الأنماط. أين يستعيدون الكرة؟ وأين يفقدونها؟"
+  },
+  {
+   "id": "S6",
+   "start": 28.282,
+   "end": 34.533,
+   "en": "Step five: turn it into three messages the players can use on Saturday. Three, not thirty.",
+   "ar": "الخطوة الخامسة: حوّلها إلى ثلاث رسائل يستخدمها اللاعبون يوم السبت. ثلاث، لا ثلاثون."
+  },
+  {
+   "id": "S7",
+   "start": 35.833,
+   "end": 40.633,
+   "en": "That's the whole job: from ninety minutes of chaos, to three clear messages.",
+   "ar": "هذا هو العمل كله: من تسعين دقيقة من الفوضى إلى ثلاث رسائل واضحة."
+  },
+  {
+   "id": "S8",
+   "start": 41.933,
+   "end": 47.245,
+   "en": "Shape, phases, tags, patterns, messages. Practise it on one match this week.",
+   "ar": "الشكل، المراحل، الوسوم، الأنماط، الرسائل. طبّقها على مباراة واحدة هذا الأسبوع."
+  },
+  {
+   "id": "S9",
+   "start": 48.545,
+   "end": 54.795,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football.",
+   "ar": "تريد أن تدرّب عينك كمحلّل؟ ابدأ برنامج الإرشاد عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "90 MINUTES. *5* STEPS.",
+   "kicker": "ANALYST WORKFLOW",
+   "size": 136,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "network",
+   "header": "STEP 1 · *SHAPE*",
+   "nodes": {
+    "1": [
+     34,
+     99,
+     30
+    ],
+    "2": [
+     60,
+     76,
+     62
+    ],
+    "5": [
+     43,
+     85,
+     70
+    ],
+    "4": [
+     25,
+     85,
+     66
+    ],
+    "3": [
+     8,
+     76,
+     58
+    ],
+    "6": [
+     34,
+     68,
+     90
+    ],
+    "8": [
+     46,
+     52,
+     74
+    ],
+    "10": [
+     22,
+     52,
+     68
+    ],
+    "7": [
+     60,
+     32,
+     44
+    ],
+    "9": [
+     34,
+     28,
+     36
+    ],
+    "11": [
+     8,
+     32,
+     46
+    ]
+   },
+   "edges": [
+    [
+     "5",
+     "4",
+     12
+    ],
+    [
+     "5",
+     "6",
+     18
+    ],
+    [
+     "4",
+     "6",
+     16
+    ],
+    [
+     "6",
+     "8",
+     20
+    ],
+    [
+     "6",
+     "10",
+     18
+    ],
+    [
+     "2",
+     "8",
+     12
+    ],
+    [
+     "3",
+     "10",
+     12
+    ],
+    [
+     "8",
+     "7",
+     10
+    ],
+    [
+     "10",
+     "11",
+     10
+    ],
+    [
+     "8",
+     "9",
+     8
+    ],
+    [
+     "10",
+     "9",
+     7
+    ],
+    [
+     "5",
+     "2",
+     10
+    ],
+    [
+     "4",
+     "3",
+     10
+    ]
+   ],
+   "chips": [
+    {
+     "text": "AVERAGE POSITIONS · 4-3-3",
+     "at": 20,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 124,
+   "seg": "S2"
+  },
+  {
+   "type": "title",
+   "big": "STEP 2 · *PHASES*",
+   "size": 96,
+   "listTop": 760,
+   "list": [
+    "Build-up",
+    "Progression",
+    "Final third",
+    "Transitions",
+    "Set pieces"
+   ],
+   "stagger": 7,
+   "from": 259,
+   "seg": "S3"
+  },
+  {
+   "type": "stats",
+   "header": "STEP 3 · *TAG & COUNT*",
+   "bars": [
+    {
+     "label": "High regains",
+     "a": 9,
+     "max": 50
+    },
+    {
+     "label": "Ball losses own half",
+     "a": 14,
+     "max": 50,
+     "color": "#FF4D4F"
+    },
+    {
+     "label": "Final-third entries",
+     "a": 41,
+     "max": 50,
+     "hl": true
+    },
+    {
+     "label": "Set pieces",
+     "a": 17,
+     "max": 50
+    }
+   ],
+   "from": 457,
+   "seg": "S4"
+  },
+  {
+   "type": "heatmap",
+   "header": "STEP 4 · *PATTERNS*",
+   "maps": [
+    {
+     "label": "WINS THE BALL",
+     "dir": true,
+     "color": "#22D3EE",
+     "blobs": [
+      [
+       44,
+       40,
+       9,
+       10
+      ],
+      [
+       54,
+       28,
+       7,
+       8
+      ],
+      [
+       34,
+       52,
+       7,
+       7,
+       0.6
+      ]
+     ]
+    },
+    {
+     "label": "LOSES THE BALL",
+     "dir": true,
+     "color": "#FF4D4F",
+     "blobs": [
+      [
+       14,
+       62,
+       9,
+       11
+      ],
+      [
+       20,
+       76,
+       7,
+       8
+      ],
+      [
+       10,
+       48,
+       6,
+       7,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "from": 556,
+   "seg": "S5"
+  },
+  {
+   "type": "kinetic",
+   "big": "3 MESSAGES. *NOT* 30.",
+   "size": 130,
+   "sub": "Step 5 · What players use on Saturday",
+   "from": 704,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "CHAOS → *CLARITY*",
+   "size": 130,
+   "from": 893,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Shape. Phases. Tags. Patterns. Messages. Practise it on one match this week.",
+   "from": 1045,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1211,
+   "seg": "S9"
+  }
+ ]
+}

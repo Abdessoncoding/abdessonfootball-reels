@@ -1,0 +1,791 @@
+{
+ "id": "v09",
+ "title": "Spot the Mistake: 3 Situations",
+ "cover": "SPOT THE *MISTAKE*",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.075,
+   "en": "Spot the mistake. Three situations. Pause if you need to.",
+   "ar": "اكتشف الخطأ. ثلاث حالات. أوقف الفيديو إذا احتجت."
+  },
+  {
+   "id": "S2",
+   "start": 5.375,
+   "end": 11.242,
+   "en": "Situation one. The ball is in midfield. Watch the back four as the line steps up.",
+   "ar": "الحالة الأولى: الكرة في وسط الملعب. راقب خط الدفاع الرباعي وهو يتقدّم."
+  },
+  {
+   "id": "S3",
+   "start": 12.542,
+   "end": 18.323,
+   "en": "Answer: B. The left centre-back stays deeper than his line and plays the striker onside.",
+   "ar": "الإجابة: ب. قلب الدفاع الأيسر يبقى أعمق من خطّه، فيجعل المهاجم في وضعية سليمة."
+  },
+  {
+   "id": "S4",
+   "start": 19.623,
+   "end": 23.549,
+   "en": "Situation two. A corner against us. Count the markers.",
+   "ar": "الحالة الثانية: ركلة ركنية ضدّنا. عُدّ المراقبين."
+  },
+  {
+   "id": "S5",
+   "start": 24.849,
+   "end": 30.374,
+   "en": "Answer: B. Everyone watches the ball. Nobody checks the runner at the back post.",
+   "ar": "الإجابة: ب. الجميع يراقب الكرة، ولا أحد ينتبه للاعب في القائم البعيد."
+  },
+  {
+   "id": "S6",
+   "start": 31.674,
+   "end": 35.343,
+   "en": "Situation three. We've just lost the ball in their half.",
+   "ar": "الحالة الثالثة: فقدنا الكرة للتو في نصف ملعبهم."
+  },
+  {
+   "id": "S7",
+   "start": 36.643,
+   "end": 43.598,
+   "en": "Answer: A. No rest defence. Both full-backs and the six went forward. Three versus two, the other way.",
+   "ar": "الإجابة: أ. لا توجد حماية خلفية. الظهيران ولاعب الارتكاز تقدّموا جميعًا. ثلاثة ضد اثنين في الاتجاه المعاكس."
+  },
+  {
+   "id": "S8",
+   "start": 44.898,
+   "end": 47.437,
+   "en": "How many did you get? Comment your score.",
+   "ar": "كم إجابة صحيحة حصلت عليها؟ اكتب نتيجتك في التعليقات."
+  },
+  {
+   "id": "S9",
+   "start": 48.737,
+   "end": 54.987,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football.",
+   "ar": "تريد أن تدرّب عينك كمحلّل؟ ابدأ برنامج الإرشاد عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "3 SITUATIONS · PAUSE IF YOU NEED",
+   "big": "SPOT THE *MISTAKE*",
+   "size": 124,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "SITUATION 1 · *THE BACK FOUR*",
+   "view": [
+    0,
+    56
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "moves": {
+    "b2": [
+     [
+      0,
+      10,
+      19
+     ],
+     [
+      6,
+      10,
+      19
+     ],
+     [
+      26,
+      10,
+      23
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      26,
+      19
+     ],
+     [
+      6,
+      26,
+      19
+     ],
+     [
+      26,
+      26,
+      23
+     ]
+    ],
+    "b3": [
+     [
+      0,
+      58,
+      19
+     ],
+     [
+      6,
+      58,
+      19
+     ],
+     [
+      26,
+      58,
+      23
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      42,
+      17
+     ],
+     [
+      26,
+      42,
+      16.5
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      38,
+      20
+     ],
+     [
+      43,
+      38,
+      20
+     ],
+     [
+      63,
+      41,
+      8
+     ]
+    ],
+    "o8": [
+     [
+      0,
+      46,
+      40
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o8"
+    ],
+    [
+     45,
+     "o8"
+    ],
+    [
+     61,
+     41.5,
+     8.5
+    ],
+    [
+     65,
+     "o9"
+    ]
+   ],
+   "freeze": {
+    "at": 33,
+    "until": 217
+   },
+   "quiz": {
+    "at": 33,
+    "revealAt": 183,
+    "options": [
+     "Left-back too wide",
+     "Centre-back drops deeper",
+     "Keeper off his line"
+    ],
+    "answer": 1
+   },
+   "lines": [
+    {
+     "y": 23,
+     "at": 187,
+     "label": "THE LINE"
+    },
+    {
+     "y": 16.5,
+     "at": 193,
+     "color": "#FF4D4F",
+     "label": "PLAYS HIM ONSIDE"
+    }
+   ],
+   "rings": [
+    {
+     "id": "b4",
+     "at": 187,
+     "color": "#FF4D4F"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      38,
+      20
+     ],
+     "to": [
+      41,
+      8.5
+     ],
+     "at": 219,
+     "dashed": true
+    }
+   ],
+   "from": 131,
+   "seg": "S2"
+  },
+  {
+   "type": "board",
+   "header": "SITUATION 2 · *THE CORNER*",
+   "view": [
+    0,
+    26
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "up"
+   },
+   "moves": {
+    "b1": [
+     [
+      0,
+      34,
+      1.5
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      30,
+      5
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      37,
+      5
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      43,
+      6
+     ]
+    ],
+    "b2": [
+     [
+      0,
+      32,
+      13
+     ]
+    ],
+    "b3": [
+     [
+      0,
+      36,
+      14
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      34,
+      15.5
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      36,
+      9
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      34,
+      22
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      40,
+      40
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      25,
+      45
+     ]
+    ],
+    "o7": [
+     [
+      0,
+      67.5,
+      0.6
+     ]
+    ],
+    "o5": [
+     [
+      0,
+      34,
+      3.6
+     ]
+    ],
+    "o4": [
+     [
+      0,
+      39,
+      11
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      35.5,
+      11.5
+     ]
+    ],
+    "o10": [
+     [
+      0,
+      45,
+      13
+     ]
+    ],
+    "o6": [
+     [
+      0,
+      29,
+      11
+     ]
+    ],
+    "o8": [
+     [
+      0,
+      20,
+      8
+     ]
+    ],
+    "o11": [
+     [
+      0,
+      41,
+      22
+     ]
+    ],
+    "o2": [
+     [
+      0,
+      20,
+      45
+     ]
+    ],
+    "o3": [
+     [
+      0,
+      50,
+      48
+     ]
+    ],
+    "o1": [
+     [
+      0,
+      34,
+      100
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o7"
+    ],
+    [
+     25,
+     "o7"
+    ],
+    [
+     41,
+     20.5,
+     7.5
+    ],
+    [
+     43,
+     "o8"
+    ]
+   ],
+   "freeze": {
+    "at": 23,
+    "until": 163
+   },
+   "quiz": {
+    "at": 23,
+    "revealAt": 133,
+    "options": [
+     "Near post empty",
+     "Free man at back post",
+     "Too many in the box"
+    ],
+    "answer": 1
+   },
+   "rings": [
+    {
+     "id": "o8",
+     "at": 135,
+     "color": "#FF4D4F"
+    }
+   ],
+   "zones": [
+    {
+     "x": 15,
+     "y": 3,
+     "w": 10,
+     "h": 10,
+     "at": 137,
+     "label": "FREE"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      67,
+      1
+     ],
+     "to": [
+      20.5,
+      7.5
+     ],
+     "at": 163,
+     "ctrl": [
+      44,
+      14
+     ],
+     "color": "#F5C518"
+    }
+   ],
+   "from": 488,
+   "seg": "S4",
+   "xview": [
+    12,
+    68
+   ]
+  },
+  {
+   "type": "board",
+   "header": "SITUATION 3 · *BALL LOST*",
+   "view": [
+    18,
+    100
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "dir": "down"
+   },
+   "moves": {
+    "b2": [
+     [
+      0,
+      60,
+      40
+     ]
+    ],
+    "b3": [
+     [
+      0,
+      8,
+      40
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      34,
+      38
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      26,
+      62
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      42,
+      62
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      30
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      24,
+      30
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      62,
+      25
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      36,
+      22
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      6,
+      25
+     ]
+    ],
+    "b1": [
+     [
+      0,
+      34,
+      100
+     ]
+    ],
+    "o1": [
+     [
+      0,
+      34,
+      4
+     ]
+    ],
+    "o2": [
+     [
+      0,
+      10,
+      18
+     ]
+    ],
+    "o5": [
+     [
+      0,
+      26,
+      16
+     ]
+    ],
+    "o4": [
+     [
+      0,
+      42,
+      16
+     ]
+    ],
+    "o3": [
+     [
+      0,
+      58,
+      18
+     ]
+    ],
+    "o8": [
+     [
+      0,
+      24,
+      35
+     ]
+    ],
+    "o10": [
+     [
+      0,
+      44,
+      36
+     ]
+    ],
+    "o6": [
+     [
+      0,
+      34,
+      45
+     ]
+    ],
+    "o7": [
+     [
+      0,
+      14,
+      55
+     ],
+     [
+      21,
+      14,
+      55
+     ],
+     [
+      43,
+      22,
+      80
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      36,
+      56
+     ],
+     [
+      21,
+      36,
+      56
+     ],
+     [
+      43,
+      33,
+      82
+     ]
+    ],
+    "o11": [
+     [
+      0,
+      54,
+      55
+     ],
+     [
+      21,
+      54,
+      55
+     ],
+     [
+      43,
+      47,
+      80
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     35,
+     40
+    ],
+    [
+     8,
+     "o6"
+    ],
+    [
+     23,
+     "o6"
+    ],
+    [
+     37,
+     33.5,
+     80
+    ]
+   ],
+   "bursts": [
+    {
+     "at": 8,
+     "pos": [
+      34,
+      45
+     ]
+    }
+   ],
+   "freeze": {
+    "at": 19,
+    "until": 157
+   },
+   "quiz": {
+    "at": 19,
+    "revealAt": 127,
+    "options": [
+     "No rest defence",
+     "Winger too wide",
+     "Striker offside"
+    ],
+    "answer": 0
+   },
+   "zones": [
+    {
+     "x": 18,
+     "y": 54,
+     "w": 34,
+     "h": 14,
+     "at": 131,
+     "label": "3 v 2"
+    }
+   ],
+   "rings": [
+    {
+     "id": "b2",
+     "at": 133,
+     "color": "#FF4D4F"
+    },
+    {
+     "id": "b3",
+     "at": 133,
+     "color": "#FF4D4F"
+    },
+    {
+     "id": "b6",
+     "at": 133,
+     "color": "#FF4D4F"
+    }
+   ],
+   "from": 789,
+   "seg": "S6"
+  },
+  {
+   "type": "title",
+   "big": "*?* / 3",
+   "size": 220,
+   "sub": "COMMENT YOUR SCORE",
+   "from": 1119,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1215,
+   "seg": "S9"
+  }
+ ]
+}

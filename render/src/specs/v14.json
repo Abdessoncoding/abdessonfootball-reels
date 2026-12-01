@@ -1,0 +1,384 @@
+{
+ "id": "v14",
+ "title": "Beat a 4-4-2 Press: Build With 3",
+ "cover": "BEAT THE *4-4-2* PRESS",
+ "theme": "v2",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 2.582,
+   "en": "They press with two. You build with three.",
+   "ar": "هم يضغطون باثنين، وأنت تبني بثلاثة."
+  },
+  {
+   "id": "S2",
+   "start": 3.882,
+   "end": 10.133,
+   "en": "Against a four-four-two, two strikers press your two centre-backs. Two against two. No free man.",
+   "ar": "أمام خطة أربعة-أربعة-اثنين، يضغط المهاجمان على قلبَي دفاعك: اثنان ضد اثنين، ولا لاعب حر."
+  },
+  {
+   "id": "S3",
+   "start": 11.433,
+   "end": 16.766,
+   "en": "So add a third. The six drops between the centre-backs. Now it's three against two.",
+   "ar": "لذلك أضف ثالثًا: لاعب الارتكاز ينزل بين قلبَي الدفاع، فتصبح ثلاثة ضد اثنين."
+  },
+  {
+   "id": "S4",
+   "start": 18.066,
+   "end": 23.655,
+   "en": "One centre-back is always free. He carries the ball forward, straight at their midfield.",
+   "ar": "أحد قلبَي الدفاع يبقى حرًا دائمًا، فيتقدّم بالكرة مباشرة نحو وسطهم."
+  },
+  {
+   "id": "S5",
+   "start": 24.955,
+   "end": 30.054,
+   "en": "A midfielder has to step out to stop him, and that leaves space behind for your eight.",
+   "ar": "لاعب وسط عندهم مضطر للخروج لإيقافه، فيترك مساحة خلفه للاعب الوسط عندك."
+  },
+  {
+   "id": "S6",
+   "start": 31.354,
+   "end": 35.215,
+   "en": "Build-up success nearly doubles when you have the extra player.",
+   "ar": "نجاح بناء اللعب يقارب الضعف عندما تملك اللاعب الإضافي."
+  },
+  {
+   "id": "S7",
+   "start": 36.515,
+   "end": 40.825,
+   "en": "The rule is simple: count their pressers, and always build with one more.",
+   "ar": "القاعدة بسيطة: عُدّ لاعبيهم الضاغطين، وابنِ دائمًا بلاعب إضافي."
+  },
+  {
+   "id": "S8",
+   "start": 42.125,
+   "end": 48.61,
+   "en": "Monday drill: a three-versus-two build-up game. Score by passing through the line to a target.",
+   "ar": "تمرين يوم الاثنين: لعبة بناء ثلاثة ضد اثنين. سجّل بتمرير الكرة عبر الخط إلى هدف."
+  },
+  {
+   "id": "S9",
+   "start": 49.91,
+   "end": 55.35,
+   "en": "Want to coach this with your team? Book coaching at abdesson.com/football.",
+   "ar": "تريد تطبيق هذا مع فريقك؟ احجز جلسة تدريب عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "THEY PRESS WITH 2. *YOU* BUILD WITH 3.",
+   "kicker": "BUILD-UP",
+   "size": 110,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "2 v 2 → *3 v 2*",
+   "view": [
+    38,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "moves": {
+    "o9": [
+     [
+      0,
+      28,
+      56
+     ],
+     [
+      26,
+      26,
+      78
+     ]
+    ],
+    "o10": [
+     [
+      0,
+      40,
+      56
+     ],
+     [
+      26,
+      42,
+      78
+     ]
+    ],
+    "b6": [
+     [
+      194,
+      34,
+      72
+     ],
+     [
+      218,
+      34,
+      87
+     ]
+    ],
+    "b4": [
+     [
+      194,
+      24,
+      85
+     ],
+     [
+      218,
+      14,
+      83
+     ],
+     [
+      364,
+      14,
+      83
+     ],
+     [
+      398,
+      18,
+      66
+     ]
+    ],
+    "b5": [
+     [
+      194,
+      44,
+      85
+     ],
+     [
+      218,
+      54,
+      83
+     ]
+    ],
+    "o8": [
+     [
+      530,
+      26,
+      38
+     ],
+     [
+      552,
+      20,
+      58
+     ]
+    ],
+    "b10": [
+     [
+      536,
+      22,
+      63
+     ],
+     [
+      560,
+      24,
+      48
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b5"
+    ],
+    [
+     218,
+     "b5"
+    ],
+    [
+     226,
+     "b6"
+    ],
+    [
+     358,
+     "b6"
+    ],
+    [
+     366,
+     "b4"
+    ],
+    [
+     550,
+     "b4"
+    ],
+    [
+     564,
+     24.5,
+     48.5
+    ],
+    [
+     566,
+     "b10"
+    ]
+   ],
+   "lanes": [
+    {
+     "a": "o9",
+     "b": "b4",
+     "at": 28,
+     "color": "#FF4D4F",
+     "until": 192
+    },
+    {
+     "a": "o10",
+     "b": "b5",
+     "at": 28,
+     "color": "#FF4D4F",
+     "until": 192
+    }
+   ],
+   "zones": [
+    {
+     "x": 8,
+     "y": 78,
+     "w": 52,
+     "h": 12,
+     "at": 220,
+     "color": "#22D3EE",
+     "fill": 0.14,
+     "label": "3 v 2",
+     "until": 368
+    },
+    {
+     "x": 14,
+     "y": 42,
+     "w": 20,
+     "h": 12,
+     "at": 550,
+     "color": "#F5C518",
+     "fill": 0.2,
+     "label": "SPACE"
+    }
+   ],
+   "rings": [
+    {
+     "id": "b4",
+     "at": 362,
+     "until": 550
+    },
+    {
+     "id": "b10",
+     "at": 560
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      72
+     ],
+     "to": [
+      34,
+      86
+     ],
+     "at": 194,
+     "dashed": true
+    },
+    {
+     "from": [
+      14,
+      83
+     ],
+     "to": [
+      18,
+      67
+     ],
+     "at": 364,
+     "dashed": true
+    },
+    {
+     "from": [
+      19,
+      66
+     ],
+     "to": [
+      24.5,
+      49
+     ],
+     "at": 550
+    }
+   ],
+   "chips": [
+    {
+     "text": "2 v 2 · NO FREE MAN",
+     "at": 30,
+     "color": "#FF4D4F",
+     "until": 192
+    },
+    {
+     "text": "SIX DROPS → 3 v 2",
+     "at": 218,
+     "until": 358
+    },
+    {
+     "text": "FREE MAN CARRIES",
+     "at": 366,
+     "color": "#F5C518",
+     "until": 530
+    },
+    {
+     "text": "MIDFIELDER STEPS → SPACE",
+     "at": 552,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 94,
+   "seg": "S2"
+  },
+  {
+   "type": "stats",
+   "header": "BUILD-UP SUCCESS vs 4-4-2 PRESS",
+   "bars": [
+    {
+     "label": "2 at the back",
+     "a": 38,
+     "max": 100,
+     "unit": "%",
+     "color": "#7D8DB0"
+    },
+    {
+     "label": "3 at the back",
+     "a": 67,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    }
+   ],
+   "note": "Possessions reaching the middle third, illustrative.",
+   "from": 781,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "COUNT THEIR PRESSERS. ADD *ONE*.",
+   "size": 110,
+   "from": 910,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Monday drill: 3 v 2 build-up. Score by passing through the line to a target.",
+   "from": 1050,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "BOOK COACHING",
+   "from": 1245,
+   "seg": "S9"
+  }
+ ]
+}

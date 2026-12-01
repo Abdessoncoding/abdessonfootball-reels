@@ -1,0 +1,591 @@
+{
+ "id": "v16",
+ "title": "How to Break a Low Block",
+ "cover": "BREAK THE *LOW BLOCK*",
+ "theme": "v2",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 2.774,
+   "en": "Ten players behind the ball. Now what?",
+   "ar": "عشرة لاعبين خلف الكرة… والآن ماذا؟"
+  },
+  {
+   "id": "S2",
+   "start": 4.474,
+   "end": 9.317,
+   "en": "Against a low block, crossing into a packed box is exactly what they want.",
+   "ar": "أمام التكتّل الدفاعي، إرسال العرضيات إلى منطقة مزدحمة هو بالضبط ما يريدونه."
+  },
+  {
+   "id": "S3",
+   "start": 11.017,
+   "end": 16.137,
+   "en": "Instead, switch fast. The block slides, and slides again, until a gap opens.",
+   "ar": "بدلًا من ذلك، انقل اللعب بسرعة. التكتّل ينزلق مرة بعد مرة حتى تُفتح ثغرة."
+  },
+  {
+   "id": "S4",
+   "start": 17.837,
+   "end": 20.269,
+   "en": "Then get to the byline, and cut it back.",
+   "ar": "ثم اصل إلى خط المرمى، وأرجع الكرة للخلف."
+  },
+  {
+   "id": "S5",
+   "start": 21.969,
+   "end": 28.155,
+   "en": "The cutback goes away from the keeper and behind defenders who are running toward their own goal.",
+   "ar": "الإرجاعة تبتعد عن الحارس، وتمرّ خلف مدافعين يركضون نحو مرماهم."
+  },
+  {
+   "id": "S6",
+   "start": 29.855,
+   "end": 33.781,
+   "en": "That's why a cutback is worth around three times more than a cross.",
+   "ar": "لهذا تساوي الإرجاعة نحو ثلاثة أضعاف قيمة العرضية."
+  },
+  {
+   "id": "S7",
+   "start": 35.481,
+   "end": 40.345,
+   "en": "So the recipe is: switch, byline, cutback. Patience first, then speed.",
+   "ar": "إذن الوصفة: نقل اللعب، خط المرمى، إرجاعة. الصبر أولًا ثم السرعة."
+  },
+  {
+   "id": "S8",
+   "start": 42.045,
+   "end": 46.589,
+   "en": "Count your crosses against a low block. If it's twenty, the plan is wrong.",
+   "ar": "عُدّ عرضياتك أمام التكتّل. إن كانت عشرين، فالخطة خاطئة."
+  },
+  {
+   "id": "S9",
+   "start": 48.289,
+   "end": 54.603,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "10 PLAYERS *BEHIND* THE BALL.",
+   "kicker": "LOW BLOCK",
+   "size": 120,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "BREAK THE *LOW BLOCK*",
+   "view": [
+    0,
+    58
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "orange": {
+    "f": "5-4-1",
+    "dir": "down",
+    "block": "low"
+   },
+   "moves": {
+    "o2": [
+     [
+      0,
+      5,
+      18.6
+     ],
+     [
+      166,
+      5,
+      18.6
+     ],
+     [
+      182,
+      2,
+      18.6
+     ],
+     [
+      206,
+      12,
+      18.6
+     ]
+    ],
+    "o5": [
+     [
+      0,
+      22,
+      15.1
+     ],
+     [
+      166,
+      22,
+      15.1
+     ],
+     [
+      182,
+      16,
+      15.1
+     ],
+     [
+      206,
+      29,
+      15.1
+     ]
+    ],
+    "o4": [
+     [
+      0,
+      34,
+      13.7
+     ],
+     [
+      166,
+      34,
+      13.7
+     ],
+     [
+      182,
+      28,
+      13.7
+     ],
+     [
+      206,
+      41,
+      13.7
+     ]
+    ],
+    "o6": [
+     [
+      0,
+      46,
+      15.1
+     ],
+     [
+      166,
+      46,
+      15.1
+     ],
+     [
+      182,
+      40,
+      15.1
+     ],
+     [
+      206,
+      53,
+      15.1
+     ]
+    ],
+    "o3": [
+     [
+      0,
+      63,
+      18.6
+     ],
+     [
+      166,
+      63,
+      18.6
+     ],
+     [
+      182,
+      57,
+      18.6
+     ],
+     [
+      206,
+      66,
+      18.6
+     ]
+    ],
+    "o7": [
+     [
+      0,
+      10,
+      27
+     ],
+     [
+      166,
+      10,
+      27
+     ],
+     [
+      182,
+      4,
+      27
+     ],
+     [
+      206,
+      17,
+      27
+     ]
+    ],
+    "o8": [
+     [
+      0,
+      26,
+      24.9
+     ],
+     [
+      166,
+      26,
+      24.9
+     ],
+     [
+      182,
+      20,
+      24.9
+     ],
+     [
+      206,
+      33,
+      24.9
+     ]
+    ],
+    "o10": [
+     [
+      0,
+      42,
+      24.9
+     ],
+     [
+      166,
+      42,
+      24.9
+     ],
+     [
+      182,
+      36,
+      24.9
+     ],
+     [
+      206,
+      49,
+      24.9
+     ]
+    ],
+    "o11": [
+     [
+      0,
+      58,
+      27
+     ],
+     [
+      166,
+      58,
+      27
+     ],
+     [
+      182,
+      52,
+      27
+     ],
+     [
+      206,
+      65,
+      27
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      34,
+      36.8
+     ],
+     [
+      166,
+      34,
+      36.8
+     ],
+     [
+      182,
+      28,
+      36.8
+     ],
+     [
+      206,
+      41,
+      36.8
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      60,
+      21.4
+     ],
+     [
+      337,
+      60,
+      21.4
+     ],
+     [
+      363,
+      62,
+      5
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      43.8
+     ],
+     [
+      347,
+      46,
+      43.8
+     ],
+     [
+      371,
+      36,
+      12
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      8,
+      21.4
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b11"
+    ],
+    [
+     166,
+     "b11"
+    ],
+    [
+     176,
+     "b10"
+    ],
+    [
+     184,
+     "b6"
+    ],
+    [
+     192,
+     "b8"
+    ],
+    [
+     202,
+     "b7"
+    ],
+    [
+     337,
+     "b7"
+    ],
+    [
+     363,
+     "b7"
+    ],
+    [
+     375,
+     36.5,
+     12.5
+    ],
+    [
+     377,
+     "b8"
+    ]
+   ],
+   "zones": [
+    {
+     "x": 14,
+     "y": 0,
+     "w": 40,
+     "h": 17,
+     "at": 10,
+     "label": "PACKED",
+     "until": 166
+    },
+    {
+     "x": 24,
+     "y": 9,
+     "w": 22,
+     "h": 8,
+     "at": 365,
+     "color": "#F5C518",
+     "fill": 0.25,
+     "label": "CUTBACK"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      8,
+      21
+     ],
+     "to": [
+      22,
+      44
+     ],
+     "at": 166,
+     "w": 4
+    },
+    {
+     "from": [
+      22,
+      44
+     ],
+     "to": [
+      34,
+      56
+     ],
+     "at": 176,
+     "w": 4
+    },
+    {
+     "from": [
+      34,
+      56
+     ],
+     "to": [
+      46,
+      44
+     ],
+     "at": 184,
+     "w": 4
+    },
+    {
+     "from": [
+      46,
+      44
+     ],
+     "to": [
+      60,
+      22
+     ],
+     "at": 192,
+     "w": 4
+    },
+    {
+     "from": [
+      60,
+      22
+     ],
+     "to": [
+      62,
+      6
+     ],
+     "at": 339,
+     "dashed": true
+    },
+    {
+     "from": [
+      62,
+      5.5
+     ],
+     "to": [
+      37,
+      12.5
+     ],
+     "at": 363,
+     "color": "#F5C518"
+    }
+   ],
+   "spot": [
+    {
+     "pos": [
+      36,
+      12
+     ],
+     "at": 440,
+     "r": 10
+    }
+   ],
+   "cam": [
+    [
+     347,
+     34,
+     29,
+     1
+    ],
+    [
+     367,
+     46,
+     12,
+     1.55
+    ]
+   ],
+   "chips": [
+    {
+     "text": "CROSSES: THEY WIN THESE",
+     "at": 14,
+     "color": "#FF4D4F",
+     "until": 166
+    },
+    {
+     "text": "SWITCH · SWITCH",
+     "at": 170,
+     "until": 337
+    },
+    {
+     "text": "BYLINE → CUTBACK",
+     "at": 357,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 109,
+   "seg": "S2"
+  },
+  {
+   "type": "stats",
+   "header": "CUTBACK vs CROSS",
+   "legend": [
+    "Cutback",
+    "Cross"
+   ],
+   "bars": [
+    {
+     "label": "xG per shot",
+     "a": 0.24,
+     "b": 0.08,
+     "max": 0.3,
+     "dp": 2
+    },
+    {
+     "label": "Shot conversion",
+     "a": 21,
+     "b": 9,
+     "max": 25,
+     "unit": "%"
+    }
+   ],
+   "from": 743,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "SWITCH. BYLINE. *CUTBACK.*",
+   "size": 124,
+   "sub": "Patience first, then speed.",
+   "from": 884,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Count your crosses against a low block. If it's twenty, the plan is wrong.",
+   "from": 1048,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1204,
+   "seg": "S9"
+  }
+ ]
+}

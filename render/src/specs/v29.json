@@ -1,0 +1,518 @@
+{
+ "id": "v29",
+ "title": "Spot the Mistake 2",
+ "cover": "SPOT THE MISTAKE *2*",
+ "theme": "v2",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.523,
+   "en": "Spot the mistake, round two. Three situations. Harder this time.",
+   "ar": "اكتشف الخطأ، الجولة الثانية: ثلاث حالات، وأصعب هذه المرة."
+  },
+  {
+   "id": "S2",
+   "start": 5.756,
+   "end": 10.087,
+   "en": "Situation one. We're pressing their build-up. Watch our left winger.",
+   "ar": "الحالة الأولى: نضغط على بنائهم للعب. راقب جناحنا الأيسر."
+  },
+  {
+   "id": "S3",
+   "start": 11.319,
+   "end": 17.805,
+   "en": "Answer: B. He presses the centre-back from the wrong side, and leaves the full-back free. Press broken.",
+   "ar": "الإجابة: ب. يضغط على قلب الدفاع من الجهة الخاطئة ويترك الظهير حرًا. انكسر الضغط."
+  },
+  {
+   "id": "S4",
+   "start": 19.037,
+   "end": 22.685,
+   "en": "Situation two. Our own build-up. Who should receive?",
+   "ar": "الحالة الثانية: بناء لعبنا نحن. من يجب أن يستلم؟"
+  },
+  {
+   "id": "S5",
+   "start": 23.918,
+   "end": 30.467,
+   "en": "Answer: A. The six is hiding behind their striker, in his cover shadow. He has to move to be found.",
+   "ar": "الإجابة: أ. لاعب الارتكاز يختبئ خلف مهاجمهم، في ظلّ تغطيته. عليه أن يتحرّك ليصبح متاحًا."
+  },
+  {
+   "id": "S6",
+   "start": 31.7,
+   "end": 35.988,
+   "en": "Situation three. They reach the byline. Watch our back line.",
+   "ar": "الحالة الثالثة: وصلوا إلى خط المرمى. راقب خط دفاعنا."
+  },
+  {
+   "id": "S7",
+   "start": 37.22,
+   "end": 43.855,
+   "en": "Answer: A. Everyone drops onto the goal line. The cutback zone at the penalty spot is empty.",
+   "ar": "الإجابة: أ. الجميع يتراجع إلى خط المرمى، ومنطقة الإرجاع عند نقطة الجزاء فارغة."
+  },
+  {
+   "id": "S8",
+   "start": 45.087,
+   "end": 48.117,
+   "en": "How many did you get this time? Comment your score.",
+   "ar": "كم إجابة صحيحة حصلت عليها هذه المرة؟ اكتب نتيجتك في التعليقات."
+  },
+  {
+   "id": "S9",
+   "start": 49.349,
+   "end": 55.6,
+   "en": "Want to train your eye like an analyst? Start mentoring at abdesson.com/football.",
+   "ar": "تريد أن تدرّب عينك كمحلّل؟ ابدأ برنامج الإرشاد عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "SPOT THE MISTAKE *2*",
+   "kicker": "ROUND TWO · HARDER",
+   "size": 130,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "SITUATION 1 · *THE PRESS*",
+   "view": [
+    44,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "down",
+    "block": "high"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "up"
+   },
+   "moves": {
+    "b11": [
+     [
+      0,
+      60,
+      83.6
+     ],
+     [
+      10,
+      60,
+      83.6
+     ],
+     [
+      34,
+      50,
+      88
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      30,
+      88
+     ]
+    ],
+    "o5": [
+     [
+      0,
+      44,
+      86
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o4"
+    ],
+    [
+     8,
+     "o4"
+    ],
+    [
+     24,
+     "o5"
+    ],
+    [
+     43,
+     "o5"
+    ],
+    [
+     59,
+     "o2"
+    ],
+    [
+     83,
+     "o2"
+    ]
+   ],
+   "freeze": {
+    "at": 39,
+    "until": 172
+   },
+   "quiz": {
+    "at": 39,
+    "revealAt": 142,
+    "options": [
+     "Striker too slow",
+     "Winger leaves the full-back",
+     "Six too deep"
+    ],
+    "answer": 1
+   },
+   "lanes": [
+    {
+     "a": "o5",
+     "b": "o2",
+     "at": 146,
+     "color": "#FF4D4F"
+    }
+   ],
+   "rings": [
+    {
+     "id": "b11",
+     "at": 146,
+     "color": "#FF4D4F"
+    },
+    {
+     "id": "o2",
+     "at": 150,
+     "color": "#F5C518"
+    }
+   ],
+   "spot": [
+    {
+     "id": "o2",
+     "at": 152,
+     "r": 9,
+     "until": 182
+    }
+   ],
+   "from": 141,
+   "seg": "S2"
+  },
+  {
+   "type": "board",
+   "header": "SITUATION 2 · *WHO RECEIVES?*",
+   "view": [
+    44,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "moves": {
+    "b6": [
+     [
+      0,
+      34,
+      72
+     ],
+     [
+      38,
+      34,
+      72
+     ],
+     [
+      58,
+      26,
+      72
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      34,
+      64
+     ]
+    ],
+    "o10": [
+     [
+      0,
+      46,
+      62
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      44,
+      86
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      22,
+      86
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b4"
+    ],
+    [
+     14,
+     "b4"
+    ],
+    [
+     30,
+     "b5"
+    ],
+    [
+     60,
+     "b5"
+    ],
+    [
+     72,
+     "b6"
+    ]
+   ],
+   "freeze": {
+    "at": 34,
+    "until": 155
+   },
+   "quiz": {
+    "at": 34,
+    "revealAt": 125,
+    "options": [
+     "Six hides in the cover shadow",
+     "Full-backs too wide",
+     "Keeper too high"
+    ],
+    "answer": 0
+   },
+   "shadows": [
+    {
+     "from": "o9",
+     "to": [
+      34,
+      78
+     ],
+     "at": 129
+    }
+   ],
+   "rings": [
+    {
+     "id": "b6",
+     "at": 129,
+     "color": "#FF4D4F"
+    }
+   ],
+   "from": 473,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "SITUATION 3 · *THE BYLINE*",
+   "view": [
+    0,
+    40
+   ],
+   "maxH": 720,
+   "blue": {
+    "f": "4-4-2",
+    "dir": "down"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "dir": "up",
+    "block": "high"
+   },
+   "moves": {
+    "b2": [
+     [
+      0,
+      26,
+      12
+     ],
+     [
+      30,
+      27,
+      3
+     ]
+    ],
+    "b5": [
+     [
+      0,
+      31,
+      11
+     ],
+     [
+      30,
+      32,
+      3
+     ]
+    ],
+    "b4": [
+     [
+      0,
+      38,
+      11
+     ],
+     [
+      30,
+      38,
+      3
+     ]
+    ],
+    "b3": [
+     [
+      0,
+      50,
+      12
+     ],
+     [
+      30,
+      48,
+      4
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      34,
+      20
+     ],
+     [
+      30,
+      34,
+      8
+     ]
+    ],
+    "o11": [
+     [
+      0,
+      62,
+      12
+     ],
+     [
+      24,
+      63,
+      3
+     ]
+    ],
+    "o8": [
+     [
+      0,
+      36,
+      26
+     ],
+     [
+      36,
+      35,
+      12
+     ]
+    ],
+    "o9": [
+     [
+      0,
+      33,
+      16
+     ],
+     [
+      30,
+      34,
+      5
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o11"
+    ],
+    [
+     44,
+     "o11"
+    ],
+    [
+     56,
+     35,
+     12.5
+    ],
+    [
+     58,
+     "o8"
+    ],
+    [
+     66,
+     "o8"
+    ],
+    [
+     76,
+     34,
+     0
+    ]
+   ],
+   "freeze": {
+    "at": 40,
+    "until": 171
+   },
+   "quiz": {
+    "at": 40,
+    "revealAt": 141,
+    "options": [
+     "Line drops, cutback zone empty",
+     "Keeper off his line",
+     "Winger offside"
+    ],
+    "answer": 0
+   },
+   "zones": [
+    {
+     "x": 26,
+     "y": 9,
+     "w": 18,
+     "h": 7,
+     "at": 145,
+     "label": "EMPTY"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      63,
+      3
+     ],
+     "to": [
+      35,
+      12.5
+     ],
+     "at": 173,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 789,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "*?* / 3",
+   "size": 220,
+   "sub": "COMMENT YOUR SCORE",
+   "from": 1124,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "START MENTORING",
+   "from": 1231,
+   "seg": "S9"
+  }
+ ]
+}

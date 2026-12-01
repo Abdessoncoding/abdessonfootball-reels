@@ -1,0 +1,264 @@
+{
+ "id": "v26",
+ "title": "Penalties: Where to Shoot",
+ "cover": "PENALTIES: *WHERE* TO SHOOT",
+ "theme": "v2",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.627,
+   "en": "Twelve yards. One choice. Here's what the numbers say.",
+   "ar": "اثنتا عشرة ياردة، وقرار واحد. وهذا ما تقوله الأرقام."
+  },
+  {
+   "id": "S2",
+   "start": 4.927,
+   "end": 8.426,
+   "en": "Here's how often penalties score, by where they're aimed.",
+   "ar": "هذه نسبة تسجيل ركلات الجزاء حسب مكان التسديد."
+  },
+  {
+   "id": "S3",
+   "start": 9.726,
+   "end": 16.83,
+   "en": "Top corners score almost every time on target. But they're the hardest to hit: more misses over the bar.",
+   "ar": "الزوايا العليا تُسجَّل تقريبًا دائمًا إذا كانت على المرمى، لكنها الأصعب: أخطاء أكثر فوق العارضة."
+  },
+  {
+   "id": "S4",
+   "start": 18.13,
+   "end": 22.055,
+   "en": "Low corners are the most popular choice, and the most saved.",
+   "ar": "الزوايا السفلية هي الخيار الأكثر شيوعًا، والأكثر تصديًا."
+  },
+  {
+   "id": "S5",
+   "start": 23.355,
+   "end": 28.07,
+   "en": "And keepers dive most of the time, so a calm shot down the middle can win.",
+   "ar": "والحراس يرتمون في معظم الأحيان، لذلك قد تنجح تسديدة هادئة في المنتصف."
+  },
+  {
+   "id": "S6",
+   "start": 29.37,
+   "end": 35.535,
+   "en": "Analysts build a dossier on every opposition taker: favourite side, run-up, record.",
+   "ar": "المحلّلون يُعدّون ملفًا لكل منفّذ عند الخصم: الجهة المفضّلة، طريقة الركض، والسجل."
+  },
+  {
+   "id": "S7",
+   "start": 36.835,
+   "end": 39.801,
+   "en": "And on their goalkeeper: which way he moves first.",
+   "ar": "وعلى حارسهم: إلى أي جهة يتحرك أولًا."
+  },
+  {
+   "id": "S8",
+   "start": 41.101,
+   "end": 46.327,
+   "en": "Penalties aren't luck. Study the taker, study the keeper, and practise under pressure.",
+   "ar": "ركلات الجزاء ليست حظًا. ادرس المنفّذ، وادرس الحارس، وتدرّب تحت الضغط."
+  },
+  {
+   "id": "S9",
+   "start": 47.627,
+   "end": 53.942,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "12 YARDS. *1* CHOICE.",
+   "kicker": "PENALTY ANALYSIS",
+   "size": 136,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "goal",
+   "header": "CONVERSION *BY ZONE*",
+   "sub": "% scored, by where the shot is aimed",
+   "cells": [
+    [
+     86,
+     81,
+     87
+    ],
+    [
+     74,
+     69,
+     72
+    ]
+   ],
+   "chips": [
+    {
+     "text": "TOP = HARDEST TO HIT",
+     "at": 129,
+     "color": "#F5C518"
+    }
+   ],
+   "from": 120,
+   "seg": "S2"
+  },
+  {
+   "type": "goal",
+   "header": "WHERE TAKERS *AIM*",
+   "sub": "share of penalties",
+   "cells": [
+    [
+     6,
+     3,
+     7
+    ],
+    [
+     33,
+     12,
+     39
+    ]
+   ],
+   "shots": [
+    [
+     0.12,
+     0.8
+    ],
+    [
+     0.15,
+     0.75
+    ],
+    [
+     0.85,
+     0.78
+    ],
+    [
+     0.9,
+     0.72
+    ],
+    [
+     0.1,
+     0.85
+    ],
+    [
+     0.88,
+     0.85
+    ],
+    [
+     0.5,
+     0.7
+    ],
+    [
+     0.2,
+     0.2
+    ],
+    [
+     0.82,
+     0.25
+    ]
+   ],
+   "shotsAt": 30,
+   "chips": [
+    {
+     "text": "LOW CORNERS: MOST SAVED",
+     "at": 24,
+     "color": "#FF4D4F"
+    }
+   ],
+   "from": 450,
+   "seg": "S4"
+  },
+  {
+   "type": "kinetic",
+   "big": "KEEPERS *DIVE*.",
+   "size": 160,
+   "sub": "Down the middle can win",
+   "from": 581,
+   "seg": "S5"
+  },
+  {
+   "type": "versus",
+   "header": "THE *TAKER* DOSSIER",
+   "labels": [
+    "Aims to natural side",
+    "Penalties taken",
+    "Scored"
+   ],
+   "units": [
+    "%",
+    "",
+    "%"
+   ],
+   "dp": [
+    0,
+    0,
+    0
+   ],
+   "win": [
+    0,
+    0,
+    0
+   ],
+   "a": {
+    "name": "TAKER A",
+    "sub": "Right-footed · long run-up",
+    "rows": [
+     78,
+     14,
+     86
+    ]
+   },
+   "b": {
+    "name": "TAKER B",
+    "sub": "Left-footed · stutter",
+    "rows": [
+     52,
+     9,
+     78
+    ]
+   },
+   "from": 731,
+   "seg": "S6"
+  },
+  {
+   "type": "stats",
+   "header": "THEIR KEEPER · FIRST MOVE",
+   "bars": [
+    {
+     "label": "Dives to his left",
+     "a": 58,
+     "max": 100,
+     "unit": "%",
+     "hl": true
+    },
+    {
+     "label": "Stays central",
+     "a": 9,
+     "max": 100,
+     "unit": "%"
+    },
+    {
+     "label": "Dives to his right",
+     "a": 33,
+     "max": 100,
+     "unit": "%"
+    }
+   ],
+   "from": 918,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Penalties aren't luck. Study the taker, study the keeper, practise under pressure.",
+   "from": 1025,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1188,
+   "seg": "S9"
+  }
+ ]
+}

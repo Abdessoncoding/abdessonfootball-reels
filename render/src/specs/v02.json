@@ -1,0 +1,619 @@
+{
+ "id": "v02",
+ "title": "Find the Weak Link in a Back Four",
+ "cover": "FIND THE *WEAK LINK*",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.289,
+   "en": "Every back four has a weak link. Here's how analysts find it.",
+   "ar": "لكل خط دفاع رباعي حلقة ضعيفة. هكذا يجدها المحلّلون."
+  },
+  {
+   "id": "S2",
+   "start": 5.412,
+   "end": 11.343,
+   "en": "Watch the distances, not the players. A good line stays compact when the ball goes wide.",
+   "ar": "راقب المسافات لا اللاعبين. الخط الجيد يبقى متماسكًا عندما تذهب الكرة إلى الطرف."
+  },
+  {
+   "id": "S3",
+   "start": 12.466,
+   "end": 17.287,
+   "en": "This one doesn't. The right-back steps out, and the gap to his centre-back doubles.",
+   "ar": "هذا الخط لا يفعل. الظهير الأيمن يخرج، فتتضاعف المسافة بينه وبين قلب الدفاع."
+  },
+  {
+   "id": "S4",
+   "start": 18.41,
+   "end": 22.037,
+   "en": "That channel is the target. A midfield runner attacks it.",
+   "ar": "هذه القناة هي الهدف. لاعب وسط يهاجمها بانطلاقة."
+  },
+  {
+   "id": "S5",
+   "start": 23.16,
+   "end": 29.176,
+   "en": "Second clue: line height. Their centre-backs drop early, so there's space to shoot in front of them.",
+   "ar": "المؤشر الثاني: ارتفاع الخط. قلبا الدفاع يتراجعان مبكرًا، فتظهر مساحة للتسديد أمامهما."
+  },
+  {
+   "id": "S6",
+   "start": 30.3,
+   "end": 36.145,
+   "en": "Third: pace. Track top sprint speed. Their left centre-back is the slowest in the line.",
+   "ar": "ثالثًا: السرعة. تابع أقصى سرعة عدو. قلب الدفاع الأيسر هو الأبطأ في الخط."
+  },
+  {
+   "id": "S7",
+   "start": 37.268,
+   "end": 41.706,
+   "en": "So you isolate him. Switch the play, and run in behind on his side.",
+   "ar": "إذن اعزله: انقل اللعب إلى الجهة الأخرى، واركض خلفه في جهته."
+  },
+  {
+   "id": "S8",
+   "start": 42.829,
+   "end": 48.162,
+   "en": "The rule: attack the gap, not the man. Distances tell you where the line will break.",
+   "ar": "القاعدة: هاجم الفراغ لا اللاعب. المسافات تخبرك أين سينكسر الخط."
+  },
+  {
+   "id": "S9",
+   "start": 49.285,
+   "end": 55.6,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "OPPONENT ANALYSIS",
+   "big": "FIND THE *WEAK LINK*",
+   "size": 124,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "board",
+   "header": "DISTANCES, NOT PLAYERS",
+   "view": [
+    0,
+    58
+   ],
+   "orange": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "down"
+   },
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "moves": {
+    "o2": [
+     [
+      0,
+      17,
+      19
+     ],
+     [
+      184,
+      17,
+      19
+     ],
+     [
+      208,
+      9,
+      26
+     ]
+    ],
+    "o5": [
+     [
+      0,
+      28,
+      17
+     ]
+    ],
+    "o4": [
+     [
+      0,
+      40,
+      17
+     ]
+    ],
+    "o3": [
+     [
+      0,
+      51,
+      19
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      20
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      22,
+      43.8
+     ],
+     [
+      332,
+      22,
+      43.8
+     ],
+     [
+      362,
+      20,
+      13
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b10"
+    ],
+    [
+     10,
+     "b10"
+    ],
+    [
+     26,
+     "b11"
+    ],
+    [
+     342,
+     "b11"
+    ],
+    [
+     358,
+     20.5,
+     12.5
+    ],
+    [
+     364,
+     "b10"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": "b10",
+     "to": "b11",
+     "at": 10
+    },
+    {
+     "from": [
+      22,
+      43.8
+     ],
+     "to": [
+      20,
+      14
+     ],
+     "at": 332,
+     "dashed": true
+    },
+    {
+     "from": [
+      8,
+      22
+     ],
+     "to": [
+      20,
+      13.5
+     ],
+     "at": 342,
+     "ctrl": [
+      12,
+      14
+     ]
+    }
+   ],
+   "gaps": [
+    {
+     "a": "o2",
+     "b": "o5",
+     "at": 8,
+     "warn": 13
+    },
+    {
+     "a": "o5",
+     "b": "o4",
+     "at": 12,
+     "warn": 13,
+     "until": 180
+    },
+    {
+     "a": "o4",
+     "b": "o3",
+     "at": 16,
+     "warn": 13,
+     "until": 180
+    }
+   ],
+   "zones": [
+    {
+     "x": 11,
+     "y": 8,
+     "w": 15,
+     "h": 14,
+     "at": 210,
+     "label": "CHANNEL"
+    }
+   ],
+   "rings": [
+    {
+     "id": "o2",
+     "at": 184,
+     "color": "#FF4D4F"
+    }
+   ],
+   "chips": [
+    {
+     "text": "COMPACT LINE ✓",
+     "at": 20,
+     "until": 180
+    },
+    {
+     "text": "GAP DOUBLES ✕",
+     "at": 206,
+     "color": "#FF4D4F"
+    }
+   ],
+   "from": 132,
+   "seg": "S2"
+  },
+  {
+   "type": "board",
+   "header": "CLUE 2 · *LINE HEIGHT*",
+   "view": [
+    0,
+    62
+   ],
+   "orange": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "down"
+   },
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      34,
+      20
+     ]
+    ],
+    "o5": [
+     [
+      0,
+      28,
+      17
+     ],
+     [
+      30,
+      28,
+      11
+     ]
+    ],
+    "o4": [
+     [
+      0,
+      40,
+      17
+     ],
+     [
+      30,
+      40,
+      11
+     ]
+    ],
+    "o2": [
+     [
+      0,
+      17,
+      19
+     ],
+     [
+      30,
+      17,
+      13
+     ]
+    ],
+    "o3": [
+     [
+      0,
+      51,
+      19
+     ],
+     [
+      30,
+      51,
+      13
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      34,
+      56
+     ],
+     [
+      44,
+      34,
+      33
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     60,
+     "b6"
+    ]
+   ],
+   "lines": [
+    {
+     "y": "o5",
+     "at": 2,
+     "label": "BACK LINE"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      56
+     ],
+     "to": [
+      34,
+      34
+     ],
+     "at": 4,
+     "dashed": true
+    }
+   ],
+   "zones": [
+    {
+     "x": 14,
+     "y": 13,
+     "w": 40,
+     "h": 15,
+     "at": 36,
+     "color": "#F5C518",
+     "fill": 0.18,
+     "label": "SPACE TO SHOOT"
+    }
+   ],
+   "chips": [
+    {
+     "text": "CBs DROP EARLY",
+     "at": 26
+    }
+   ],
+   "from": 576,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "CLUE 3 · TOP SPEED (km/h)",
+   "bars": [
+    {
+     "label": "Right-back",
+     "a": 32.4,
+     "max": 36,
+     "dp": 1
+    },
+    {
+     "label": "Right centre-back",
+     "a": 31.0,
+     "max": 36,
+     "dp": 1
+    },
+    {
+     "label": "Left centre-back",
+     "a": 28.9,
+     "max": 36,
+     "dp": 1,
+     "hl": true
+    },
+    {
+     "label": "Left-back",
+     "a": 33.1,
+     "max": 36,
+     "dp": 1
+    }
+   ],
+   "note": "Slowest defender = your target.",
+   "from": 755,
+   "seg": "S6"
+  },
+  {
+   "type": "board",
+   "header": "ISOLATE THE *SLOWEST* CB",
+   "view": [
+    0,
+    58
+   ],
+   "orange": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "down"
+   },
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "moves": {
+    "o2": [
+     [
+      0,
+      17,
+      19
+     ]
+    ],
+    "o5": [
+     [
+      0,
+      28,
+      17
+     ]
+    ],
+    "o4": [
+     [
+      0,
+      40,
+      17
+     ]
+    ],
+    "o3": [
+     [
+      0,
+      51,
+      19
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      20
+     ],
+     [
+      30,
+      34,
+      20
+     ],
+     [
+      56,
+      45,
+      6
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      60,
+      21.4
+     ],
+     [
+      28,
+      60,
+      24
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b10"
+    ],
+    [
+     8,
+     "b10"
+    ],
+    [
+     28,
+     "b7"
+    ],
+    [
+     40,
+     "b7"
+    ],
+    [
+     56,
+     45.5,
+     6.5
+    ]
+   ],
+   "arrows": [
+    {
+     "from": "b10",
+     "to": [
+      60,
+      24
+     ],
+     "at": 8,
+     "ctrl": [
+      40,
+      18
+     ],
+     "color": "#F5C518"
+    },
+    {
+     "from": [
+      34,
+      20
+     ],
+     "to": [
+      45,
+      6.5
+     ],
+     "at": 30,
+     "dashed": true
+    },
+    {
+     "from": [
+      60,
+      24
+     ],
+     "to": [
+      45.5,
+      7
+     ],
+     "at": 40
+    }
+   ],
+   "rings": [
+    {
+     "id": "o4",
+     "at": 2,
+     "color": "#FF4D4F"
+    }
+   ],
+   "chips": [
+    {
+     "text": "TARGET: SLOWEST CB",
+     "at": 4,
+     "color": "#FF4D4F"
+    },
+    {
+     "text": "SWITCH → RUN IN BEHIND",
+     "at": 34
+    }
+   ],
+   "from": 929,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Attack the gap, not the man. Distances tell you where the line breaks.",
+   "from": 1068,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1229,
+   "seg": "S9"
+  }
+ ]
+}

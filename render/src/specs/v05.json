@@ -1,0 +1,371 @@
+{
+ "id": "v05",
+ "title": "Heat Map Challenge: Guess the Position",
+ "cover": "GUESS THE *POSITION*",
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 2.795,
+   "en": "One heat map. Can you guess the position?",
+   "ar": "خريطة حرارية واحدة. هل تستطيع تخمين المركز؟"
+  },
+  {
+   "id": "S2",
+   "start": 4.095,
+   "end": 6.975,
+   "en": "Player A. Winger, full-back, or number ten?",
+   "ar": "اللاعب الأول: جناح، ظهير، أم رقم عشرة؟"
+  },
+  {
+   "id": "S3",
+   "start": 8.275,
+   "end": 14.185,
+   "en": "Full-back. Look at the length, from his own box to the opponent's. A modern attacking full-back.",
+   "ar": "ظهير. انظر إلى الامتداد: من منطقته إلى منطقة الخصم. ظهير هجومي حديث."
+  },
+  {
+   "id": "S4",
+   "start": 15.485,
+   "end": 18.791,
+   "en": "Player B. Centre-back, holding six, or striker?",
+   "ar": "اللاعب الثاني: قلب دفاع، لاعب ارتكاز، أم مهاجم؟"
+  },
+  {
+   "id": "S5",
+   "start": 20.091,
+   "end": 26.257,
+   "en": "Holding six. Central, in front of the defence, never far from the ball. He's the team's balance.",
+   "ar": "لاعب ارتكاز. في العمق، أمام الدفاع، وقريب دائمًا من الكرة. إنه ميزان الفريق."
+  },
+  {
+   "id": "S6",
+   "start": 27.557,
+   "end": 32.805,
+   "en": "But heat maps hide one thing. They show where a player was, not what he did with the ball.",
+   "ar": "لكن الخرائط الحرارية تُخفي شيئًا: تُظهر أين كان اللاعب، لا ماذا فعل بالكرة."
+  },
+  {
+   "id": "S7",
+   "start": 34.105,
+   "end": 39.865,
+   "en": "So analysts add a pass map. Same player: twenty forward passes, four into the box.",
+   "ar": "لذلك يضيف المحلّلون خريطة التمريرات. اللاعب نفسه: عشرون تمريرة للأمام، وأربع داخل المنطقة."
+  },
+  {
+   "id": "S8",
+   "start": 41.165,
+   "end": 46.647,
+   "en": "Heat map for position. Pass map for impact. Use both before you judge a player.",
+   "ar": "الخريطة الحرارية للمركز، وخريطة التمريرات للتأثير. استخدم الاثنتين قبل أن تحكم على أي لاعب."
+  },
+  {
+   "id": "S9",
+   "start": 47.947,
+   "end": 54.262,
+   "en": "Want this analysis for your team? Request an analysis at abdesson.com/football.",
+   "ar": "تريد هذا التحليل لفريقك؟ اطلب تحليلًا عبر abdesson.com/football"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "kicker": "HEAT MAP CHALLENGE",
+   "big": "GUESS THE *POSITION*",
+   "size": 118,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "heatmap",
+   "header": "PLAYER A",
+   "maps": [
+    {
+     "label": "FULL-BACK ✓",
+     "dir": true,
+     "color": "#3BD16F",
+     "revealAt": 108,
+     "blobs": [
+      [
+       61,
+       86,
+       6,
+       9
+      ],
+      [
+       62,
+       68,
+       6,
+       12
+      ],
+      [
+       62,
+       48,
+       6,
+       12
+      ],
+      [
+       60,
+       28,
+       6,
+       10,
+       0.75
+      ],
+      [
+       56,
+       20,
+       5,
+       5,
+       0.5
+      ]
+     ]
+    }
+   ],
+   "quiz": {
+    "at": 10,
+    "revealAt": 108,
+    "options": [
+     "Winger",
+     "Full-back",
+     "Number 10"
+    ],
+    "answer": 1
+   },
+   "from": 99,
+   "seg": "S2"
+  },
+  {
+   "type": "heatmap",
+   "header": "PLAYER B",
+   "maps": [
+    {
+     "label": "HOLDING 6 ✓",
+     "dir": true,
+     "color": "#3BD16F",
+     "revealAt": 118,
+     "blobs": [
+      [
+       34,
+       66,
+       11,
+       8
+      ],
+      [
+       29,
+       60,
+       7,
+       7
+      ],
+      [
+       39,
+       72,
+       7,
+       6
+      ],
+      [
+       34,
+       54,
+       5,
+       5,
+       0.5
+      ]
+     ]
+    }
+   ],
+   "quiz": {
+    "at": 10,
+    "revealAt": 118,
+    "options": [
+     "Centre-back",
+     "Holding 6",
+     "Striker"
+    ],
+    "answer": 1
+   },
+   "from": 384,
+   "seg": "S4"
+  },
+  {
+   "type": "title",
+   "kicker": "THE CATCH",
+   "big": "WHERE ≠ *WHAT*",
+   "size": 150,
+   "sub": "Position isn't impact",
+   "from": 686,
+   "seg": "S6"
+  },
+  {
+   "type": "board",
+   "header": "PLAYER B · *PASS MAP*",
+   "view": [
+    0,
+    105
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      66
+     ],
+     "to": [
+      60,
+      40
+     ],
+     "at": 6
+    },
+    {
+     "from": [
+      30,
+      62
+     ],
+     "to": [
+      10,
+      38
+     ],
+     "at": 10
+    },
+    {
+     "from": [
+      36,
+      70
+     ],
+     "to": [
+      40,
+      44
+     ],
+     "at": 14
+    },
+    {
+     "from": [
+      32,
+      60
+     ],
+     "to": [
+      24,
+      34
+     ],
+     "at": 18
+    },
+    {
+     "from": [
+      38,
+      64
+     ],
+     "to": [
+      52,
+      30
+     ],
+     "at": 22
+    },
+    {
+     "from": [
+      34,
+      58
+     ],
+     "to": [
+      30,
+      40
+     ],
+     "at": 26
+    },
+    {
+     "from": [
+      30,
+      66
+     ],
+     "to": [
+      6,
+      50
+     ],
+     "at": 30
+    },
+    {
+     "from": [
+      36,
+      62
+     ],
+     "to": [
+      62,
+      52
+     ],
+     "at": 34
+    },
+    {
+     "from": [
+      34,
+      56
+     ],
+     "to": [
+      38,
+      12
+     ],
+     "at": 40,
+     "color": "#F5C518"
+    },
+    {
+     "from": [
+      30,
+      58
+     ],
+     "to": [
+      26,
+      14
+     ],
+     "at": 46,
+     "color": "#F5C518"
+    },
+    {
+     "from": [
+      38,
+      60
+     ],
+     "to": [
+      46,
+      10
+     ],
+     "at": 52,
+     "color": "#F5C518"
+    },
+    {
+     "from": [
+      32,
+      54
+     ],
+     "to": [
+      32,
+      8
+     ],
+     "at": 58,
+     "color": "#F5C518"
+    }
+   ],
+   "chips": [
+    {
+     "text": "20 FORWARD PASSES",
+     "at": 20
+    },
+    {
+     "text": "4 INTO THE BOX",
+     "at": 44,
+     "color": "#F5C518"
+    }
+   ],
+   "dataTag": true,
+   "from": 850,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Heat map for position. Pass map for impact. Use both before you judge a player.",
+   "from": 1026,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "REQUEST AN ANALYSIS",
+   "from": 1196,
+   "seg": "S9"
+  }
+ ]
+}
