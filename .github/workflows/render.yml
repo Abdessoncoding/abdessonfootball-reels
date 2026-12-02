@@ -50,7 +50,8 @@ jobs:
           for id in ${{ matrix.ids }}; do
             npx remotion render src/index.ts S5-$id out/raw_$id.mp4 --codec=h264 --crf=20 --concurrency=100% --gl=swangle 2>&1 | awk '{if(NR%100==1 || /rror/){print; fflush()}}'
             test -f out/raw_$id.mp4
-            npx remotion ffmpeg -loglevel error -y -i out/raw_$id.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11" -c:a aac -b:a 192k -movflags +faststart out/AOF_$id.mp4
+            M=$(npx remotion ffmpeg -hide_banner -i out/raw_$id.mp4 -af loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json -f null - 2>&1 | python3 -c "import sys,json,re;t=sys.stdin.read();j=json.loads(re.findall(r'\{[^{}]*\}',t)[-1]);print('measured_I=%s:measured_TP=%s:measured_LRA=%s:measured_thresh=%s:offset=%s'%(j['input_i'],j['input_tp'],j['input_lra'],j['input_thresh'],j['target_offset']))")
+            npx remotion ffmpeg -loglevel error -y -i out/raw_$id.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11:$M:linear=true" -ar 48000 -c:a aac -b:a 192k -movflags +faststart out/AOF_$id.mp4
             npx remotion still src/index.ts CC5-$id out/AOF_${id}_cover.png --gl=swangle --log=error
             npx remotion ffmpeg -loglevel error -y -i out/AOF_${id}_cover.png -q:v 3 out/AOF_${id}_cover.jpg
             gh release upload s5 out/AOF_$id.mp4 out/AOF_${id}_cover.jpg --clobber -R ${{ github.repository }}
