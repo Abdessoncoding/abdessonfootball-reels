@@ -78,7 +78,7 @@ const Foot: React.FC<{acc: string; label: string}> = ({acc, label}) => (
 const LABELS = ['TACTICS', 'ANALYSIS', 'COACHING', 'SCOUTING', 'PATTERNS'];
 
 export const CreativeCover: React.FC<{spec: Any}> = ({spec}) => {
-  const n = parseInt(spec.id.slice(1), 10);
+  const n = parseInt(spec.id.replace(/\D/g, ''), 10) + (spec.id.startsWith('ta') ? 57 : 0);
   const [bg1, bg2, acc, hi] = PAL[(n - 31 + 40) % PAL.length];
   const layout = n % 5;
   const title = spec.cover as string;
