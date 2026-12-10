@@ -1,0 +1,19 @@
+name: vo
+on:
+  push:
+    paths: ['render/vo_jobs.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  vo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: render }
+      - run: pip install -q edge-tts==7.2.3
+      - run: python3 render/tools/vo_gen.py
+      - run: |
+          git config user.name "aof-bot"; git config user.email "bot@abdesson.com"
+          git add render/public/vo
+          git commit -m "Free VO for Match Tag series" && git pull --rebase && git push
