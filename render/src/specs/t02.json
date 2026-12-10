@@ -1,0 +1,393 @@
+{
+ "id": "t02",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed5",
+ "title": "The Double Pivot",
+ "cover": "THE *DOUBLE* PIVOT",
+ "theme": "v3",
+ "sfx": "soft",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.883,
+   "en": "One holding midfielder gets pressed out of the game. Two don't."
+  },
+  {
+   "id": "S2",
+   "start": 5.879,
+   "end": 10.209,
+   "en": "The double pivot puts two sixes side by side in front of the defence."
+  },
+  {
+   "id": "S3",
+   "start": 12.205,
+   "end": 16.3,
+   "en": "When one is marked, the other is free. The opponent can't press both."
+  },
+  {
+   "id": "S4",
+   "start": 18.296,
+   "end": 23.096,
+   "en": "Watch: their striker jumps on our left six, and the right six takes the ball."
+  },
+  {
+   "id": "S5",
+   "start": 25.091,
+   "end": 29.144,
+   "en": "He turns, plays forward, and the press is broken in one pass."
+  },
+  {
+   "id": "S6",
+   "start": 31.14,
+   "end": 35.321,
+   "en": "In defence, two sixes protect the space in front of the centre-backs."
+  },
+  {
+   "id": "S7",
+   "start": 37.316,
+   "end": 41.818,
+   "en": "The rule: never stand in a straight line. One always offers an angle."
+  },
+  {
+   "id": "S8",
+   "start": 43.813,
+   "end": 48.101,
+   "en": "Two sixes, one free. Stagger them and the press can't cover both."
+  },
+  {
+   "id": "S9",
+   "start": 50.096,
+   "end": 55.6,
+   "en": "Want the free analysis app I use for this? Comment TACTIC, and I'll send you the link."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "ONE 6 GETS *PRESSED OUT*.",
+   "kicker": "MIDFIELD SHAPE",
+   "size": 112,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "TWO SIXES. *SIDE BY SIDE*.",
+   "size": 118,
+   "from": 144,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "MARK ONE. THE OTHER'S *FREE*.",
+   "size": 110,
+   "from": 302,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *FREE* SIX",
+   "view": [
+    44,
+    96
+   ],
+   "blue": {
+    "f": "4-2-3-1",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "o9": [
+     [
+      0,
+      28,
+      56
+     ],
+     [
+      26,
+      28,
+      56
+     ],
+     [
+      44,
+      26.2,
+      69.4
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b5"
+    ],
+    [
+     8,
+     "b5"
+    ],
+    [
+     22,
+     "b6"
+    ],
+    [
+     48,
+     "b6"
+    ],
+    [
+     62,
+     "b8"
+    ],
+    [
+     266,
+     "b8"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      44,
+      85
+     ],
+     "to": [
+      26.6,
+      71.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      26,
+      71
+     ],
+     "to": [
+      42.6,
+      71.6
+     ],
+     "at": 48,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "PRESSED",
+     "at": 30,
+     "color": "#FF4D4F"
+    },
+    {
+     "text": "FREE ✓",
+     "at": 52,
+     "color": "#3BD16F"
+    }
+   ],
+   "pens": [
+    {
+     "id": "b8",
+     "at": 54
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 454,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "PRESS *BROKEN*",
+   "view": [
+    20,
+    81
+   ],
+   "blue": {
+    "f": "4-2-3-1",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b8": [
+     [
+      0,
+      42,
+      71
+     ],
+     [
+      8,
+      42,
+      71
+     ],
+     [
+      32,
+      40,
+      46
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      41
+     ],
+     [
+      54,
+      34,
+      41
+     ],
+     [
+      76,
+      36,
+      30
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b8"
+    ],
+    [
+     8,
+     "b8"
+    ],
+    [
+     32,
+     "b8"
+    ],
+    [
+     36,
+     "b8"
+    ],
+    [
+     50,
+     "b10"
+    ],
+    [
+     280,
+     "b10"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      40,
+      46
+     ],
+     "to": [
+      34.6,
+      53.6
+     ],
+     "at": 36,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      41
+     ],
+     "to": [
+      36,
+      30
+     ],
+     "at": 54,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    }
+   ],
+   "chips": [
+    {
+     "text": "ONE PASS",
+     "at": 40,
+     "color": "#F5C518"
+    }
+   ],
+   "shake": [
+    76
+   ],
+   "bursts": [
+    {
+     "at": 76,
+     "pos": [
+      36,
+      30
+     ]
+    }
+   ],
+   "from": 624,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "PLAYERS SCREENING THE BACK LINE",
+   "bars": [
+    {
+     "label": "Single pivot",
+     "a": 1,
+     "max": 2,
+     "unit": ""
+    },
+    {
+     "label": "Double pivot",
+     "a": 2,
+     "max": 2,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 775,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "NEVER IN A *STRAIGHT LINE*.",
+   "size": 114,
+   "sub": "One always offers the angle",
+   "from": 930,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Two sixes, one free. Stagger them and the press can't cover both.",
+   "from": 1092,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "COMMENT “TACTIC”",
+   "keyword": "TACTIC",
+   "url": "abdesson.com/football/match-tag",
+   "rtl": false,
+   "from": 1249,
+   "seg": "S9"
+  }
+ ]
+}

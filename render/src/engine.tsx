@@ -580,11 +580,32 @@ export const End: React.FC<{s: Any}> = ({s}) => {
       <div style={{position: 'absolute', top: 650, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: b}}>
         <div style={{width: 200, height: 200, borderRadius: 100, overflow: 'hidden', border: `6px solid ${C.blue}`}}><Img src={staticFile('headshot.png')} style={{width: '100%', height: '100%', objectFit: 'cover'}} /></div>
       </div>
-      <div style={{position: 'absolute', top: 900, width: '100%', textAlign: 'center', fontFamily: F.head, fontWeight: 800, fontSize: 72, color: C.text, opacity: b, transform: `translateY(${(1 - b) * 30}px)`}}>{s.cta}</div>
-      <div style={{position: 'absolute', top: 1010, width: '100%', display: 'flex', justifyContent: 'center', transform: `scale(${c})`}}>
+      <div style={{position: 'absolute', top: 900, width: '100%', textAlign: 'center', fontFamily: s.rtl ? F.ar : F.head, fontWeight: 800, fontSize: 72, color: C.text, opacity: b, transform: `translateY(${(1 - b) * 30}px)`}}>{s.cta}</div>
+      {!s.keyword && <div style={{position: 'absolute', top: 1010, width: '100%', display: 'flex', justifyContent: 'center', transform: `scale(${c})`}}>
         <div style={{padding: '24px 54px', borderRadius: 999, background: `linear-gradient(${C.btnTop}, ${C.btnBot})`, fontFamily: F.body, fontWeight: 700, fontSize: 44, color: '#fff', boxShadow: '0 12px 40px rgba(47,123,255,0.45)'}}>abdesson.com/football →</div>
-      </div>
-      <div style={{position: 'absolute', top: 1500, width: '100%', textAlign: 'center', fontFamily: F.body, fontWeight: 700, fontSize: 30, letterSpacing: 6, color: C.cyan, opacity: c}}>ANALYSE · PERFORM · INNOVATE.</div>
+      </div>}
+      {s.keyword && (() => {
+        const typed = Math.max(0, Math.min(s.keyword.length, Math.floor((f - 24) / 3)));
+        const d = spring({frame: f - 24 - s.keyword.length * 3 - 10, fps, config: {damping: 14}});
+        const pulse = 1 + 0.04 * Math.sin(f / 5);
+        return (<>
+          <div style={{position: 'absolute', top: 1010, left: 90, right: 90, display: 'flex', alignItems: 'center', gap: 22, padding: '22px 30px', borderRadius: 28, background: 'rgba(255,255,255,0.96)', transform: `scale(${c})`, boxShadow: '0 14px 40px rgba(0,0,0,0.35)'}}>
+            <div style={{width: 64, height: 64, borderRadius: 32, background: 'linear-gradient(135deg,#F58529,#DD2A7B,#8134AF)', flexShrink: 0}} />
+            <div style={{flex: 1}}>
+              <div style={{fontFamily: F.body, fontWeight: 700, fontSize: 26, color: '#666'}}>you · now</div>
+              <div style={{fontFamily: F.head, fontWeight: 800, fontSize: 54, color: '#111', letterSpacing: 2}}>{s.keyword.slice(0, typed)}<span style={{opacity: f % 14 < 7 && typed < s.keyword.length ? 1 : 0}}>|</span></div>
+            </div>
+            <div style={{fontSize: 46, color: '#ED4956', transform: `scale(${typed >= s.keyword.length ? pulse : 1})`}}>♥</div>
+          </div>
+          <div style={{position: 'absolute', top: 1220, left: 110, right: 70, display: 'flex', justifyContent: 'flex-end', opacity: d, transform: `translateY(${(1 - d) * 40}px)`}}>
+            <div style={{padding: '22px 30px', borderRadius: '30px 30px 8px 30px', background: 'linear-gradient(135deg,#7B2FF7,#2F7BFF)', color: '#fff', fontFamily: F.body, fontWeight: 700, fontSize: 34, lineHeight: 1.3, maxWidth: 820, boxShadow: '0 14px 40px rgba(47,123,255,0.45)'}}>
+              <div style={{fontSize: 26, opacity: 0.85, direction: s.rtl ? 'rtl' : 'ltr', fontFamily: s.rtl ? F.ar : F.body}}>{s.rtl ? '📩 رابط التطبيق المجاني:' : '📩 Here\'s your free app:'}</div>
+              <div style={{fontWeight: 800, fontSize: 31, whiteSpace: 'nowrap'}}>{s.url}</div>
+            </div>
+          </div>
+        </>);
+      })()}
+      <div style={{position: 'absolute', top: 1500, width: '100%', textAlign: 'center', fontFamily: F.body, fontWeight: 700, fontSize: 30, letterSpacing: 6, color: C.cyan, opacity: c}}>{s.keyword ? 'AOF MATCH TAG · FREE' : 'ANALYSE · PERFORM · INNOVATE.'}</div>
     </AbsoluteFill>
   );
 };

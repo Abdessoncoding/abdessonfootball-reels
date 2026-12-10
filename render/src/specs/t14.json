@@ -1,0 +1,411 @@
+{
+ "id": "t14",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed5",
+ "title": "Final-Third Throw-In",
+ "cover": "THE *THROW-IN* ROUTINE",
+ "theme": "v3",
+ "sfx": "soft",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.566,
+   "en": "A throw-in near their box is a free set piece. Most teams waste it."
+  },
+  {
+   "id": "S2",
+   "start": 6.7,
+   "end": 10.583,
+   "en": "Defenders mark tight, and the thrower has nobody to find."
+  },
+  {
+   "id": "S3",
+   "start": 12.717,
+   "end": 17.133,
+   "en": "So we use a routine: one player comes short, one spins behind."
+  },
+  {
+   "id": "S4",
+   "start": 19.266,
+   "end": 24.813,
+   "en": "Watch: the short runner drags his marker, and the throw goes into the space behind."
+  },
+  {
+   "id": "S5",
+   "start": 26.947,
+   "end": 30.51,
+   "en": "One touch into the box, and we're in behind the full-back."
+  },
+  {
+   "id": "S6",
+   "start": 32.644,
+   "end": 36.398,
+   "en": "Plan two throw-in routines, and practise them every week."
+  },
+  {
+   "id": "S7",
+   "start": 38.532,
+   "end": 41.604,
+   "en": "Throw quickly, before the defence is organised."
+  },
+  {
+   "id": "S8",
+   "start": 43.738,
+   "end": 47.962,
+   "en": "Come short, spin behind, and throw into the space. Every time."
+  },
+  {
+   "id": "S9",
+   "start": 50.096,
+   "end": 55.6,
+   "en": "Want the free analysis app I use for this? Comment TACTIC, and I'll send you the link."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "A *FREE* SET PIECE.",
+   "kicker": "THROW-INS",
+   "size": 124,
+   "sub": "Most teams waste it",
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "*NOBODY* TO FIND.",
+   "size": 136,
+   "from": 165,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONE SHORT. *ONE SPINS*.",
+   "size": 124,
+   "from": 315,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *DECOY*",
+   "view": [
+    2,
+    73
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b2": [
+     [
+      0,
+      67,
+      20
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      63
+     ],
+     [
+      8,
+      46,
+      63
+     ],
+     [
+      30,
+      60,
+      24
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      8,
+      60,
+      47
+     ],
+     [
+      30,
+      60,
+      12
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b2"
+    ],
+    [
+     34,
+     "b2"
+    ],
+    [
+     48,
+     "b7"
+    ],
+    [
+     252,
+     "b7"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      46,
+      63
+     ],
+     "to": [
+      60,
+      24
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      60,
+      47
+     ],
+     "to": [
+      60,
+      12
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      67,
+      20
+     ],
+     "to": [
+      60.6,
+      12.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "DRAGS HIM",
+     "at": 12,
+     "color": "#FF4D4F"
+    },
+    {
+     "text": "SPACE ✓",
+     "at": 38,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 479,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "IN *BEHIND*",
+   "view": [
+    0,
+    57
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      8,
+      60,
+      47
+     ],
+     [
+      32,
+      52,
+      6
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     8,
+     "b7"
+    ],
+    [
+     32,
+     "b7"
+    ],
+    [
+     36,
+     "b7"
+    ],
+    [
+     50,
+     "b9"
+    ],
+    [
+     54,
+     "b9"
+    ],
+    [
+     66,
+     34,
+     0
+    ],
+    [
+     270,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      52,
+      6
+     ],
+     "to": [
+      34.6,
+      43.6
+     ],
+     "at": 36,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 54,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "GOAL",
+     "at": 58,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    66
+   ],
+   "bursts": [
+    {
+     "at": 66,
+     "pos": [
+      34,
+      0
+     ]
+    }
+   ],
+   "from": 671,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "OPTIONS FOR THE THROWER",
+   "bars": [
+    {
+     "label": "No routine",
+     "a": 1,
+     "max": 3,
+     "unit": ""
+    },
+    {
+     "label": "Short + spin routine",
+     "a": 3,
+     "max": 3,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 813,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "THROW *QUICKLY*.",
+   "size": 140,
+   "from": 960,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Come short, spin behind, and throw into the space. Every time.",
+   "from": 1090,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "COMMENT “TACTIC”",
+   "keyword": "TACTIC",
+   "url": "abdesson.com/football/match-tag",
+   "rtl": false,
+   "from": 1249,
+   "seg": "S9"
+  }
+ ]
+}

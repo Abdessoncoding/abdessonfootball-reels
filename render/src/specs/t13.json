@@ -1,0 +1,469 @@
+{
+ "id": "t13",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed6",
+ "title": "Win the Second Ball",
+ "cover": "WIN THE *SECOND BALL*",
+ "theme": "v3",
+ "sfx": "soft",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 5.462,
+   "en": "Most long balls are won by nobody. The game is decided by the second ball."
+  },
+  {
+   "id": "S2",
+   "start": 7.785,
+   "end": 11.412,
+   "en": "When the header goes up, the ball falls somewhere around the duel."
+  },
+  {
+   "id": "S3",
+   "start": 13.735,
+   "end": 17.106,
+   "en": "The team that has more players around that spot wins it."
+  },
+  {
+   "id": "S4",
+   "start": 19.429,
+   "end": 24.613,
+   "en": "Watch: our nine flicks it on, and three players are already waiting where it drops."
+  },
+  {
+   "id": "S5",
+   "start": 26.936,
+   "end": 30.094,
+   "en": "We win it, and attack a defence that is still turning."
+  },
+  {
+   "id": "S6",
+   "start": 32.417,
+   "end": 36.428,
+   "en": "Teams that win second balls spend more time in the opponent's half."
+  },
+  {
+   "id": "S7",
+   "start": 38.751,
+   "end": 42.079,
+   "en": "Don't watch the header. Move to where the ball will fall."
+  },
+  {
+   "id": "S8",
+   "start": 44.402,
+   "end": 47.773,
+   "en": "Surround the duel, predict the drop, win the second ball."
+  },
+  {
+   "id": "S9",
+   "start": 50.096,
+   "end": 55.6,
+   "en": "Want the free analysis app I use for this? Comment TACTIC, and I'll send you the link."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "THE *SECOND BALL* DECIDES IT.",
+   "kicker": "LONG BALLS",
+   "size": 104,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "IT FALLS *AROUND* THE DUEL.",
+   "size": 114,
+   "from": 192,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "MORE BODIES. *MORE WINS*.",
+   "size": 120,
+   "from": 340,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "SURROUND *THE DROP*",
+   "view": [
+    31,
+    83
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b8": [
+     [
+      0,
+      46,
+      63
+     ],
+     [
+      24,
+      46,
+      63
+     ],
+     [
+      46,
+      40,
+      42
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      22,
+      63
+     ],
+     [
+      24,
+      22,
+      63
+     ],
+     [
+      46,
+      28,
+      42
+     ]
+    ],
+    "b6": [
+     [
+      0,
+      34,
+      72
+     ],
+     [
+      24,
+      34,
+      72
+     ],
+     [
+      46,
+      34,
+      52
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b1"
+    ],
+    [
+     8,
+     "b1"
+    ],
+    [
+     20,
+     34,
+     46
+    ],
+    [
+     50,
+     "b9"
+    ],
+    [
+     64,
+     "b8"
+    ],
+    [
+     268,
+     "b8"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      100
+     ],
+     "to": [
+      34,
+      46
+     ],
+     "at": 8,
+     "color": "#FF4D4F",
+     "frames": 8
+    },
+    {
+     "from": [
+      46,
+      63
+     ],
+     "to": [
+      40,
+      42
+     ],
+     "at": 24,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      22,
+      63
+     ],
+     "to": [
+      28,
+      42
+     ],
+     "at": 24,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      72
+     ],
+     "to": [
+      34,
+      52
+     ],
+     "at": 24,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      40.6,
+      42.6
+     ],
+     "at": 50,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "THE DROP",
+     "at": 28,
+     "color": "#F5C518"
+    },
+    {
+     "text": "WON ✓",
+     "at": 54,
+     "color": "#3BD16F"
+    }
+   ],
+   "zones": [
+    {
+     "x": 24,
+     "y": 38,
+     "w": 20,
+     "h": 14,
+     "label": "LANDING ZONE",
+     "at": 8,
+     "color": "#22D3EE",
+     "fill": 0.16
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 483,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "ATTACK *WHILE THEY TURN*",
+   "view": [
+    0,
+    73
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b8": [
+     [
+      0,
+      46,
+      63
+     ],
+     [
+      8,
+      46,
+      63
+     ],
+     [
+      32,
+      40,
+      26
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b8"
+    ],
+    [
+     8,
+     "b8"
+    ],
+    [
+     32,
+     "b8"
+    ],
+    [
+     36,
+     "b8"
+    ],
+    [
+     50,
+     "b9"
+    ],
+    [
+     54,
+     "b9"
+    ],
+    [
+     66,
+     34,
+     0
+    ],
+    [
+     270,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      40,
+      26
+     ],
+     "to": [
+      34.6,
+      43.6
+     ],
+     "at": 36,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 54,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "GOAL",
+     "at": 58,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    66
+   ],
+   "bursts": [
+    {
+     "at": 66,
+     "pos": [
+      34,
+      0
+     ]
+    }
+   ],
+   "from": 670,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "PLAYERS AROUND THE LANDING ZONE",
+   "bars": [
+    {
+     "label": "Them",
+     "a": 2,
+     "max": 4,
+     "unit": ""
+    },
+    {
+     "label": "Us",
+     "a": 4,
+     "max": 4,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 807,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "DON'T WATCH. *MOVE*.",
+   "size": 136,
+   "from": 966,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Surround the duel, predict the drop, win the second ball.",
+   "from": 1107,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "COMMENT “TACTIC”",
+   "keyword": "TACTIC",
+   "url": "abdesson.com/football/match-tag",
+   "rtl": false,
+   "from": 1249,
+   "seg": "S9"
+  }
+ ]
+}

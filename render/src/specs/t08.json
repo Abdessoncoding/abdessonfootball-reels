@@ -1,0 +1,387 @@
+{
+ "id": "t08",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed5",
+ "title": "Overload to Isolate",
+ "cover": "OVERLOAD TO *ISOLATE*",
+ "theme": "v3",
+ "sfx": "soft",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.353,
+   "en": "Want your best dribbler one against one? Crowd the other side first."
+  },
+  {
+   "id": "S2",
+   "start": 6.508,
+   "end": 10.732,
+   "en": "Five players combine on the left. The whole defence slides over."
+  },
+  {
+   "id": "S3",
+   "start": 12.887,
+   "end": 16.791,
+   "en": "On the right, your winger is waiting alone against one defender."
+  },
+  {
+   "id": "S4",
+   "start": 18.946,
+   "end": 23.661,
+   "en": "Watch: quick passes on the left, then one switch to the isolated winger."
+  },
+  {
+   "id": "S5",
+   "start": 25.816,
+   "end": 30.019,
+   "en": "No cover, no help. Just your best player against one defender."
+  },
+  {
+   "id": "S6",
+   "start": 32.174,
+   "end": 35.396,
+   "en": "This is how top teams create one-on-ones on purpose."
+  },
+  {
+   "id": "S7",
+   "start": 37.551,
+   "end": 41.348,
+   "en": "The winger must stay wide and stay patient. Don't drift in."
+  },
+  {
+   "id": "S8",
+   "start": 43.503,
+   "end": 47.941,
+   "en": "Overload one side, isolate the other. Give your best player space."
+  },
+  {
+   "id": "S9",
+   "start": 50.096,
+   "end": 55.6,
+   "en": "Want the free analysis app I use for this? Comment TACTIC, and I'll send you the link."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "WANT A *1V1*? CROWD THE OTHER SIDE.",
+   "kicker": "ATTACKING PLAN",
+   "size": 94,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "*5 PLAYERS* ON THE LEFT.",
+   "size": 120,
+   "from": 160,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONE WINGER *WAITING*.",
+   "size": 124,
+   "from": 319,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *OVERLOAD*",
+   "view": [
+    37,
+    90
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {},
+   "ball": [
+    [
+     0,
+     "b3"
+    ],
+    [
+     8,
+     "b3"
+    ],
+    [
+     22,
+     "b10"
+    ],
+    [
+     26,
+     "b10"
+    ],
+    [
+     40,
+     "b11"
+    ],
+    [
+     44,
+     "b11"
+    ],
+    [
+     58,
+     "b6"
+    ],
+    [
+     262,
+     "b6"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      7,
+      80
+     ],
+     "to": [
+      22.6,
+      63.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      22,
+      63
+     ],
+     "to": [
+      8.6,
+      47.6
+     ],
+     "at": 26,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      8,
+      47
+     ],
+     "to": [
+      34.6,
+      72.6
+     ],
+     "at": 44,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "THEY SLIDE",
+     "at": 30,
+     "color": "#FF4D4F"
+    }
+   ],
+   "zones": [
+    {
+     "x": 0,
+     "y": 26,
+     "w": 30,
+     "h": 30,
+     "label": "OVERLOAD",
+     "at": 8,
+     "color": "#F5C518",
+     "fill": 0.14
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 471,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "THE *ISOLATION*",
+   "view": [
+    2,
+    82
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      26,
+      60,
+      47
+     ],
+     [
+      50,
+      52,
+      22
+     ],
+     [
+      54,
+      52,
+      22
+     ],
+     [
+      78,
+      48,
+      12
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     8,
+     "b6"
+    ],
+    [
+     22,
+     "b7"
+    ],
+    [
+     26,
+     "b7"
+    ],
+    [
+     50,
+     "b7"
+    ],
+    [
+     54,
+     "b7"
+    ],
+    [
+     78,
+     "b7"
+    ],
+    [
+     282,
+     "b7"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      72
+     ],
+     "to": [
+      60.6,
+      47.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "1V1",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "BEATEN ✓",
+     "at": 58,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    78
+   ],
+   "bursts": [
+    {
+     "at": 78,
+     "pos": [
+      60.6,
+      47.6
+     ]
+    }
+   ],
+   "from": 642,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "DEFENDERS NEAR THE WINGER",
+   "bars": [
+    {
+     "label": "Normal attack",
+     "a": 2,
+     "max": 3,
+     "unit": ""
+    },
+    {
+     "label": "After the overload",
+     "a": 1,
+     "max": 3,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 801,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "STAY WIDE. *STAY PATIENT*.",
+   "size": 116,
+   "from": 936,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Overload one side, isolate the other. Give your best player space.",
+   "from": 1085,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "COMMENT “TACTIC”",
+   "keyword": "TACTIC",
+   "url": "abdesson.com/football/match-tag",
+   "rtl": false,
+   "from": 1249,
+   "seg": "S9"
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "id": "t16",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed3",
+ "title": "Defending a Lead",
+ "cover": "PROTECT *THE LEAD*",
+ "theme": "v3",
+ "sfx": "soft",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.563,
+   "en": "One-nil up, ten minutes left. How do you see it out?"
+  },
+  {
+   "id": "S2",
+   "start": 5.609,
+   "end": 9.791,
+   "en": "Not by dropping into your own box. That just invites pressure."
+  },
+  {
+   "id": "S3",
+   "start": 11.837,
+   "end": 15.314,
+   "en": "Keep the block in midfield, and keep the ball when you win it."
+  },
+  {
+   "id": "S4",
+   "start": 17.36,
+   "end": 21.52,
+   "en": "Watch: we win it back, and instead of clearing, we play it into the corner."
+  },
+  {
+   "id": "S5",
+   "start": 23.566,
+   "end": 28.75,
+   "en": "The clock runs, the opponent has to chase, and the danger is far from our goal."
+  },
+  {
+   "id": "S6",
+   "start": 30.796,
+   "end": 35.404,
+   "en": "Teams that drop too deep give away more set pieces near their own box."
+  },
+  {
+   "id": "S7",
+   "start": 37.45,
+   "end": 41.78,
+   "en": "Fresh legs up front. A substitute who can press and hold the ball."
+  },
+  {
+   "id": "S8",
+   "start": 43.826,
+   "end": 48.05,
+   "en": "Stay compact in midfield, keep the ball, and play the game in their half."
+  },
+  {
+   "id": "S9",
+   "start": 50.096,
+   "end": 55.6,
+   "en": "Want the free analysis app I use for this? Comment TACTIC, and I'll send you the link."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "1-0. *10 MINUTES* LEFT.",
+   "kicker": "GAME MANAGEMENT",
+   "size": 118,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "DON'T *SIT* IN YOUR BOX.",
+   "size": 120,
+   "from": 137,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "BLOCK IN *MIDFIELD*.",
+   "size": 130,
+   "from": 293,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "INTO *THE CORNER*",
+   "view": [
+    0,
+    77
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      60,
+      63
+     ],
+     [
+      26,
+      60,
+      63
+     ],
+     [
+      50,
+      62,
+      8
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     8,
+     "b6"
+    ],
+    [
+     22,
+     "b7"
+    ],
+    [
+     26,
+     "b7"
+    ],
+    [
+     50,
+     "b7"
+    ],
+    [
+     266,
+     "b7"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      26,
+      67
+     ],
+     "to": [
+      60.6,
+      63.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "CLOCK RUNNING",
+     "at": 30,
+     "color": "#22D3EE"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 431,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "THEY *CHASE*",
+   "view": [
+    8,
+    60
+   ],
+   "blue": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "o3": [
+     [
+      0,
+      61,
+      25
+     ],
+     [
+      8,
+      61,
+      25
+     ],
+     [
+      26,
+      60.0,
+      61.4
+     ]
+    ],
+    "o8": [
+     [
+      0,
+      22,
+      42
+     ],
+     [
+      8,
+      22,
+      42
+     ],
+     [
+      26,
+      58.6,
+      62.2
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     240,
+     "b7"
+    ]
+   ],
+   "arrows": [],
+   "chips": [
+    {
+     "text": "FAR FROM OUR GOAL ✓",
+     "at": 12,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    36
+   ],
+   "bursts": [
+    {
+     "at": 36,
+     "pos": [
+      34,
+      52
+     ]
+    }
+   ],
+   "from": 586,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "SET PIECES CONCEDED NEAR OUR BOX",
+   "bars": [
+    {
+     "label": "Block in midfield",
+     "a": 1,
+     "max": 3,
+     "unit": "",
+     "hl": true
+    },
+    {
+     "label": "Dropping deep",
+     "a": 3,
+     "max": 3,
+     "unit": ""
+    }
+   ],
+   "from": 767,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "*FRESH LEGS* UP FRONT.",
+   "size": 124,
+   "from": 933,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Stay compact in midfield, keep the ball, and play the game in their half.",
+   "from": 1093,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "COMMENT “TACTIC”",
+   "keyword": "TACTIC",
+   "url": "abdesson.com/football/match-tag",
+   "rtl": false,
+   "from": 1249,
+   "seg": "S9"
+  }
+ ]
+}

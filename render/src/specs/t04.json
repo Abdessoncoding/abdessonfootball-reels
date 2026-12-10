@@ -1,0 +1,382 @@
+{
+ "id": "t04",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed3",
+ "title": "The Underlap",
+ "cover": "THE *UNDERLAP*",
+ "theme": "v3",
+ "sfx": "soft",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.758,
+   "en": "Everyone defends the overlap. Almost nobody defends the underlap."
+  },
+  {
+   "id": "S2",
+   "start": 6.847,
+   "end": 11.497,
+   "en": "The underlap is a run on the inside of the ball carrier, not the outside."
+  },
+  {
+   "id": "S3",
+   "start": 13.586,
+   "end": 17.767,
+   "en": "The full-back runs inside, between the full-back and the centre-back."
+  },
+  {
+   "id": "S4",
+   "start": 19.856,
+   "end": 24.784,
+   "en": "Watch: our winger holds the ball wide, and the full-back bursts inside him."
+  },
+  {
+   "id": "S5",
+   "start": 26.872,
+   "end": 31.352,
+   "en": "The defender is facing the winger. The runner arrives behind his shoulder."
+  },
+  {
+   "id": "S6",
+   "start": 33.441,
+   "end": 36.769,
+   "en": "Inside runs end closer to goal than outside runs."
+  },
+  {
+   "id": "S7",
+   "start": 38.858,
+   "end": 42.42,
+   "en": "The winger must hold the ball long enough for the run to arrive."
+  },
+  {
+   "id": "S8",
+   "start": 44.509,
+   "end": 48.007,
+   "en": "Hold it wide, run inside, and finish from the half-space."
+  },
+  {
+   "id": "S9",
+   "start": 50.096,
+   "end": 55.6,
+   "en": "Want the free analysis app I use for this? Comment TACTIC, and I'll send you the link."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "NOBODY DEFENDS *THE UNDERLAP*.",
+   "kicker": "ATTACKING RUNS",
+   "size": 100,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "RUN *INSIDE* THE BALL.",
+   "size": 124,
+   "sub": "Not the outside",
+   "from": 168,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "BETWEEN *FB* AND *CB*.",
+   "size": 124,
+   "from": 337,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *INSIDE* RUN",
+   "view": [
+    8,
+    90
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      8,
+      60,
+      47
+     ],
+     [
+      32,
+      58,
+      24
+     ]
+    ],
+    "b2": [
+     [
+      0,
+      61,
+      80
+     ],
+     [
+      36,
+      61,
+      80
+     ],
+     [
+      58,
+      46,
+      18
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     8,
+     "b7"
+    ],
+    [
+     32,
+     "b7"
+    ],
+    [
+     62,
+     "b7"
+    ],
+    [
+     76,
+     "b2"
+    ],
+    [
+     280,
+     "b2"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      61,
+      80
+     ],
+     "to": [
+      46,
+      18
+     ],
+     "at": 36,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      58,
+      24
+     ],
+     "to": [
+      46.6,
+      18.6
+     ],
+     "at": 62,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "HOLD IT",
+     "at": 12,
+     "color": "#F5C518"
+    },
+    {
+     "text": "UNDERLAP",
+     "at": 40,
+     "color": "#22D3EE"
+    }
+   ],
+   "pens": [
+    {
+     "id": "b2",
+     "at": 42
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 493,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "BEHIND HIS *SHOULDER*",
+   "view": [
+    0,
+    90
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b2": [
+     [
+      0,
+      61,
+      80
+     ],
+     [
+      8,
+      61,
+      80
+     ],
+     [
+      32,
+      44,
+      10
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b2"
+    ],
+    [
+     8,
+     "b2"
+    ],
+    [
+     32,
+     "b2"
+    ],
+    [
+     36,
+     "b2"
+    ],
+    [
+     48,
+     36,
+     0
+    ],
+    [
+     252,
+     36,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      44,
+      10
+     ],
+     "to": [
+      36,
+      0
+     ],
+     "at": 36,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "GOAL",
+     "at": 40,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    48
+   ],
+   "bursts": [
+    {
+     "at": 48,
+     "pos": [
+      36,
+      0
+     ]
+    }
+   ],
+   "from": 669,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "DISTANCE TO GOAL AFTER THE RUN",
+   "bars": [
+    {
+     "label": "Overlap",
+     "a": 18,
+     "max": 25,
+     "unit": "m"
+    },
+    {
+     "label": "Underlap",
+     "a": 11,
+     "max": 25,
+     "unit": "m",
+     "hl": true
+    }
+   ],
+   "from": 833,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "HOLD IT. *LET HIM ARRIVE*.",
+   "size": 114,
+   "from": 968,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Hold it wide, run inside, and finish from the half-space.",
+   "from": 1110,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "COMMENT “TACTIC”",
+   "keyword": "TACTIC",
+   "url": "abdesson.com/football/match-tag",
+   "rtl": false,
+   "from": 1249,
+   "seg": "S9"
+  }
+ ]
+}

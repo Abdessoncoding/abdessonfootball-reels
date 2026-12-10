@@ -1,0 +1,425 @@
+{
+ "id": "t12",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed1",
+ "title": "The 3v2 Counter",
+ "cover": "THE *3V2* COUNTER",
+ "theme": "v3",
+ "sfx": "soft",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.841,
+   "en": "Three attackers against two defenders. This should be a goal."
+  },
+  {
+   "id": "S2",
+   "start": 5.831,
+   "end": 9.457,
+   "en": "The ball carrier runs at the middle, between the two defenders."
+  },
+  {
+   "id": "S3",
+   "start": 11.447,
+   "end": 15.351,
+   "en": "That forces one of them to step to him. Now it's two against one."
+  },
+  {
+   "id": "S4",
+   "start": 17.341,
+   "end": 22.674,
+   "en": "Watch: our ten drives at the centre, a defender steps out, and he slips it wide."
+  },
+  {
+   "id": "S5",
+   "start": 24.664,
+   "end": 28.867,
+   "en": "The winger is in, and the last defender can't cover both runners."
+  },
+  {
+   "id": "S6",
+   "start": 30.857,
+   "end": 35.721,
+   "en": "Most failed counters come from passing too early, or running wide too soon."
+  },
+  {
+   "id": "S7",
+   "start": 37.711,
+   "end": 42.042,
+   "en": "Runners stay wide until the last pass. Keep the defenders stretched."
+  },
+  {
+   "id": "S8",
+   "start": 44.031,
+   "end": 48.106,
+   "en": "Drive at the middle, fix a defender, and release at the right moment."
+  },
+  {
+   "id": "S9",
+   "start": 50.096,
+   "end": 55.6,
+   "en": "Want the free analysis app I use for this? Comment TACTIC, and I'll send you the link."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "3 AGAINST 2. *SHOULD BE A GOAL*.",
+   "kicker": "COUNTER-ATTACK",
+   "size": 100,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "RUN AT *THE MIDDLE*.",
+   "size": 128,
+   "from": 143,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "FIX ONE. *NOW IT'S 2V1*.",
+   "size": 116,
+   "from": 283,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "DRIVE AT *THE CENTRE*",
+   "view": [
+    19,
+    73
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "b10": [
+     [
+      0,
+      22,
+      63
+     ],
+     [
+      8,
+      22,
+      63
+     ],
+     [
+      32,
+      34,
+      34
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      8,
+      60,
+      47
+     ],
+     [
+      30,
+      54,
+      32
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      8,
+      47
+     ],
+     [
+      8,
+      8,
+      47
+     ],
+     [
+      30,
+      14,
+      32
+     ]
+    ],
+    "o4": [
+     [
+      0,
+      44,
+      29.0
+     ],
+     [
+      36,
+      44,
+      29.0
+     ],
+     [
+      54,
+      35.4,
+      33.3
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b10"
+    ],
+    [
+     8,
+     "b10"
+    ],
+    [
+     32,
+     "b10"
+    ],
+    [
+     258,
+     "b10"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      60,
+      47
+     ],
+     "to": [
+      54,
+      32
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      8,
+      47
+     ],
+     "to": [
+      14,
+      32
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    }
+   ],
+   "chips": [
+    {
+     "text": "HE STEPS",
+     "at": 40,
+     "color": "#FF4D4F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 431,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "SLIP IT *WIDE*",
+   "view": [
+    0,
+    73
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      26,
+      60,
+      47
+     ],
+     [
+      50,
+      44,
+      10
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b10"
+    ],
+    [
+     8,
+     "b10"
+    ],
+    [
+     22,
+     "b7"
+    ],
+    [
+     26,
+     "b7"
+    ],
+    [
+     50,
+     "b7"
+    ],
+    [
+     54,
+     "b7"
+    ],
+    [
+     66,
+     30,
+     0
+    ],
+    [
+     270,
+     30,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      22,
+      63
+     ],
+     "to": [
+      60.6,
+      47.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      44,
+      10
+     ],
+     "to": [
+      30,
+      0
+     ],
+     "at": 54,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "IN ✓",
+     "at": 30,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    66
+   ],
+   "bursts": [
+    {
+     "at": 66,
+     "pos": [
+      30,
+      0
+     ]
+    }
+   ],
+   "from": 614,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "WHY COUNTERS FAIL",
+   "bars": [
+    {
+     "label": "Pass too early",
+     "a": 2,
+     "max": 3,
+     "unit": ""
+    },
+    {
+     "label": "Running wide too soon",
+     "a": 2,
+     "max": 3,
+     "unit": ""
+    },
+    {
+     "label": "Fix the defender first",
+     "a": 3,
+     "max": 3,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 768,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "RUNNERS *STAY WIDE*.",
+   "size": 128,
+   "from": 940,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Drive at the middle, fix a defender, and release at the right moment.",
+   "from": 1098,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "COMMENT “TACTIC”",
+   "keyword": "TACTIC",
+   "url": "abdesson.com/football/match-tag",
+   "rtl": false,
+   "from": 1249,
+   "seg": "S9"
+  }
+ ]
+}

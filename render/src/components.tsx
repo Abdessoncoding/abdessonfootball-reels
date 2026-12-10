@@ -204,7 +204,7 @@ export const Captions: React.FC<{segs: Seg[]; offset?: number; y?: number; rtl?:
         const active = f >= wd.s && f < wd.e + 1;
         const pw = v2 && active ? interpolate(f - wd.s, [0, 3, 6], [1, 1.12, 1.06], clamp) : 1;
         return (
-          <span key={i} style={{display: 'inline-block', transform: `scale(${pw}) rotate(${v2 && active ? -2 : 0}deg)`, fontFamily: rtl ? F.ar : F.head, fontWeight: 800, fontSize: 66, lineHeight: 1.12, textTransform: 'uppercase', color: active ? C.yellow : C.white, WebkitTextStroke: '2px rgba(4,11,28,0.9)', paintOrder: 'stroke fill', textShadow: '0 4px 18px rgba(0,0,0,0.75)', ...(rtl ? {fontFamily: F.ar, fontWeight: 700, fontSize: 70, textTransform: 'none' as const, direction: 'rtl' as const} : {})}}>
+          <span key={i} style={{visibility: f >= wd.s - 3 ? 'visible' : 'hidden', display: 'inline-block', transform: `scale(${pw}) rotate(${v2 && active ? -2 : 0}deg)`, fontFamily: rtl ? F.ar : F.head, fontWeight: 800, fontSize: 66, lineHeight: 1.12, textTransform: 'uppercase', color: active ? C.yellow : C.white, WebkitTextStroke: '2px rgba(4,11,28,0.9)', paintOrder: 'stroke fill', textShadow: '0 4px 18px rgba(0,0,0,0.75)', ...(rtl ? {fontFamily: F.ar, fontWeight: 700, fontSize: 70, textTransform: 'none' as const, direction: 'rtl' as const} : {})}}>
             {wd.w}
           </span>
         );

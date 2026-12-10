@@ -1,0 +1,366 @@
+{
+ "id": "t10",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed3",
+ "title": "Breaking a Low Block",
+ "cover": "BREAK THE *LOW BLOCK*",
+ "theme": "v3",
+ "sfx": "soft",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.179,
+   "en": "Ten defenders in the box. How do you score?"
+  },
+  {
+   "id": "S2",
+   "start": 5.447,
+   "end": 8.817,
+   "en": "Not by passing faster around them. By moving them."
+  },
+  {
+   "id": "S3",
+   "start": 11.085,
+   "end": 15.309,
+   "en": "Switch the ball quickly, so the block has to slide again and again."
+  },
+  {
+   "id": "S4",
+   "start": 17.576,
+   "end": 22.61,
+   "en": "Watch: we switch twice, a gap opens between their lines, and our ten receives."
+  },
+  {
+   "id": "S5",
+   "start": 24.878,
+   "end": 28.419,
+   "en": "He shoots early, through bodies the keeper can't see past."
+  },
+  {
+   "id": "S6",
+   "start": 30.686,
+   "end": 35.273,
+   "en": "Against a low block, cutbacks and quick switches create the best chances."
+  },
+  {
+   "id": "S7",
+   "start": 37.54,
+   "end": 41.359,
+   "en": "Be patient, but not slow. Every pass should make them move."
+  },
+  {
+   "id": "S8",
+   "start": 43.626,
+   "end": 47.829,
+   "en": "Move the block side to side, then strike the moment a gap appears."
+  },
+  {
+   "id": "S9",
+   "start": 50.096,
+   "end": 55.6,
+   "en": "Want the free analysis app I use for this? Comment TACTIC, and I'll send you the link."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "10 IN THE BOX. *NOW WHAT*?",
+   "kicker": "ATTACKING PLAN",
+   "size": 112,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "DON'T PASS AROUND. *MOVE THEM*.",
+   "size": 104,
+   "from": 133,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "SWITCH. SWITCH. *AGAIN*.",
+   "size": 124,
+   "from": 274,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *GAP* OPENS",
+   "view": [
+    14,
+    90
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {
+    "b10": [
+     [
+      0,
+      22,
+      63
+     ],
+     [
+      44,
+      22,
+      63
+     ],
+     [
+      66,
+      38,
+      24
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b3"
+    ],
+    [
+     8,
+     "b3"
+    ],
+    [
+     22,
+     "b6"
+    ],
+    [
+     26,
+     "b6"
+    ],
+    [
+     40,
+     "b2"
+    ],
+    [
+     70,
+     "b2"
+    ],
+    [
+     84,
+     "b10"
+    ],
+    [
+     288,
+     "b10"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      7,
+      80
+     ],
+     "to": [
+      34.6,
+      72.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      72
+     ],
+     "to": [
+      61.6,
+      80.6
+     ],
+     "at": 26,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      22,
+      63
+     ],
+     "to": [
+      38,
+      24
+     ],
+     "at": 44,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      61,
+      80
+     ],
+     "to": [
+      38.6,
+      24.6
+     ],
+     "at": 70,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "GAP",
+     "at": 48,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "RECEIVES ✓",
+     "at": 74,
+     "color": "#3BD16F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 436,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "SHOOT *EARLY*",
+   "view": [
+    0,
+    52
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "low",
+    "dir": "down"
+   },
+   "moves": {},
+   "ball": [
+    [
+     0,
+     "b10"
+    ],
+    [
+     8,
+     "b10"
+    ],
+    [
+     20,
+     40,
+     0
+    ],
+    [
+     234,
+     40,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      22,
+      63
+     ],
+     "to": [
+      40,
+      0
+     ],
+     "at": 8,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "SCREENED SHOT",
+     "at": 12,
+     "color": "#F5C518"
+    }
+   ],
+   "shake": [
+    30
+   ],
+   "bursts": [
+    {
+     "at": 30,
+     "pos": [
+      40,
+      0
+     ]
+    }
+   ],
+   "from": 619,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "BEST CHANCES VS A LOW BLOCK",
+   "bars": [
+    {
+     "label": "Slow passing",
+     "a": 1,
+     "max": 3,
+     "unit": ""
+    },
+    {
+     "label": "Quick switches + cutbacks",
+     "a": 3,
+     "max": 3,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 764,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "PATIENT. *NOT SLOW*.",
+   "size": 136,
+   "from": 935,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Move the block side to side, then strike the moment a gap appears.",
+   "from": 1088,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "COMMENT “TACTIC”",
+   "keyword": "TACTIC",
+   "url": "abdesson.com/football/match-tag",
+   "rtl": false,
+   "from": 1249,
+   "seg": "S9"
+  }
+ ]
+}

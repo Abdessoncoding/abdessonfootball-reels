@@ -1,0 +1,399 @@
+{
+ "id": "t06",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed1",
+ "title": "Build-Up: The 3-2 Shape",
+ "cover": "BUILD UP IN A *3-2*",
+ "theme": "v3",
+ "sfx": "soft",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.545,
+   "en": "The best build-up shape has five players. Three at the back, two in front."
+  },
+  {
+   "id": "S2",
+   "start": 6.588,
+   "end": 10.94,
+   "en": "Three defenders spread wide, two midfielders sit right in front of them."
+  },
+  {
+   "id": "S3",
+   "start": 12.983,
+   "end": 17.762,
+   "en": "Now every player has two passing options, and the press can't cover them all."
+  },
+  {
+   "id": "S4",
+   "start": 19.805,
+   "end": 24.946,
+   "en": "Watch: their two strikers press, and our third defender carries the ball forward."
+  },
+  {
+   "id": "S5",
+   "start": 26.99,
+   "end": 31.064,
+   "en": "Their midfielder has to step up, and the space behind him opens."
+  },
+  {
+   "id": "S6",
+   "start": 33.108,
+   "end": 37.076,
+   "en": "Five against their front two or three. There's always a free man."
+  },
+  {
+   "id": "S7",
+   "start": 39.119,
+   "end": 42.319,
+   "en": "The goalkeeper can be the sixth man if they press with four."
+  },
+  {
+   "id": "S8",
+   "start": 44.362,
+   "end": 48.053,
+   "en": "Three plus two. Find the spare man, and the press is over."
+  },
+  {
+   "id": "S9",
+   "start": 50.096,
+   "end": 55.6,
+   "en": "Want the free analysis app I use for this? Comment TACTIC, and I'll send you the link."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "*5 PLAYERS*. THE PERFECT START.",
+   "kicker": "BUILD-UP",
+   "size": 104,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "*3* BEHIND. *2* IN FRONT.",
+   "size": 128,
+   "from": 162,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "EVERY MAN HAS *2 OPTIONS*.",
+   "size": 110,
+   "from": 322,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *SPARE* MAN",
+   "view": [
+    46,
+    98
+   ],
+   "blue": {
+    "f": "3-4-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "o9": [
+     [
+      0,
+      28,
+      80.8
+     ],
+     [
+      8,
+      28,
+      80.8
+     ],
+     [
+      26,
+      32.9,
+      85.9
+     ]
+    ],
+    "o10": [
+     [
+      0,
+      40,
+      80.8
+     ],
+     [
+      8,
+      40,
+      80.8
+     ],
+     [
+      26,
+      23.6,
+      84.6
+     ]
+    ],
+    "b2": [
+     [
+      0,
+      62,
+      65
+     ],
+     [
+      48,
+      62,
+      65
+     ],
+     [
+      72,
+      56,
+      58
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b5"
+    ],
+    [
+     30,
+     "b5"
+    ],
+    [
+     44,
+     "b2"
+    ],
+    [
+     48,
+     "b2"
+    ],
+    [
+     72,
+     "b2"
+    ],
+    [
+     276,
+     "b2"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      87
+     ],
+     "to": [
+      62.6,
+      65.6
+     ],
+     "at": 30,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "FREE ✓",
+     "at": 34,
+     "color": "#3BD16F"
+    }
+   ],
+   "pens": [
+    {
+     "id": "b2",
+     "at": 36
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 492,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "SPACE *BEHIND*",
+   "view": [
+    28,
+    80
+   ],
+   "blue": {
+    "f": "3-4-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "o7": [
+     [
+      0,
+      8,
+      61.199999999999996
+     ],
+     [
+      8,
+      8,
+      61.199999999999996
+     ],
+     [
+      26,
+      60.4,
+      64.9
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      42,
+      67
+     ],
+     [
+      48,
+      42,
+      67
+     ],
+     [
+      72,
+      40,
+      40
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b2"
+    ],
+    [
+     30,
+     "b2"
+    ],
+    [
+     44,
+     "b8"
+    ],
+    [
+     48,
+     "b8"
+    ],
+    [
+     72,
+     "b8"
+    ],
+    [
+     276,
+     "b8"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      62,
+      65
+     ],
+     "to": [
+      42.6,
+      67.6
+     ],
+     "at": 30,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "HE STEPS UP",
+     "at": 12,
+     "color": "#FF4D4F"
+    },
+    {
+     "text": "THROUGH",
+     "at": 34,
+     "color": "#F5C518"
+    }
+   ],
+   "shake": [
+    72
+   ],
+   "bursts": [
+    {
+     "at": 72,
+     "pos": [
+      42.6,
+      67.6
+     ]
+    }
+   ],
+   "from": 672,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "NUMBERS IN THE FIRST PHASE",
+   "bars": [
+    {
+     "label": "Their pressers",
+     "a": 3,
+     "max": 6,
+     "unit": ""
+    },
+    {
+     "label": "Our build-up players",
+     "a": 5,
+     "max": 6,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 825,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE KEEPER IS *NUMBER 6*.",
+   "size": 114,
+   "sub": "When they press with four",
+   "from": 975,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Three plus two. Find the spare man, and the press is over.",
+   "from": 1106,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "COMMENT “TACTIC”",
+   "keyword": "TACTIC",
+   "url": "abdesson.com/football/match-tag",
+   "rtl": false,
+   "from": 1249,
+   "seg": "S9"
+  }
+ ]
+}

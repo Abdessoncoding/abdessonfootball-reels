@@ -145,7 +145,7 @@ export const SeriesVideo3: React.FC<{spec: Any}> = ({spec}) => {
           const kind = sc.trans ?? (i === 0 ? 'none' : TRANS[(i - 1) % TRANS.length]);
           const PRE = ['mix', 'press', 'duel'];
           const people = sc.type === 'kinetic' ? <PeopleBand y={1190} preset={PRE[i % 3]} seed={i} /> : sc.type === 'rank' ? <PeopleBand y={980} preset={PRE[(i + 1) % 3]} seed={i} />
-            : sc.type === 'takeaway' ? <PeopleBand y={1200} preset="coach" seed={i} /> : sc.type === 'end' ? <PeopleBand y={1420} preset="mix" seed={i} /> : null;
+            : sc.type === 'takeaway' ? <PeopleBand y={1200} preset="coach" seed={i} /> : sc.type === 'end' ? <PeopleBand y={sc.keyword ? 1700 : 1420} preset="mix" seed={i} /> : null;
           const body = (
             <Shots seed={i}>
               <Comp s={s} />
@@ -156,7 +156,7 @@ export const SeriesVideo3: React.FC<{spec: Any}> = ({spec}) => {
           return (
             <Sequence key={i} from={from} durationInFrames={to - from}>
               {kind === 'none' ? body : <Enter kind={kind}>{body}</Enter>}
-              {i > 0 && <Audio src={staticFile('sfx/whoosh.wav')} volume={0.25} />}
+              {i > 0 && <Audio src={staticFile(`sfx/${spec.sfx ?? 'whoosh'}.wav`)} volume={spec.sfx ? 0.35 : 0.25} />}
             </Sequence>
           );
         })}

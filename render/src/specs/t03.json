@@ -1,0 +1,462 @@
+{
+ "id": "t03",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed4",
+ "title": "The Wing-Back",
+ "cover": "THE *WING-BACK* JOB",
+ "theme": "v3",
+ "sfx": "soft",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.267,
+   "en": "In a back three, one player owns the whole touchline. The wing-back."
+  },
+  {
+   "id": "S2",
+   "start": 6.417,
+   "end": 11.217,
+   "en": "In attack, he's a winger. In defence, he's a full-back. Ninety minutes of both."
+  },
+  {
+   "id": "S3",
+   "start": 13.367,
+   "end": 16.994,
+   "en": "He gives the team width, so the front three can stay narrow."
+  },
+  {
+   "id": "S4",
+   "start": 19.144,
+   "end": 24.178,
+   "en": "Watch: the wing-back stays high, the centre-back finds him with one diagonal."
+  },
+  {
+   "id": "S5",
+   "start": 26.328,
+   "end": 30.19,
+   "en": "He crosses early, and three attackers are already in the box."
+  },
+  {
+   "id": "S6",
+   "start": 32.34,
+   "end": 37.033,
+   "en": "When the ball is lost, he sprints back, and the back three becomes a back five."
+  },
+  {
+   "id": "S7",
+   "start": 39.183,
+   "end": 42.02,
+   "en": "Pick the fittest player in your squad for this role."
+  },
+  {
+   "id": "S8",
+   "start": 44.17,
+   "end": 47.946,
+   "en": "Width in attack, depth in defence. The wing-back does both."
+  },
+  {
+   "id": "S9",
+   "start": 50.096,
+   "end": 55.6,
+   "en": "Want the free analysis app I use for this? Comment TACTIC, and I'll send you the link."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "ONE MAN. *THE WHOLE* TOUCHLINE.",
+   "kicker": "ROLE GUIDE",
+   "size": 104,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "WINGER *AND* FULL-BACK.",
+   "size": 118,
+   "sub": "Ninety minutes of both",
+   "from": 157,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "HE GIVES *WIDTH*.",
+   "size": 136,
+   "sub": "Front three stay narrow",
+   "from": 331,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *DIAGONAL*",
+   "view": [
+    6,
+    95
+   ],
+   "blue": {
+    "f": "3-4-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b2": [
+     [
+      0,
+      62,
+      65
+     ],
+     [
+      8,
+      62,
+      65
+     ],
+     [
+      30,
+      62,
+      26
+     ],
+     [
+      52,
+      62,
+      26
+     ],
+     [
+      76,
+      60,
+      16
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b4"
+    ],
+    [
+     34,
+     "b4"
+    ],
+    [
+     48,
+     "b2"
+    ],
+    [
+     52,
+     "b2"
+    ],
+    [
+     76,
+     "b2"
+    ],
+    [
+     280,
+     "b2"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      62,
+      65
+     ],
+     "to": [
+      62,
+      26
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      22,
+      85
+     ],
+     "to": [
+      62.6,
+      26.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "HIGH & WIDE",
+     "at": 12,
+     "color": "#F5C518"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 476,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "EARLY *CROSS*",
+   "view": [
+    0,
+    75
+   ],
+   "blue": {
+    "f": "3-4-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      34,
+      41
+     ],
+     [
+      8,
+      34,
+      41
+     ],
+     [
+      30,
+      34,
+      7
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      12,
+      47
+     ],
+     [
+      8,
+      12,
+      47
+     ],
+     [
+      30,
+      26,
+      9
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      56,
+      47
+     ],
+     [
+      8,
+      56,
+      47
+     ],
+     [
+      30,
+      42,
+      10
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b2"
+    ],
+    [
+     34,
+     "b2"
+    ],
+    [
+     48,
+     "b9"
+    ],
+    [
+     52,
+     "b9"
+    ],
+    [
+     64,
+     34,
+     0
+    ],
+    [
+     268,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      41
+     ],
+     "to": [
+      34,
+      7
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      12,
+      47
+     ],
+     "to": [
+      26,
+      9
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      56,
+      47
+     ],
+     "to": [
+      42,
+      10
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      62,
+      65
+     ],
+     "to": [
+      34.6,
+      7.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      7
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 52,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "3 IN THE BOX",
+     "at": 12,
+     "color": "#22D3EE"
+    },
+    {
+     "text": "GOAL",
+     "at": 56,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    64
+   ],
+   "bursts": [
+    {
+     "at": 64,
+     "pos": [
+      34,
+      0
+     ]
+    }
+   ],
+   "from": 655,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "DEFENDERS ON THE LAST LINE",
+   "bars": [
+    {
+     "label": "Attacking",
+     "a": 3,
+     "max": 5,
+     "unit": ""
+    },
+    {
+     "label": "Defending",
+     "a": 5,
+     "max": 5,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 806,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "PICK YOUR *FITTEST*.",
+   "size": 136,
+   "from": 977,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Width in attack, depth in defence. The wing-back does both.",
+   "from": 1101,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "COMMENT “TACTIC”",
+   "keyword": "TACTIC",
+   "url": "abdesson.com/football/match-tag",
+   "rtl": false,
+   "from": 1249,
+   "seg": "S9"
+  }
+ ]
+}

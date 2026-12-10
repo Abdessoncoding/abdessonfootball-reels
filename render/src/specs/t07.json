@@ -1,0 +1,356 @@
+{
+ "id": "t07",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed6",
+ "title": "The Sweeper Keeper",
+ "cover": "THE *SWEEPER* KEEPER",
+ "theme": "v3",
+ "sfx": "soft",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 3.947,
+   "en": "Your back line can only play high if your keeper plays high too."
+  },
+  {
+   "id": "S2",
+   "start": 6.161,
+   "end": 10.279,
+   "en": "The sweeper keeper stands far off his line, behind the defence."
+  },
+  {
+   "id": "S3",
+   "start": 12.493,
+   "end": 16.311,
+   "en": "When a ball goes over the top, he's the one who gets there first."
+  },
+  {
+   "id": "S4",
+   "start": 18.525,
+   "end": 23.837,
+   "en": "Watch: their striker runs onto a long ball, and our keeper comes out and clears it."
+  },
+  {
+   "id": "S5",
+   "start": 26.051,
+   "end": 30.574,
+   "en": "No foul, no one-on-one. The danger is over before it starts."
+  },
+  {
+   "id": "S6",
+   "start": 32.788,
+   "end": 35.988,
+   "en": "This protects a high line and keeps the team compact."
+  },
+  {
+   "id": "S7",
+   "start": 38.202,
+   "end": 41.508,
+   "en": "Read the ball early. If you hesitate, stay home."
+  },
+  {
+   "id": "S8",
+   "start": 43.722,
+   "end": 47.882,
+   "en": "High line, high keeper. Read it early, and clear it with authority."
+  },
+  {
+   "id": "S9",
+   "start": 50.096,
+   "end": 55.6,
+   "en": "Want the free analysis app I use for this? Comment TACTIC, and I'll send you the link."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "HIGH LINE NEEDS A *HIGH KEEPER*.",
+   "kicker": "GOALKEEPING",
+   "size": 100,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "FAR OFF *HIS LINE*.",
+   "size": 136,
+   "from": 151,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "FIRST TO THE *BALL*.",
+   "size": 136,
+   "from": 309,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "OVER *THE TOP*",
+   "view": [
+    28,
+    105
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "o9": [
+     [
+      0,
+      28,
+      56
+     ],
+     [
+      26,
+      28,
+      56
+     ],
+     [
+      48,
+      34,
+      80
+     ]
+    ],
+    "b1": [
+     [
+      0,
+      34,
+      95
+     ],
+     [
+      52,
+      34,
+      95
+     ],
+     [
+      74,
+      34,
+      84
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o6"
+    ],
+    [
+     8,
+     "o6"
+    ],
+    [
+     22,
+     "o9"
+    ],
+    [
+     278,
+     "o9"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      42,
+      38
+     ],
+     "to": [
+      28.6,
+      56.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      28,
+      56
+     ],
+     "to": [
+      34,
+      80
+     ],
+     "at": 26,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      95
+     ],
+     "to": [
+      34,
+      84
+     ],
+     "at": 52,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    }
+   ],
+   "chips": [
+    {
+     "text": "LONG BALL",
+     "at": 12,
+     "color": "#FF4D4F"
+    },
+    {
+     "text": "KEEPER OUT",
+     "at": 56,
+     "color": "#22D3EE"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 460,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "*CLEARED*",
+   "view": [
+    34,
+    86
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {},
+   "ball": [
+    [
+     0,
+     "b1"
+    ],
+    [
+     8,
+     "b1"
+    ],
+    [
+     20,
+     60,
+     60
+    ],
+    [
+     236,
+     60,
+     60
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      95
+     ],
+     "to": [
+      60,
+      60
+     ],
+     "at": 8,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "DANGER OVER ✓",
+     "at": 12,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    32
+   ],
+   "bursts": [
+    {
+     "at": 32,
+     "pos": [
+      60,
+      60
+     ]
+    }
+   ],
+   "from": 648,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "SPACE BEHIND THE BACK LINE",
+   "bars": [
+    {
+     "label": "Keeper on his line",
+     "a": 30,
+     "max": 35,
+     "unit": "m"
+    },
+    {
+     "label": "Sweeper keeper",
+     "a": 14,
+     "max": 35,
+     "unit": "m",
+     "hl": true
+    }
+   ],
+   "from": 817,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "UNSURE? *STAY HOME*.",
+   "size": 130,
+   "from": 952,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "High line, high keeper. Read it early, and clear it with authority.",
+   "from": 1090,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "COMMENT “TACTIC”",
+   "keyword": "TACTIC",
+   "url": "abdesson.com/football/match-tag",
+   "rtl": false,
+   "from": 1249,
+   "seg": "S9"
+  }
+ ]
+}

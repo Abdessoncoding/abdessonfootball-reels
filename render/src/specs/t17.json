@@ -1,0 +1,393 @@
+{
+ "id": "t17",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed2",
+ "title": "Attack Behind the Wing-Back",
+ "cover": "BEHIND THE *WING-BACK*",
+ "theme": "v3",
+ "sfx": "soft",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 5.206,
+   "en": "Every back-three team has the same weak spot. The space behind the wing-back."
+  },
+  {
+   "id": "S2",
+   "start": 7.463,
+   "end": 12.113,
+   "en": "When their wing-back pushes high, the side of the pitch behind him is empty."
+  },
+  {
+   "id": "S3",
+   "start": 14.37,
+   "end": 18.509,
+   "en": "The outside centre-back has to come across, and the middle opens."
+  },
+  {
+   "id": "S4",
+   "start": 20.765,
+   "end": 24.69,
+   "en": "Watch: we win it, and the first pass goes straight into that channel."
+  },
+  {
+   "id": "S5",
+   "start": 26.947,
+   "end": 30.467,
+   "en": "Our winger is running before the ball is won. He's in."
+  },
+  {
+   "id": "S6",
+   "start": 32.724,
+   "end": 36.052,
+   "en": "Counter-attacks hurt back-three teams most down the sides."
+  },
+  {
+   "id": "S7",
+   "start": 38.308,
+   "end": 41.743,
+   "en": "Keep your winger high when they attack. He's your outlet."
+  },
+  {
+   "id": "S8",
+   "start": 43.999,
+   "end": 47.839,
+   "en": "When their wing-back goes, you go. Hit the space behind him."
+  },
+  {
+   "id": "S9",
+   "start": 50.096,
+   "end": 55.6,
+   "en": "Want the free analysis app I use for this? Comment TACTIC, and I'll send you the link."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "THE BACK THREE'S *WEAK SPOT*.",
+   "kicker": "OPPONENT ANALYSIS",
+   "size": 104,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "HE PUSHES. *IT'S EMPTY*.",
+   "size": 120,
+   "from": 184,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "THE CB COMES. *MIDDLE OPENS*.",
+   "size": 106,
+   "from": 356,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "INTO *THE CHANNEL*",
+   "view": [
+    6,
+    82
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "3-4-3",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      8,
+      60,
+      47
+     ],
+     [
+      30,
+      58,
+      30
+     ],
+     [
+      52,
+      58,
+      30
+     ],
+     [
+      76,
+      56,
+      16
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     34,
+     "b6"
+    ],
+    [
+     48,
+     "b7"
+    ],
+    [
+     52,
+     "b7"
+    ],
+    [
+     76,
+     "b7"
+    ],
+    [
+     280,
+     "b7"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      60,
+      47
+     ],
+     "to": [
+      58,
+      30
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      72
+     ],
+     "to": [
+      58.6,
+      30.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "EMPTY SIDE",
+     "at": 12,
+     "color": "#F5C518"
+    }
+   ],
+   "zones": [
+    {
+     "x": 48,
+     "y": 10,
+     "w": 20,
+     "h": 30,
+     "label": "BEHIND THE WING-BACK",
+     "at": 8,
+     "color": "#22D3EE",
+     "fill": 0.14
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 516,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "HE'S *IN*",
+   "view": [
+    0,
+    57
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "3-4-3",
+    "block": "high",
+    "dir": "down"
+   },
+   "moves": {
+    "o4": [
+     [
+      0,
+      46,
+      30.4
+     ],
+     [
+      8,
+      46,
+      30.4
+     ],
+     [
+      26,
+      59.0,
+      45.8
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     30,
+     "b7"
+    ],
+    [
+     44,
+     "b9"
+    ],
+    [
+     48,
+     "b9"
+    ],
+    [
+     60,
+     34,
+     0
+    ],
+    [
+     264,
+     34,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      60,
+      47
+     ],
+     "to": [
+      34.6,
+      43.6
+     ],
+     "at": 30,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      34,
+      0
+     ],
+     "at": 48,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "CB DRAGGED",
+     "at": 12,
+     "color": "#FF4D4F"
+    },
+    {
+     "text": "GOAL",
+     "at": 52,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    60
+   ],
+   "bursts": [
+    {
+     "at": 60,
+     "pos": [
+      34,
+      0
+     ]
+    }
+   ],
+   "from": 671,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "DEFENDERS ON THE WEAK SIDE",
+   "bars": [
+    {
+     "label": "Wing-back at home",
+     "a": 2,
+     "max": 3,
+     "unit": ""
+    },
+    {
+     "label": "Wing-back pushed up",
+     "a": 1,
+     "max": 3,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 815,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "YOUR WINGER IS *THE OUTLET*.",
+   "size": 110,
+   "from": 955,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "When their wing-back goes, you go. Hit the space behind him.",
+   "from": 1097,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "COMMENT “TACTIC”",
+   "keyword": "TACTIC",
+   "url": "abdesson.com/football/match-tag",
+   "rtl": false,
+   "from": 1249,
+   "seg": "S9"
+  }
+ ]
+}

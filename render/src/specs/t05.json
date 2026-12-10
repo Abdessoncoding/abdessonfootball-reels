@@ -1,0 +1,364 @@
+{
+ "id": "t05",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed2",
+ "title": "The Big Switch",
+ "cover": "THE *BIG* SWITCH",
+ "theme": "v3",
+ "sfx": "soft",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.033,
+   "en": "When one side is crowded, the other side is empty. Switch it."
+  },
+  {
+   "id": "S2",
+   "start": 5.953,
+   "end": 10.689,
+   "en": "Every defence slides towards the ball. That leaves the far side open."
+  },
+  {
+   "id": "S3",
+   "start": 12.61,
+   "end": 17.047,
+   "en": "One long diagonal moves the ball forty metres in two seconds."
+  },
+  {
+   "id": "S4",
+   "start": 18.968,
+   "end": 23.704,
+   "en": "Watch: we pull them to the left, then the six spots the free winger on the right."
+  },
+  {
+   "id": "S5",
+   "start": 25.624,
+   "end": 29.976,
+   "en": "The winger has space and time, and the full-back is still running across."
+  },
+  {
+   "id": "S6",
+   "start": 31.897,
+   "end": 36.036,
+   "en": "The defence needs much longer to shift than the ball needs to travel."
+  },
+  {
+   "id": "S7",
+   "start": 37.956,
+   "end": 41.967,
+   "en": "Draw them first. A switch without bait just moves the problem."
+  },
+  {
+   "id": "S8",
+   "start": 43.887,
+   "end": 48.175,
+   "en": "Crowd one side, then switch. The ball is faster than any defence."
+  },
+  {
+   "id": "S9",
+   "start": 50.096,
+   "end": 55.6,
+   "en": "Want the free analysis app I use for this? Comment TACTIC, and I'll send you the link."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "CROWDED HERE. *EMPTY* THERE.",
+   "kicker": "SWITCH OF PLAY",
+   "size": 106,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "THEY ALL *SLIDE*.",
+   "size": 140,
+   "from": 146,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "*40 METRES*. 2 SECONDS.",
+   "size": 124,
+   "from": 312,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "PULL THEM *LEFT*",
+   "view": [
+    48,
+    100
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {},
+   "ball": [
+    [
+     0,
+     "b4"
+    ],
+    [
+     8,
+     "b4"
+    ],
+    [
+     22,
+     "b3"
+    ],
+    [
+     26,
+     "b3"
+    ],
+    [
+     40,
+     "b10"
+    ],
+    [
+     44,
+     "b10"
+    ],
+    [
+     58,
+     "b6"
+    ],
+    [
+     262,
+     "b6"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      24,
+      85
+     ],
+     "to": [
+      7.6,
+      80.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      7,
+      80
+     ],
+     "to": [
+      22.6,
+      63.6
+     ],
+     "at": 26,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      22,
+      63
+     ],
+     "to": [
+      34.6,
+      72.6
+     ],
+     "at": 44,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "BAIT",
+     "at": 30,
+     "color": "#F5C518"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 471,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "THE *SWITCH*",
+   "view": [
+    14,
+    82
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      60,
+      47
+     ],
+     [
+      26,
+      60,
+      47
+     ],
+     [
+      50,
+      56,
+      24
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b6"
+    ],
+    [
+     8,
+     "b6"
+    ],
+    [
+     22,
+     "b7"
+    ],
+    [
+     26,
+     "b7"
+    ],
+    [
+     50,
+     "b7"
+    ],
+    [
+     264,
+     "b7"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      72
+     ],
+     "to": [
+      60.6,
+      47.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "FREE SIDE",
+     "at": 12,
+     "color": "#3BD16F"
+    }
+   ],
+   "zones": [
+    {
+     "x": 44,
+     "y": 18,
+     "w": 24,
+     "h": 26,
+     "label": "SPACE",
+     "at": 8,
+     "color": "#22D3EE",
+     "fill": 0.14
+    }
+   ],
+   "shake": [
+    60
+   ],
+   "bursts": [
+    {
+     "at": 60,
+     "pos": [
+      60.6,
+      47.6
+     ]
+    }
+   ],
+   "from": 638,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "TIME TO COVER 40 METRES",
+   "bars": [
+    {
+     "label": "The defence shifting",
+     "a": 5,
+     "max": 6,
+     "unit": "s"
+    },
+    {
+     "label": "The ball switching",
+     "a": 2,
+     "max": 6,
+     "unit": "s",
+     "hl": true
+    }
+   ],
+   "from": 794,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "NO BAIT, *NO SWITCH*.",
+   "size": 124,
+   "from": 946,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Crowd one side, then switch. The ball is faster than any defence.",
+   "from": 1094,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "COMMENT “TACTIC”",
+   "keyword": "TACTIC",
+   "url": "abdesson.com/football/match-tag",
+   "rtl": false,
+   "from": 1249,
+   "seg": "S9"
+  }
+ ]
+}

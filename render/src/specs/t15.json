@@ -1,0 +1,371 @@
+{
+ "id": "t15",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed4",
+ "title": "The One-Two",
+ "cover": "THE PERFECT *ONE-TWO*",
+ "theme": "v3",
+ "sfx": "soft",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 5.249,
+   "en": "The oldest combination in football still beats the best defenders. The one-two."
+  },
+  {
+   "id": "S2",
+   "start": 7.487,
+   "end": 11.412,
+   "en": "Pass to a teammate, run past your marker, and get it straight back."
+  },
+  {
+   "id": "S3",
+   "start": 13.65,
+   "end": 17.148,
+   "en": "The defender watches the ball. You're already behind him."
+  },
+  {
+   "id": "S4",
+   "start": 19.386,
+   "end": 24.528,
+   "en": "Watch: our eight plays into the nine and sprints. The nine returns it first time."
+  },
+  {
+   "id": "S5",
+   "start": 26.766,
+   "end": 29.624,
+   "en": "Two touches, and the midfielder is through on goal."
+  },
+  {
+   "id": "S6",
+   "start": 31.862,
+   "end": 36.577,
+   "en": "The return pass must be first time. One extra touch and the gap closes."
+  },
+  {
+   "id": "S7",
+   "start": 38.815,
+   "end": 42.058,
+   "en": "The run starts the moment the first pass leaves your foot."
+  },
+  {
+   "id": "S8",
+   "start": 44.295,
+   "end": 47.858,
+   "en": "Pass, sprint, receive. Two touches beat any defender."
+  },
+  {
+   "id": "S9",
+   "start": 50.096,
+   "end": 55.6,
+   "en": "Want the free analysis app I use for this? Comment TACTIC, and I'll send you the link."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "THE OLDEST TRICK *STILL WORKS*.",
+   "kicker": "COMBINATIONS",
+   "size": 104,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "PASS. *RUN*. GET IT BACK.",
+   "size": 124,
+   "from": 184,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "HE WATCHES *THE BALL*.",
+   "size": 124,
+   "from": 338,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *WALL PASS*",
+   "view": [
+    12,
+    73
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b8": [
+     [
+      0,
+      46,
+      63
+     ],
+     [
+      26,
+      46,
+      63
+     ],
+     [
+      48,
+      40,
+      22
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b8"
+    ],
+    [
+     8,
+     "b8"
+    ],
+    [
+     22,
+     "b9"
+    ],
+    [
+     52,
+     "b9"
+    ],
+    [
+     66,
+     "b8"
+    ],
+    [
+     270,
+     "b8"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      46,
+      63
+     ],
+     "to": [
+      34.6,
+      43.6
+     ],
+     "at": 8,
+     "color": "#F5C518",
+     "frames": 9
+    },
+    {
+     "from": [
+      46,
+      63
+     ],
+     "to": [
+      40,
+      22
+     ],
+     "at": 26,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      40.6,
+      22.6
+     ],
+     "at": 52,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "SPRINT",
+     "at": 30,
+     "color": "#F5C518"
+    },
+    {
+     "text": "FIRST TIME",
+     "at": 56,
+     "color": "#22D3EE"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 482,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "*THROUGH*",
+   "view": [
+    0,
+    73
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b8": [
+     [
+      0,
+      46,
+      63
+     ],
+     [
+      8,
+      46,
+      63
+     ],
+     [
+      32,
+      38,
+      10
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b8"
+    ],
+    [
+     8,
+     "b8"
+    ],
+    [
+     32,
+     "b8"
+    ],
+    [
+     36,
+     "b8"
+    ],
+    [
+     48,
+     30,
+     0
+    ],
+    [
+     252,
+     30,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      38,
+      10
+     ],
+     "to": [
+      30,
+      0
+     ],
+     "at": 36,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "GOAL",
+     "at": 40,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    48
+   ],
+   "bursts": [
+    {
+     "at": 48,
+     "pos": [
+      30,
+      0
+     ]
+    }
+   ],
+   "from": 666,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "TOUCHES TO BEAT THE DEFENDER",
+   "bars": [
+    {
+     "label": "Dribble",
+     "a": 4,
+     "max": 5,
+     "unit": ""
+    },
+    {
+     "label": "One-two",
+     "a": 2,
+     "max": 5,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 794,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "RUN ON *THE PASS*.",
+   "size": 136,
+   "from": 967,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Pass, sprint, receive. Two touches beat any defender.",
+   "from": 1104,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "COMMENT “TACTIC”",
+   "keyword": "TACTIC",
+   "url": "abdesson.com/football/match-tag",
+   "rtl": false,
+   "from": 1249,
+   "seg": "S9"
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "id": "t11",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed2",
+ "title": "Man-to-Man Pressing",
+ "cover": "MAN-TO-MAN *PRESSING*",
+ "theme": "v3",
+ "sfx": "soft",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 5.27,
+   "en": "Some teams don't press zones. They press people. Man to man, all over the pitch."
+  },
+  {
+   "id": "S2",
+   "start": 7.476,
+   "end": 10.996,
+   "en": "Every player picks one opponent and follows him everywhere."
+  },
+  {
+   "id": "S3",
+   "start": 13.202,
+   "end": 17.554,
+   "en": "No free man means no easy pass. The opponent has to go long."
+  },
+  {
+   "id": "S4",
+   "start": 19.76,
+   "end": 24.346,
+   "en": "Watch: we lock every passing option, and the keeper has to kick it long."
+  },
+  {
+   "id": "S5",
+   "start": 26.552,
+   "end": 29.795,
+   "en": "Our centre-backs win the header, and we attack again."
+  },
+  {
+   "id": "S6",
+   "start": 32.001,
+   "end": 35.67,
+   "en": "It's intense and risky. Lose one duel, and they're through."
+  },
+  {
+   "id": "S7",
+   "start": 37.876,
+   "end": 42.25,
+   "en": "Only use it with fit players and defenders who win their duels."
+  },
+  {
+   "id": "S8",
+   "start": 44.455,
+   "end": 47.89,
+   "en": "Lock every man, force it long, and win the second ball."
+  },
+  {
+   "id": "S9",
+   "start": 50.096,
+   "end": 55.6,
+   "en": "Want the free analysis app I use for this? Comment TACTIC, and I'll send you the link."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "DON'T PRESS ZONES. *PRESS PEOPLE*.",
+   "kicker": "PRESSING",
+   "size": 98,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "ONE MAN. *EVERYWHERE*.",
+   "size": 124,
+   "from": 184,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "NO FREE MAN. *NO EASY PASS*.",
+   "size": 106,
+   "from": 327,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "EVERY OPTION *LOCKED*",
+   "view": [
+    4,
+    56
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b9": [
+     [
+      0,
+      34,
+      15.800000000000011
+     ],
+     [
+      8,
+      34,
+      15.800000000000011
+     ],
+     [
+      26,
+      25.5,
+      18.5
+     ]
+    ],
+    "b10": [
+     [
+      0,
+      22,
+      43.800000000000004
+     ],
+     [
+      8,
+      22,
+      43.800000000000004
+     ],
+     [
+      26,
+      42.9,
+      20.2
+     ]
+    ],
+    "b8": [
+     [
+      0,
+      46,
+      43.800000000000004
+     ],
+     [
+      8,
+      46,
+      43.800000000000004
+     ],
+     [
+      26,
+      42.9,
+      39.3
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      8,
+      21.400000000000006
+     ],
+     [
+      8,
+      8,
+      21.400000000000006
+     ],
+     [
+      26,
+      7.6,
+      22.5
+     ]
+    ],
+    "b7": [
+     [
+      0,
+      60,
+      21.400000000000006
+     ],
+     [
+      8,
+      60,
+      21.400000000000006
+     ],
+     [
+      26,
+      60.4,
+      22.5
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "o1"
+    ],
+    [
+     240,
+     "o1"
+    ]
+   ],
+   "arrows": [],
+   "chips": [
+    {
+     "text": "MAN TO MAN",
+     "at": 12,
+     "color": "#FF4D4F"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 491,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "FORCED *LONG*",
+   "view": [
+    34,
+    86
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "high",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {},
+   "ball": [
+    [
+     0,
+     "o1"
+    ],
+    [
+     8,
+     "o1"
+    ],
+    [
+     20,
+     34,
+     60
+    ],
+    [
+     236,
+     34,
+     60
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      5
+     ],
+     "to": [
+      34,
+      60
+     ],
+     "at": 8,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "HEADER WON ✓",
+     "at": 12,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    32
+   ],
+   "bursts": [
+    {
+     "at": 32,
+     "pos": [
+      34,
+      60
+     ]
+    }
+   ],
+   "from": 661,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "RISK IF ONE DUEL IS LOST",
+   "bars": [
+    {
+     "label": "Zonal press",
+     "a": 1,
+     "max": 3,
+     "unit": ""
+    },
+    {
+     "label": "Man-to-man press",
+     "a": 3,
+     "max": 3,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 797,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "FIT PLAYERS. *STRONG DUELS*.",
+   "size": 112,
+   "from": 944,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Lock every man, force it long, and win the second ball.",
+   "from": 1108,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "COMMENT “TACTIC”",
+   "keyword": "TACTIC",
+   "url": "abdesson.com/football/match-tag",
+   "rtl": false,
+   "from": 1249,
+   "seg": "S9"
+  }
+ ]
+}

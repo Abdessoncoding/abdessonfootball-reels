@@ -93,6 +93,46 @@ import s_a087 from './specs/a087.json';
 import s_a088 from './specs/a088.json';
 import s_a089 from './specs/a089.json';
 import s_a090 from './specs/a090.json';
+import s_t01 from './specs/t01.json';
+import s_t02 from './specs/t02.json';
+import s_t03 from './specs/t03.json';
+import s_t04 from './specs/t04.json';
+import s_t05 from './specs/t05.json';
+import s_t06 from './specs/t06.json';
+import s_t07 from './specs/t07.json';
+import s_t08 from './specs/t08.json';
+import s_t09 from './specs/t09.json';
+import s_t10 from './specs/t10.json';
+import s_t11 from './specs/t11.json';
+import s_t12 from './specs/t12.json';
+import s_t13 from './specs/t13.json';
+import s_t14 from './specs/t14.json';
+import s_t15 from './specs/t15.json';
+import s_t16 from './specs/t16.json';
+import s_t17 from './specs/t17.json';
+import s_t18 from './specs/t18.json';
+import s_t19 from './specs/t19.json';
+import s_t20 from './specs/t20.json';
+import s_ta01 from './specs/ta01.json';
+import s_ta02 from './specs/ta02.json';
+import s_ta03 from './specs/ta03.json';
+import s_ta04 from './specs/ta04.json';
+import s_ta05 from './specs/ta05.json';
+import s_ta06 from './specs/ta06.json';
+import s_ta07 from './specs/ta07.json';
+import s_ta08 from './specs/ta08.json';
+import s_ta09 from './specs/ta09.json';
+import s_ta10 from './specs/ta10.json';
+import s_ta11 from './specs/ta11.json';
+import s_ta12 from './specs/ta12.json';
+import s_ta13 from './specs/ta13.json';
+import s_ta14 from './specs/ta14.json';
+import s_ta15 from './specs/ta15.json';
+import s_ta16 from './specs/ta16.json';
+import s_ta17 from './specs/ta17.json';
+import s_ta18 from './specs/ta18.json';
+import s_ta19 from './specs/ta19.json';
+import s_ta20 from './specs/ta20.json';
 import s_v51 from './specs/v51.json';
 import s_v52 from './specs/v52.json';
 import s_v53 from './specs/v53.json';
@@ -364,6 +404,86 @@ export const Series5: React.FC = () => (<>
   <Still id="CC5-a089" component={CreativeCover} defaultProps={{spec: s_a089}} width={1080} height={1920} />
   <Composition id="S5-a090" component={SeriesVideo3} defaultProps={{spec: s_a090}} durationInFrames={1500} fps={25} width={1080} height={1920} />
   <Still id="CC5-a090" component={CreativeCover} defaultProps={{spec: s_a090}} width={1080} height={1920} />
+  <Composition id="S5-t01" component={SeriesVideo3} defaultProps={{spec: s_t01}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t01" component={CreativeCover} defaultProps={{spec: s_t01}} width={1080} height={1920} />
+  <Composition id="S5-t02" component={SeriesVideo3} defaultProps={{spec: s_t02}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t02" component={CreativeCover} defaultProps={{spec: s_t02}} width={1080} height={1920} />
+  <Composition id="S5-t03" component={SeriesVideo3} defaultProps={{spec: s_t03}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t03" component={CreativeCover} defaultProps={{spec: s_t03}} width={1080} height={1920} />
+  <Composition id="S5-t04" component={SeriesVideo3} defaultProps={{spec: s_t04}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t04" component={CreativeCover} defaultProps={{spec: s_t04}} width={1080} height={1920} />
+  <Composition id="S5-t05" component={SeriesVideo3} defaultProps={{spec: s_t05}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t05" component={CreativeCover} defaultProps={{spec: s_t05}} width={1080} height={1920} />
+  <Composition id="S5-t06" component={SeriesVideo3} defaultProps={{spec: s_t06}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t06" component={CreativeCover} defaultProps={{spec: s_t06}} width={1080} height={1920} />
+  <Composition id="S5-t07" component={SeriesVideo3} defaultProps={{spec: s_t07}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t07" component={CreativeCover} defaultProps={{spec: s_t07}} width={1080} height={1920} />
+  <Composition id="S5-t08" component={SeriesVideo3} defaultProps={{spec: s_t08}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t08" component={CreativeCover} defaultProps={{spec: s_t08}} width={1080} height={1920} />
+  <Composition id="S5-t09" component={SeriesVideo3} defaultProps={{spec: s_t09}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t09" component={CreativeCover} defaultProps={{spec: s_t09}} width={1080} height={1920} />
+  <Composition id="S5-t10" component={SeriesVideo3} defaultProps={{spec: s_t10}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t10" component={CreativeCover} defaultProps={{spec: s_t10}} width={1080} height={1920} />
+  <Composition id="S5-t11" component={SeriesVideo3} defaultProps={{spec: s_t11}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t11" component={CreativeCover} defaultProps={{spec: s_t11}} width={1080} height={1920} />
+  <Composition id="S5-t12" component={SeriesVideo3} defaultProps={{spec: s_t12}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t12" component={CreativeCover} defaultProps={{spec: s_t12}} width={1080} height={1920} />
+  <Composition id="S5-t13" component={SeriesVideo3} defaultProps={{spec: s_t13}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t13" component={CreativeCover} defaultProps={{spec: s_t13}} width={1080} height={1920} />
+  <Composition id="S5-t14" component={SeriesVideo3} defaultProps={{spec: s_t14}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t14" component={CreativeCover} defaultProps={{spec: s_t14}} width={1080} height={1920} />
+  <Composition id="S5-t15" component={SeriesVideo3} defaultProps={{spec: s_t15}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t15" component={CreativeCover} defaultProps={{spec: s_t15}} width={1080} height={1920} />
+  <Composition id="S5-t16" component={SeriesVideo3} defaultProps={{spec: s_t16}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t16" component={CreativeCover} defaultProps={{spec: s_t16}} width={1080} height={1920} />
+  <Composition id="S5-t17" component={SeriesVideo3} defaultProps={{spec: s_t17}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t17" component={CreativeCover} defaultProps={{spec: s_t17}} width={1080} height={1920} />
+  <Composition id="S5-t18" component={SeriesVideo3} defaultProps={{spec: s_t18}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t18" component={CreativeCover} defaultProps={{spec: s_t18}} width={1080} height={1920} />
+  <Composition id="S5-t19" component={SeriesVideo3} defaultProps={{spec: s_t19}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t19" component={CreativeCover} defaultProps={{spec: s_t19}} width={1080} height={1920} />
+  <Composition id="S5-t20" component={SeriesVideo3} defaultProps={{spec: s_t20}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-t20" component={CreativeCover} defaultProps={{spec: s_t20}} width={1080} height={1920} />
+  <Composition id="S5-ta01" component={SeriesVideo3} defaultProps={{spec: s_ta01}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta01" component={CreativeCover} defaultProps={{spec: s_ta01}} width={1080} height={1920} />
+  <Composition id="S5-ta02" component={SeriesVideo3} defaultProps={{spec: s_ta02}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta02" component={CreativeCover} defaultProps={{spec: s_ta02}} width={1080} height={1920} />
+  <Composition id="S5-ta03" component={SeriesVideo3} defaultProps={{spec: s_ta03}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta03" component={CreativeCover} defaultProps={{spec: s_ta03}} width={1080} height={1920} />
+  <Composition id="S5-ta04" component={SeriesVideo3} defaultProps={{spec: s_ta04}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta04" component={CreativeCover} defaultProps={{spec: s_ta04}} width={1080} height={1920} />
+  <Composition id="S5-ta05" component={SeriesVideo3} defaultProps={{spec: s_ta05}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta05" component={CreativeCover} defaultProps={{spec: s_ta05}} width={1080} height={1920} />
+  <Composition id="S5-ta06" component={SeriesVideo3} defaultProps={{spec: s_ta06}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta06" component={CreativeCover} defaultProps={{spec: s_ta06}} width={1080} height={1920} />
+  <Composition id="S5-ta07" component={SeriesVideo3} defaultProps={{spec: s_ta07}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta07" component={CreativeCover} defaultProps={{spec: s_ta07}} width={1080} height={1920} />
+  <Composition id="S5-ta08" component={SeriesVideo3} defaultProps={{spec: s_ta08}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta08" component={CreativeCover} defaultProps={{spec: s_ta08}} width={1080} height={1920} />
+  <Composition id="S5-ta09" component={SeriesVideo3} defaultProps={{spec: s_ta09}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta09" component={CreativeCover} defaultProps={{spec: s_ta09}} width={1080} height={1920} />
+  <Composition id="S5-ta10" component={SeriesVideo3} defaultProps={{spec: s_ta10}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta10" component={CreativeCover} defaultProps={{spec: s_ta10}} width={1080} height={1920} />
+  <Composition id="S5-ta11" component={SeriesVideo3} defaultProps={{spec: s_ta11}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta11" component={CreativeCover} defaultProps={{spec: s_ta11}} width={1080} height={1920} />
+  <Composition id="S5-ta12" component={SeriesVideo3} defaultProps={{spec: s_ta12}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta12" component={CreativeCover} defaultProps={{spec: s_ta12}} width={1080} height={1920} />
+  <Composition id="S5-ta13" component={SeriesVideo3} defaultProps={{spec: s_ta13}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta13" component={CreativeCover} defaultProps={{spec: s_ta13}} width={1080} height={1920} />
+  <Composition id="S5-ta14" component={SeriesVideo3} defaultProps={{spec: s_ta14}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta14" component={CreativeCover} defaultProps={{spec: s_ta14}} width={1080} height={1920} />
+  <Composition id="S5-ta15" component={SeriesVideo3} defaultProps={{spec: s_ta15}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta15" component={CreativeCover} defaultProps={{spec: s_ta15}} width={1080} height={1920} />
+  <Composition id="S5-ta16" component={SeriesVideo3} defaultProps={{spec: s_ta16}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta16" component={CreativeCover} defaultProps={{spec: s_ta16}} width={1080} height={1920} />
+  <Composition id="S5-ta17" component={SeriesVideo3} defaultProps={{spec: s_ta17}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta17" component={CreativeCover} defaultProps={{spec: s_ta17}} width={1080} height={1920} />
+  <Composition id="S5-ta18" component={SeriesVideo3} defaultProps={{spec: s_ta18}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta18" component={CreativeCover} defaultProps={{spec: s_ta18}} width={1080} height={1920} />
+  <Composition id="S5-ta19" component={SeriesVideo3} defaultProps={{spec: s_ta19}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta19" component={CreativeCover} defaultProps={{spec: s_ta19}} width={1080} height={1920} />
+  <Composition id="S5-ta20" component={SeriesVideo3} defaultProps={{spec: s_ta20}} durationInFrames={1500} fps={25} width={1080} height={1920} />
+  <Still id="CC5-ta20" component={CreativeCover} defaultProps={{spec: s_ta20}} width={1080} height={1920} />
   <Composition id="S5-v51" component={SeriesVideo3} defaultProps={{spec: s_v51}} durationInFrames={1500} fps={25} width={1080} height={1920} />
   <Still id="CC5-v51" component={CreativeCover} defaultProps={{spec: s_v51}} width={1080} height={1920} />
   <Composition id="S5-v52" component={SeriesVideo3} defaultProps={{spec: s_v52}} durationInFrames={1500} fps={25} width={1080} height={1920} />

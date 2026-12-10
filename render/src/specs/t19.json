@@ -1,0 +1,358 @@
+{
+ "id": "t19",
+ "lang": "en",
+ "vo": true,
+ "voExt": "mp3",
+ "music": "bed6",
+ "title": "The Dummy",
+ "cover": "THE *DUMMY*",
+ "theme": "v3",
+ "sfx": "soft",
+ "hud": null,
+ "durationFrames": 1500,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.15,
+   "end": 4.374,
+   "en": "The best touch in football is sometimes no touch at all. The dummy."
+  },
+  {
+   "id": "S2",
+   "start": 6.839,
+   "end": 11.084,
+   "en": "The ball comes in. You open your body like you'll take it, and let it run."
+  },
+  {
+   "id": "S3",
+   "start": 13.549,
+   "end": 17.687,
+   "en": "Your defender reacts to you. The teammate behind you gets it free."
+  },
+  {
+   "id": "S4",
+   "start": 20.152,
+   "end": 24.994,
+   "en": "Watch: the cross comes low, our nine steps over it, and the winger finishes."
+  },
+  {
+   "id": "S5",
+   "start": 27.459,
+   "end": 30.894,
+   "en": "The defender and the keeper both moved for the wrong man."
+  },
+  {
+   "id": "S6",
+   "start": 33.358,
+   "end": 36.601,
+   "en": "A dummy only works if a teammate is right behind you."
+  },
+  {
+   "id": "S7",
+   "start": 39.066,
+   "end": 42.095,
+   "en": "Shout the call, or agree it in training: 'leave'."
+  },
+  {
+   "id": "S8",
+   "start": 44.559,
+   "end": 47.631,
+   "en": "Sell the touch, let it run, and your teammate scores."
+  },
+  {
+   "id": "S9",
+   "start": 50.096,
+   "end": 55.6,
+   "en": "Want the free analysis app I use for this? Comment TACTIC, and I'll send you the link."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "SOMETIMES: *NO TOUCH*.",
+   "kicker": "CLEVER MOVES",
+   "size": 124,
+   "from": 0,
+   "seg": "S1"
+  },
+  {
+   "type": "kinetic",
+   "big": "OPEN YOUR BODY. *LET IT RUN*.",
+   "size": 108,
+   "from": 168,
+   "seg": "S2"
+  },
+  {
+   "type": "kinetic",
+   "big": "THEY REACT *TO YOU*.",
+   "size": 124,
+   "from": 336,
+   "seg": "S3"
+  },
+  {
+   "type": "board",
+   "header": "THE *STEP-OVER*",
+   "view": [
+    0,
+    57
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {
+    "b7": [
+     [
+      0,
+      60,
+      10
+     ]
+    ],
+    "b9": [
+     [
+      0,
+      34,
+      43
+     ],
+     [
+      8,
+      34,
+      43
+     ],
+     [
+      30,
+      34,
+      9
+     ]
+    ],
+    "b11": [
+     [
+      0,
+      8,
+      47
+     ],
+     [
+      8,
+      8,
+      47
+     ],
+     [
+      30,
+      28,
+      6
+     ]
+    ]
+   },
+   "ball": [
+    [
+     0,
+     "b7"
+    ],
+    [
+     34,
+     "b7"
+    ],
+    [
+     48,
+     "b11"
+    ],
+    [
+     252,
+     "b11"
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      34,
+      43
+     ],
+     "to": [
+      34,
+      9
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      8,
+      47
+     ],
+     "to": [
+      28,
+      6
+     ],
+     "at": 8,
+     "dashed": true,
+     "color": "#FFFFFF",
+     "w": 4,
+     "frames": 10
+    },
+    {
+     "from": [
+      60,
+      10
+     ],
+     "to": [
+      28.6,
+      6.6
+     ],
+     "at": 34,
+     "color": "#F5C518",
+     "frames": 9
+    }
+   ],
+   "chips": [
+    {
+     "text": "DUMMY",
+     "at": 38,
+     "color": "#F5C518"
+    }
+   ],
+   "tilt": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     400,
+     22
+    ]
+   ],
+   "from": 501,
+   "seg": "S4"
+  },
+  {
+   "type": "board",
+   "header": "*FINISHED*",
+   "view": [
+    0,
+    52
+   ],
+   "blue": {
+    "f": "4-3-3",
+    "block": "mid",
+    "dir": "up"
+   },
+   "orange": {
+    "f": "4-4-2",
+    "block": "mid",
+    "dir": "down"
+   },
+   "moves": {},
+   "ball": [
+    [
+     0,
+     "b11"
+    ],
+    [
+     8,
+     "b11"
+    ],
+    [
+     20,
+     30,
+     0
+    ],
+    [
+     234,
+     30,
+     0
+    ]
+   ],
+   "arrows": [
+    {
+     "from": [
+      8,
+      47
+     ],
+     "to": [
+      30,
+      0
+     ],
+     "at": 8,
+     "color": "#FF4D4F",
+     "frames": 8
+    }
+   ],
+   "chips": [
+    {
+     "text": "WRONG MAN ✓",
+     "at": 12,
+     "color": "#3BD16F"
+    }
+   ],
+   "shake": [
+    30
+   ],
+   "bursts": [
+    {
+     "at": 30,
+     "pos": [
+      30,
+      0
+     ]
+    }
+   ],
+   "from": 683,
+   "seg": "S5"
+  },
+  {
+   "type": "stats",
+   "header": "WHEN THE DUMMY WORKS",
+   "bars": [
+    {
+     "label": "Teammate behind you",
+     "a": 3,
+     "max": 3,
+     "unit": "",
+     "hl": true
+    },
+    {
+     "label": "Nobody behind",
+     "a": 0,
+     "max": 3,
+     "unit": ""
+    }
+   ],
+   "from": 831,
+   "seg": "S6"
+  },
+  {
+   "type": "kinetic",
+   "big": "CALL IT: *\"LEAVE\"*.",
+   "size": 130,
+   "from": 974,
+   "seg": "S7"
+  },
+  {
+   "type": "takeaway",
+   "text": "Sell the touch, let it run, and your teammate scores.",
+   "from": 1111,
+   "seg": "S8"
+  },
+  {
+   "type": "end",
+   "cta": "COMMENT “TACTIC”",
+   "keyword": "TACTIC",
+   "url": "abdesson.com/football/match-tag",
+   "rtl": false,
+   "from": 1249,
+   "seg": "S9"
+  }
+ ]
+}
