@@ -1,5 +1,11 @@
 # 20 English Match Tag promo videos (m01-m20)
 # each: id, title, cover, palette, src (spec id, scene type) for the tactics visual, app screens, segments
+FEAT = {
+ "draw": "Then draw on the video like TV: arrows, runs, player circles, and the offside line.",
+ "track": "Tap any player, and the app follows him, with his speed, his sprints, and his distance.",
+ "passes": "Click two players, and see every pass between them, drawn on the pitch.",
+}
+MODES = ["draw", "track", "passes"]
 CTA = "Comment FOOTBALL, follow the page, and I'll send you the free app."
 
 V = [
@@ -204,3 +210,8 @@ V = [
        "Coach tips and an AI analyst tell you what to change.",
        "Your match. Your data. Free.", CTA]),
 ]
+
+for _k, _v in enumerate(V):
+    _m = MODES[_k % 3]
+    _v["tele"] = _m
+    _v["seg"].insert(6, FEAT[_m])
