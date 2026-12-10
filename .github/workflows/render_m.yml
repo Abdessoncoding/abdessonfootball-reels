@@ -1,0 +1,59 @@
+name: render-m
+on:
+  push:
+    paths: ['render/queue_m.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      batches: ${{ steps.b.outputs.batches }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: render/queue_m.txt }
+      - id: b
+        run: |
+          python3 - <<'P' >> $GITHUB_OUTPUT
+          import json
+          ids=[l.strip() for l in open('render/queue_m.txt') if l.strip() and not l.startswith('#')]
+          b=ids
+          print('batches='+json.dumps(b))
+          P
+      - env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh release view mt1 -R ${{ github.repository }} >/dev/null 2>&1 || gh release create mt1 -R ${{ github.repository }} -t "AOF Match Tag series" -n "Rendered reels"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        ids: ${{ fromJson(needs.plan.outputs.batches) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: render }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm, cache-dependency-path: render/package-lock.json }
+      - working-directory: render
+        run: |
+          npm ci --no-audit --no-fund
+          echo 'import {Config} from "@remotion/cli/config";' > remotion.config.ts
+          npx remotion browser ensure
+          nproc
+      - working-directory: render
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          mkdir -p out
+          for id in ${{ matrix.ids }}; do
+            npx remotion render src/index.ts M-$id out/raw_$id.mp4 --codec=h264 --crf=20 --concurrency=100% --gl=swangle 2>&1 | awk '{if(NR%100==1 || /rror/){print; fflush()}}'
+            test -f out/raw_$id.mp4
+            pip install -q imageio-ffmpeg; F=$(python3 -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
+            M=$($F -hide_banner -i out/raw_$id.mp4 -vn -af loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json -f null - 2>&1 | python3 -c "import sys,json,re;t=sys.stdin.read();j=json.loads(re.findall(r'\{[^{}]*\}',t)[-1]);print('measured_I=%s:measured_TP=%s:measured_LRA=%s:measured_thresh=%s:offset=%s'%(j['input_i'],j['input_tp'],j['input_lra'],j['input_thresh'],j['target_offset']))")
+            $F -loglevel error -y -i out/raw_$id.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11:$M:linear=true" -ar 48000 -c:a aac -b:a 192k -movflags +faststart out/AOF_$id.mp4
+            npx remotion still src/index.ts MC-$id out/AOF_${id}_cover.png --gl=swangle --log=error
+            npx remotion ffmpeg -loglevel error -y -i out/AOF_${id}_cover.png -q:v 3 out/AOF_${id}_cover.jpg
+            gh release upload mt1 out/AOF_$id.mp4 out/AOF_${id}_cover.jpg --clobber -R ${{ github.repository }}
+          done

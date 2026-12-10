@@ -12,6 +12,7 @@ import {SeriesVideo2} from './engine2';
 import {StadiumCover} from './stadiumCover';
 import {CreativeCover} from './creativeCover';
 import {Series5} from './Root5';
+import {Series6} from './Root6';
 import {SeriesVideo3} from './engine3';
 import v31 from './specs/v31.json';
 import v32 from './specs/v32.json';
@@ -70,6 +71,7 @@ import {Video01, Teaser01, AltHook01, Cover01, TacticsClip} from './Video01';
 export const Root: React.FC = () => (
   <>
     <Series5 />
+    <Series6 />
     <Composition id="AOF01-Master" component={Video01} durationInFrames={1500} fps={25} width={1080} height={1920} />
     <Composition id="AOF01-Teaser15" component={Teaser01} durationInFrames={375} fps={25} width={1080} height={1920} />
     <Composition id="AOF01-AltHook3" component={AltHook01} durationInFrames={75} fps={25} width={1080} height={1920} />

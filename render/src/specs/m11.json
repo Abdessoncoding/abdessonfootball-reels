@@ -1,0 +1,590 @@
+{
+ "id": "m11",
+ "lang": "en",
+ "title": "Field Tilt: Who Really Dominated?",
+ "cover": "WHO *REALLY* DOMINATED?",
+ "pal": "purple",
+ "music": "bed5",
+ "coverScreen": "tall_neon_stats_xg",
+ "durationFrames": 885,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.25,
+   "end": 4.402,
+   "en": "Sixty percent possession, and not one real chance. Sound familiar?",
+   "words": [
+    [
+     "Sixty",
+     0.089291,
+     0.390624
+    ],
+    [
+     "percent",
+     0.401791,
+     0.725457
+    ],
+    [
+     "possession",
+     0.725458,
+     1.227708
+    ],
+    [
+     "and",
+     1.450875,
+     1.5625
+    ],
+    [
+     "not",
+     1.5625,
+     1.763375
+    ],
+    [
+     "one",
+     1.774541,
+     2.008916
+    ],
+    [
+     "real",
+     2.008916,
+     2.209791
+    ],
+    [
+     "chance",
+     2.209833,
+     2.779041
+    ],
+    [
+     "Sound",
+     3.147333,
+     3.392874
+    ],
+    [
+     "familiar",
+     3.392875,
+     3.817
+    ]
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 4.952,
+   "end": 8.672,
+   "en": "Possession tells you who has the ball. Field tilt tells you where.",
+   "words": [
+    [
+     "Possession",
+     0.089291,
+     0.546874
+    ],
+    [
+     "tells",
+     0.546875,
+     0.792416
+    ],
+    [
+     "you",
+     0.792416,
+     0.870541
+    ],
+    [
+     "who",
+     0.870541,
+     1.071416
+    ],
+    [
+     "has",
+     1.071416,
+     1.328124
+    ],
+    [
+     "the",
+     1.328125,
+     1.383916
+    ],
+    [
+     "ball",
+     1.383916,
+     1.718749
+    ],
+    [
+     "Field",
+     2.109375,
+     2.444208
+    ],
+    [
+     "tilt",
+     2.455375,
+     2.723208
+    ],
+    [
+     "tells",
+     2.723208,
+     2.968749
+    ],
+    [
+     "you",
+     2.979916,
+     3.058041
+    ],
+    [
+     "where",
+     3.058041,
+     3.392874
+    ]
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 9.222,
+   "end": 12.606,
+   "en": "Count the touches in the final third. That's who really dominated.",
+   "words": [
+    [
+     "Count",
+     0.089291,
+     0.267874
+    ],
+    [
+     "the",
+     0.267875,
+     0.334833
+    ],
+    [
+     "touches",
+     0.334833,
+     0.736624
+    ],
+    [
+     "in",
+     0.736625,
+     0.792416
+    ],
+    [
+     "the",
+     0.792416,
+     0.848207
+    ],
+    [
+     "final",
+     0.848208,
+     1.149541
+    ],
+    [
+     "third",
+     1.149541,
+     1.540166
+    ],
+    [
+     "That's",
+     1.919625,
+     2.042375
+    ],
+    [
+     "who",
+     2.042416,
+     2.198666
+    ],
+    [
+     "really",
+     2.198666,
+     2.477666
+    ],
+    [
+     "dominated",
+     2.477666,
+     3.035707
+    ]
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 13.156,
+   "end": 17.98,
+   "en": "AOF Match Tag gives you field tilt, box entries and progressive passes.",
+   "words": [
+    [
+     "AOF",
+     0.066958,
+     0.323666
+    ],
+    [
+     "Match",
+     0.323666,
+     0.591499
+    ],
+    [
+     "Tag",
+     0.5915,
+     0.948625
+    ],
+    [
+     "gives",
+     1.138375,
+     1.294625
+    ],
+    [
+     "you",
+     1.294625,
+     1.395083
+    ],
+    [
+     "field",
+     1.395083,
+     1.752208
+    ],
+    [
+     "tilt",
+     1.75225,
+     2.09825
+    ],
+    [
+     "box",
+     2.34375,
+     2.65625
+    ],
+    [
+     "entries",
+     2.745541,
+     3.247791
+    ],
+    [
+     "and",
+     3.4375,
+     3.515625
+    ],
+    [
+     "progressive",
+     3.515625,
+     3.950875
+    ],
+    [
+     "passes",
+     3.950875,
+     4.486583
+    ]
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 18.53,
+   "end": 22.634,
+   "en": "The pitch map shows where each action happened, as dots or zones.",
+   "words": [
+    [
+     "The",
+     0.089291,
+     0.145082
+    ],
+    [
+     "pitch",
+     0.15625,
+     0.346
+    ],
+    [
+     "map",
+     0.346,
+     0.546875
+    ],
+    [
+     "shows",
+     0.546875,
+     0.825875
+    ],
+    [
+     "where",
+     0.825875,
+     0.948625
+    ],
+    [
+     "each",
+     1.071416,
+     1.261166
+    ],
+    [
+     "action",
+     1.272333,
+     1.595999
+    ],
+    [
+     "happened",
+     1.596,
+     1.986625
+    ],
+    [
+     "as",
+     2.332583,
+     2.477666
+    ],
+    [
+     "dots",
+     2.477666,
+     2.935249
+    ],
+    [
+     "or",
+     3.080375,
+     3.191958
+    ],
+    [
+     "zones",
+     3.191958,
+     3.761166
+    ]
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 23.184,
+   "end": 26.496,
+   "en": "And the findings tell you who controlled each part of the game.",
+   "words": [
+    [
+     "And",
+     0.089291,
+     0.133916
+    ],
+    [
+     "the",
+     0.133916,
+     0.189707
+    ],
+    [
+     "findings",
+     0.200875,
+     0.669625
+    ],
+    [
+     "tell",
+     0.669625,
+     0.8705
+    ],
+    [
+     "you",
+     0.881708,
+     1.071458
+    ],
+    [
+     "who",
+     1.194208,
+     1.372791
+    ],
+    [
+     "controlled",
+     1.383916,
+     1.986582
+    ],
+    [
+     "each",
+     2.198666,
+     2.377249
+    ],
+    [
+     "part",
+     2.388375,
+     2.578125
+    ],
+    [
+     "of",
+     2.578125,
+     2.62275
+    ],
+    [
+     "the",
+     2.62275,
+     2.678541
+    ],
+    [
+     "game",
+     2.678583,
+     2.979916
+    ]
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 27.046,
+   "end": 29.014,
+   "en": "Play in their half, not yours.",
+   "words": [
+    [
+     "Play",
+     0.089291,
+     0.189749
+    ],
+    [
+     "in",
+     0.18975,
+     0.234375
+    ],
+    [
+     "their",
+     0.234375,
+     0.346
+    ],
+    [
+     "half",
+     0.346,
+     0.770125
+    ],
+    [
+     "not",
+     0.993291,
+     1.227666
+    ],
+    [
+     "yours",
+     1.238833,
+     1.651791
+    ]
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 29.564,
+   "end": 33.236,
+   "en": "Comment FOOTBALL, follow the page, and I'll send you the free app.",
+   "words": [
+    [
+     "Comment",
+     0.089291,
+     0.368291
+    ],
+    [
+     "FOOTBALL",
+     0.368291,
+     0.837041
+    ],
+    [
+     "follow",
+     1.160708,
+     1.395083
+    ],
+    [
+     "the",
+     1.40625,
+     1.473208
+    ],
+    [
+     "page",
+     1.473208,
+     1.964291
+    ],
+    [
+     "and",
+     2.209833,
+     2.299124
+    ],
+    [
+     "I'll",
+     2.31025,
+     2.399541
+    ],
+    [
+     "send",
+     2.399541,
+     2.667416
+    ],
+    [
+     "you",
+     2.667416,
+     2.723207
+    ],
+    [
+     "the",
+     2.734375,
+     2.801333
+    ],
+    [
+     "free",
+     2.801333,
+     3.080333
+    ],
+    [
+     "app.",
+     3.080375,
+     3.325916
+    ]
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "*60%* POSSESSION. NO CHANCES.",
+   "size": 120,
+   "kicker": "AOF MATCH TAG",
+   "from": 0
+  },
+  {
+   "type": "kinetic",
+   "big": "WHERE IS THE *BALL*?",
+   "size": 112,
+   "from": 119
+  },
+  {
+   "type": "heatmap",
+   "header": "WHERE THE GAME *WAS PLAYED*",
+   "maps": [
+    {
+     "label": "FINAL-THIRD PASSES",
+     "dir": true,
+     "color": "#F5C518",
+     "blobs": [
+      [
+       34,
+       18,
+       26,
+       14
+      ],
+      [
+       34,
+       30,
+       20,
+       8,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "from": 226
+  },
+  {
+   "type": "app",
+   "screen": "tall_neon_stats_xg",
+   "label": "FIELD TILT",
+   "y0": 1500,
+   "h": 4500,
+   "k": 0,
+   "from": 324
+  },
+  {
+   "type": "app",
+   "screen": "tall_neon_pitch_map",
+   "label": "PITCH MAP",
+   "y0": 0,
+   "h": 1509,
+   "k": 1,
+   "from": 459
+  },
+  {
+   "type": "app",
+   "screen": "tall_night_insights",
+   "label": "FINDINGS",
+   "y0": 0,
+   "h": 3194,
+   "k": 2,
+   "from": 575
+  },
+  {
+   "type": "takeaway",
+   "text": "Play in their half, not yours.",
+   "kicker": "MEASURE THE TILT.",
+   "from": 672
+  },
+  {
+   "type": "cta",
+   "from": 735
+  }
+ ]
+}

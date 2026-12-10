@@ -1,0 +1,594 @@
+{
+ "id": "m12",
+ "lang": "en",
+ "title": "How Hard Do You Press?",
+ "cover": "HOW HARD DO YOU *PRESS*?",
+ "pal": "red",
+ "music": "bed6",
+ "coverScreen": "tall_neon_stats_xg",
+ "durationFrames": 869,
+ "segments": [
+  {
+   "id": "S1",
+   "start": 0.25,
+   "end": 4.642,
+   "en": "Every coach says, we press high. The numbers often say something else.",
+   "words": [
+    [
+     "Every",
+     0.078125,
+     0.267875
+    ],
+    [
+     "coach",
+     0.267875,
+     0.546875
+    ],
+    [
+     "says",
+     0.546875,
+     0.9375
+    ],
+    [
+     "we",
+     1.104916,
+     1.238832
+    ],
+    [
+     "press",
+     1.25,
+     1.540166
+    ],
+    [
+     "high",
+     1.551333,
+     1.886166
+    ],
+    [
+     "The",
+     2.254458,
+     2.299083
+    ],
+    [
+     "numbers",
+     2.31025,
+     2.611583
+    ],
+    [
+     "often",
+     2.611625,
+     2.991083
+    ],
+    [
+     "say",
+     3.00225,
+     3.270083
+    ],
+    [
+     "something",
+     3.270083,
+     3.593749
+    ],
+    [
+     "else",
+     3.604916,
+     4.062499
+    ]
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 5.192,
+   "end": 8.864,
+   "en": "PPDA counts the passes they make before you win the ball back.",
+   "words": [
+    [
+     "PPDA",
+     0.089291,
+     0.859374
+    ],
+    [
+     "counts",
+     0.982125,
+     1.305791
+    ],
+    [
+     "the",
+     1.305791,
+     1.383916
+    ],
+    [
+     "passes",
+     1.383916,
+     1.819166
+    ],
+    [
+     "they",
+     1.830375,
+     1.930791
+    ],
+    [
+     "make",
+     1.930791,
+     2.198666
+    ],
+    [
+     "before",
+     2.198666,
+     2.544624
+    ],
+    [
+     "you",
+     2.544625,
+     2.62275
+    ],
+    [
+     "win",
+     2.62275,
+     2.689708
+    ],
+    [
+     "the",
+     2.700875,
+     2.756666
+    ],
+    [
+     "ball",
+     2.767875,
+     2.957583
+    ],
+    [
+     "back",
+     2.957583,
+     3.337041
+    ]
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 9.414,
+   "end": 13.518,
+   "en": "Under ten means you press hard. Over fifteen means you let them play.",
+   "words": [
+    [
+     "Under",
+     0.089291,
+     0.256707
+    ],
+    [
+     "ten",
+     0.256708,
+     0.602708
+    ],
+    [
+     "means",
+     0.859375,
+     1.026791
+    ],
+    [
+     "you",
+     1.037958,
+     1.082583
+    ],
+    [
+     "press",
+     1.082583,
+     1.361583
+    ],
+    [
+     "hard",
+     1.361625,
+     1.651791
+    ],
+    [
+     "Over",
+     2.008916,
+     2.165166
+    ],
+    [
+     "fifteen",
+     2.165166,
+     2.689707
+    ],
+    [
+     "means",
+     2.912958,
+     3.113833
+    ],
+    [
+     "you",
+     3.125,
+     3.203125
+    ],
+    [
+     "let",
+     3.214291,
+     3.337041
+    ],
+    [
+     "them",
+     3.337041,
+     3.426332
+    ],
+    [
+     "play",
+     3.4375,
+     3.772333
+    ]
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 14.068,
+   "end": 19.084,
+   "en": "AOF Match Tag calculates PPDA for both teams, from your own match.",
+   "words": [
+    [
+     "AOF",
+     0.078125,
+     0.368291
+    ],
+    [
+     "Match",
+     0.368291,
+     0.669624
+    ],
+    [
+     "Tag",
+     0.680791,
+     1.071416
+    ],
+    [
+     "calculates",
+     1.183041,
+     1.662957
+    ],
+    [
+     "PPDA",
+     1.674125,
+     2.555833
+    ],
+    [
+     "for",
+     2.712041,
+     2.857124
+    ],
+    [
+     "both",
+     2.857125,
+     3.147291
+    ],
+    [
+     "teams",
+     3.147333,
+     3.671874
+    ],
+    [
+     "from",
+     3.839291,
+     3.962041
+    ],
+    [
+     "your",
+     3.973208,
+     4.095958
+    ],
+    [
+     "own",
+     4.096,
+     4.21875
+    ],
+    [
+     "match",
+     4.21875,
+     4.665166
+    ]
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 19.634,
+   "end": 22.274,
+   "en": "The momentum chart shows when your press drops off.",
+   "words": [
+    [
+     "The",
+     0.089291,
+     0.133916
+    ],
+    [
+     "momentum",
+     0.133916,
+     0.457582
+    ],
+    [
+     "chart",
+     0.457583,
+     0.725458
+    ],
+    [
+     "shows",
+     0.725458,
+     1.138416
+    ],
+    [
+     "when",
+     1.227666,
+     1.305791
+    ],
+    [
+     "your",
+     1.305791,
+     1.383916
+    ],
+    [
+     "press",
+     1.383916,
+     1.662916
+    ],
+    [
+     "drops",
+     1.662958,
+     1.975458
+    ],
+    [
+     "off",
+     1.975458,
+     2.310291
+    ]
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 22.824,
+   "end": 25.776,
+   "en": "So you know exactly when to change it, or make the sub.",
+   "words": [
+    [
+     "So",
+     0.089291,
+     0.200874
+    ],
+    [
+     "you",
+     0.200875,
+     0.290166
+    ],
+    [
+     "know",
+     0.290166,
+     0.412916
+    ],
+    [
+     "exactly",
+     0.424125,
+     0.892875
+    ],
+    [
+     "when",
+     0.892875,
+     0.993333
+    ],
+    [
+     "to",
+     1.004458,
+     1.037958
+    ],
+    [
+     "change",
+     1.037958,
+     1.383916
+    ],
+    [
+     "it",
+     1.383916,
+     1.506666
+    ],
+    [
+     "or",
+     1.897333,
+     1.964291
+    ],
+    [
+     "make",
+     1.964291,
+     2.176332
+    ],
+    [
+     "the",
+     2.1875,
+     2.243291
+    ],
+    [
+     "sub",
+     2.254458,
+     2.633916
+    ]
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 26.326,
+   "end": 28.414,
+   "en": "Don't guess your press. Measure it.",
+   "words": [
+    [
+     "Don't",
+     0.089291,
+     0.189749
+    ],
+    [
+     "guess",
+     0.18975,
+     0.357166
+    ],
+    [
+     "your",
+     0.368291,
+     0.446416
+    ],
+    [
+     "press",
+     0.446416,
+     0.970957
+    ],
+    [
+     "Measure",
+     1.328125,
+     1.629458
+    ],
+    [
+     "it",
+     1.629458,
+     1.752208
+    ]
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 28.964,
+   "end": 32.588,
+   "en": "Comment FOOTBALL, follow the page, and I'll send you the free app.",
+   "words": [
+    [
+     "Comment",
+     0.089291,
+     0.390624
+    ],
+    [
+     "FOOTBALL",
+     0.390625,
+     0.881708
+    ],
+    [
+     "follow",
+     1.116083,
+     1.383916
+    ],
+    [
+     "the",
+     1.383916,
+     1.462041
+    ],
+    [
+     "page",
+     1.462041,
+     1.930791
+    ],
+    [
+     "and",
+     2.176333,
+     2.265624
+    ],
+    [
+     "I'll",
+     2.276791,
+     2.377249
+    ],
+    [
+     "send",
+     2.37725,
+     2.62275
+    ],
+    [
+     "you",
+     2.62275,
+     2.678541
+    ],
+    [
+     "the",
+     2.678583,
+     2.745541
+    ],
+    [
+     "free",
+     2.756708,
+     3.035708
+    ],
+    [
+     "app.",
+     3.035708,
+     3.292416
+    ]
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "type": "kinetic",
+   "big": "YOU *THINK* YOU PRESS.",
+   "size": 120,
+   "kicker": "AOF MATCH TAG",
+   "from": 0
+  },
+  {
+   "type": "kinetic",
+   "big": "THE NUMBER *SAYS* NO.",
+   "size": 112,
+   "from": 125
+  },
+  {
+   "type": "stats",
+   "header": "PPDA \u00b7 LOWER = MORE PRESSING",
+   "bars": [
+    {
+     "label": "Pressing team",
+     "a": 8,
+     "max": 20,
+     "unit": ""
+    },
+    {
+     "label": "Mid-block team",
+     "a": 12,
+     "max": 20,
+     "unit": ""
+    },
+    {
+     "label": "Deep block team",
+     "a": 17,
+     "max": 20,
+     "unit": "",
+     "hl": true
+    }
+   ],
+   "from": 231
+  },
+  {
+   "type": "app",
+   "screen": "tall_neon_stats_xg",
+   "label": "PPDA",
+   "y0": 2600,
+   "h": 4500,
+   "k": 0,
+   "from": 347
+  },
+  {
+   "type": "app",
+   "screen": "tall_night_live",
+   "label": "MOMENTUM",
+   "y0": 0,
+   "h": 2394,
+   "k": 1,
+   "from": 486
+  },
+  {
+   "type": "app",
+   "screen": "tall_neon_insights",
+   "label": "FINDINGS",
+   "y0": 0,
+   "h": 3194,
+   "k": 2,
+   "from": 566
+  },
+  {
+   "type": "takeaway",
+   "text": "Don't guess your press. Measure it.",
+   "kicker": "CHECK YOUR PPDA.",
+   "from": 654
+  },
+  {
+   "type": "cta",
+   "from": 720
+  }
+ ]
+}
