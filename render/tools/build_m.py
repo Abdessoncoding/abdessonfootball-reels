@@ -29,7 +29,8 @@ for k, v in enumerate(V):
     for j, (scr, lab, y0) in enumerate(v['app']):
         h = Image.open(f'public/app/{scr}.jpg').height
         sc.append({'type': 'app', 'screen': scr, 'label': lab, 'y0': y0, 'h': h, 'k': j})
-    sc.append({'type': 'takeaway', 'text': v['seg'][6], 'kicker': v['tk'].replace('*', '')})
+    sc.append({'type': 'tele', 'mode': v['tele'], 'seed': k})
+    sc.append({'type': 'takeaway', 'text': v['seg'][7], 'kicker': v['tk'].replace('*', '')})
     sc.append({'type': 'cta'})
     for s, sg in zip(sc, segs):
         s['from'] = max(0, int(sg['start'] * FPS) - 4)

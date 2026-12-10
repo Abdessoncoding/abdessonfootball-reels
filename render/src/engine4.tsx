@@ -6,6 +6,7 @@ import {ThemeCtx, clamp, ease} from './components';
 import {Board, Heatmap, ShotMap, Stats, Takeaway} from './engine';
 import {Kinetic, Network, Radar, Versus} from './engine2';
 import {Shapes, Shots} from './people';
+import {LivePitch, TeleScene} from './pitch4';
 
 type Any = any;
 
@@ -104,6 +105,7 @@ const CTA: React.FC<{p: Any}> = ({p}) => {
   return (
     <AbsoluteFill>
       <Backdrop p={p} />
+      <LivePitch p={p} mode="passes" seed={3} opacity={0.35} top={1250} tilt={55} />
       <div style={{position: 'absolute', top: 300, width: '100%', textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 92, color: '#fff', transform: `scale(${title})`, lineHeight: 1}}>GET THE APP</div>
       <div style={{position: 'absolute', top: 400, width: '100%', textAlign: 'center', fontFamily: F.head, fontWeight: 900, fontSize: 150, color: p.a, transform: `scale(${title * pulse}) rotate(-3deg)`, textShadow: `0 0 60px ${p.a}88`, lineHeight: 1.05}}>FREE</div>
       {/* step 1: comment box */}
@@ -201,6 +203,7 @@ export const SeriesVideo4: React.FC<{spec: Any}> = ({spec}) => {
           const to = i < scenes.length - 1 ? scenes[i + 1].from : total;
           let body: React.ReactNode;
           if (sc.type === 'app') body = <AppScene s={sc} p={p} />;
+          else if (sc.type === 'tele') body = <Shots seed={i}><Backdrop p={p} /><TeleScene s={sc} p={p} /></Shots>;
           else if (sc.type === 'cta') body = <CTA p={p} />;
           else {
             const Comp = SC[sc.type];
@@ -210,6 +213,7 @@ export const SeriesVideo4: React.FC<{spec: Any}> = ({spec}) => {
                 <Backdrop p={p} />
                 <AbsoluteFill style={{mixBlendMode: sc.type === 'kinetic' || sc.type === 'takeaway' ? 'normal' : 'normal'}}><Comp s={s} /></AbsoluteFill>
                 <AbsoluteFill style={{mixBlendMode: 'screen', opacity: 0.45}}><Backdrop p={p} /></AbsoluteFill>
+                {['kinetic', 'takeaway'].includes(sc.type) && <AbsoluteFill style={{zIndex: -0}}><LivePitch p={p} mode="bg" seed={i} opacity={0.55} top={sc.type === 'kinetic' ? 860 : 1020} tilt={52} /></AbsoluteFill>}
                 {['kinetic', 'takeaway', 'stats'].includes(sc.type) && <Shapes seed={i} />}
               </Shots>
             );

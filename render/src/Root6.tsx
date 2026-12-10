@@ -23,44 +23,44 @@ import s_m18 from './specs/m18.json';
 import s_m19 from './specs/m19.json';
 import s_m20 from './specs/m20.json';
 export const Series6: React.FC = () => (<>
-  <Composition id="M-m01" component={SeriesVideo4} defaultProps={{spec: s_m01}} durationInFrames={1021} fps={25} width={1080} height={1920} />
+  <Composition id="M-m01" component={SeriesVideo4} defaultProps={{spec: s_m01}} durationInFrames={1208} fps={25} width={1080} height={1920} />
   <Still id="MC-m01" component={Cover4} defaultProps={{spec: s_m01}} width={1080} height={1920} />
-  <Composition id="M-m02" component={SeriesVideo4} defaultProps={{spec: s_m02}} durationInFrames={947} fps={25} width={1080} height={1920} />
+  <Composition id="M-m02" component={SeriesVideo4} defaultProps={{spec: s_m02}} durationInFrames={1097} fps={25} width={1080} height={1920} />
   <Still id="MC-m02" component={Cover4} defaultProps={{spec: s_m02}} width={1080} height={1920} />
-  <Composition id="M-m03" component={SeriesVideo4} defaultProps={{spec: s_m03}} durationInFrames={907} fps={25} width={1080} height={1920} />
+  <Composition id="M-m03" component={SeriesVideo4} defaultProps={{spec: s_m03}} durationInFrames={1030} fps={25} width={1080} height={1920} />
   <Still id="MC-m03" component={Cover4} defaultProps={{spec: s_m03}} width={1080} height={1920} />
-  <Composition id="M-m04" component={SeriesVideo4} defaultProps={{spec: s_m04}} durationInFrames={905} fps={25} width={1080} height={1920} />
+  <Composition id="M-m04" component={SeriesVideo4} defaultProps={{spec: s_m04}} durationInFrames={1074} fps={25} width={1080} height={1920} />
   <Still id="MC-m04" component={Cover4} defaultProps={{spec: s_m04}} width={1080} height={1920} />
-  <Composition id="M-m05" component={SeriesVideo4} defaultProps={{spec: s_m05}} durationInFrames={878} fps={25} width={1080} height={1920} />
+  <Composition id="M-m05" component={SeriesVideo4} defaultProps={{spec: s_m05}} durationInFrames={1026} fps={25} width={1080} height={1920} />
   <Still id="MC-m05" component={Cover4} defaultProps={{spec: s_m05}} width={1080} height={1920} />
-  <Composition id="M-m06" component={SeriesVideo4} defaultProps={{spec: s_m06}} durationInFrames={888} fps={25} width={1080} height={1920} />
+  <Composition id="M-m06" component={SeriesVideo4} defaultProps={{spec: s_m06}} durationInFrames={996} fps={25} width={1080} height={1920} />
   <Still id="MC-m06" component={Cover4} defaultProps={{spec: s_m06}} width={1080} height={1920} />
-  <Composition id="M-m07" component={SeriesVideo4} defaultProps={{spec: s_m07}} durationInFrames={899} fps={25} width={1080} height={1920} />
+  <Composition id="M-m07" component={SeriesVideo4} defaultProps={{spec: s_m07}} durationInFrames={1055} fps={25} width={1080} height={1920} />
   <Still id="MC-m07" component={Cover4} defaultProps={{spec: s_m07}} width={1080} height={1920} />
-  <Composition id="M-m08" component={SeriesVideo4} defaultProps={{spec: s_m08}} durationInFrames={897} fps={25} width={1080} height={1920} />
+  <Composition id="M-m08" component={SeriesVideo4} defaultProps={{spec: s_m08}} durationInFrames={1053} fps={25} width={1080} height={1920} />
   <Still id="MC-m08" component={Cover4} defaultProps={{spec: s_m08}} width={1080} height={1920} />
-  <Composition id="M-m09" component={SeriesVideo4} defaultProps={{spec: s_m09}} durationInFrames={849} fps={25} width={1080} height={1920} />
+  <Composition id="M-m09" component={SeriesVideo4} defaultProps={{spec: s_m09}} durationInFrames={960} fps={25} width={1080} height={1920} />
   <Still id="MC-m09" component={Cover4} defaultProps={{spec: s_m09}} width={1080} height={1920} />
-  <Composition id="M-m10" component={SeriesVideo4} defaultProps={{spec: s_m10}} durationInFrames={941} fps={25} width={1080} height={1920} />
+  <Composition id="M-m10" component={SeriesVideo4} defaultProps={{spec: s_m10}} durationInFrames={1106} fps={25} width={1080} height={1920} />
   <Still id="MC-m10" component={Cover4} defaultProps={{spec: s_m10}} width={1080} height={1920} />
-  <Composition id="M-m11" component={SeriesVideo4} defaultProps={{spec: s_m11}} durationInFrames={885} fps={25} width={1080} height={1920} />
+  <Composition id="M-m11" component={SeriesVideo4} defaultProps={{spec: s_m11}} durationInFrames={1052} fps={25} width={1080} height={1920} />
   <Still id="MC-m11" component={Cover4} defaultProps={{spec: s_m11}} width={1080} height={1920} />
-  <Composition id="M-m12" component={SeriesVideo4} defaultProps={{spec: s_m12}} durationInFrames={869} fps={25} width={1080} height={1920} />
+  <Composition id="M-m12" component={SeriesVideo4} defaultProps={{spec: s_m12}} durationInFrames={979} fps={25} width={1080} height={1920} />
   <Still id="MC-m12" component={Cover4} defaultProps={{spec: s_m12}} width={1080} height={1920} />
-  <Composition id="M-m13" component={SeriesVideo4} defaultProps={{spec: s_m13}} durationInFrames={899} fps={25} width={1080} height={1920} />
+  <Composition id="M-m13" component={SeriesVideo4} defaultProps={{spec: s_m13}} durationInFrames={1058} fps={25} width={1080} height={1920} />
   <Still id="MC-m13" component={Cover4} defaultProps={{spec: s_m13}} width={1080} height={1920} />
-  <Composition id="M-m14" component={SeriesVideo4} defaultProps={{spec: s_m14}} durationInFrames={870} fps={25} width={1080} height={1920} />
+  <Composition id="M-m14" component={SeriesVideo4} defaultProps={{spec: s_m14}} durationInFrames={1034} fps={25} width={1080} height={1920} />
   <Still id="MC-m14" component={Cover4} defaultProps={{spec: s_m14}} width={1080} height={1920} />
-  <Composition id="M-m15" component={SeriesVideo4} defaultProps={{spec: s_m15}} durationInFrames={894} fps={25} width={1080} height={1920} />
+  <Composition id="M-m15" component={SeriesVideo4} defaultProps={{spec: s_m15}} durationInFrames={1011} fps={25} width={1080} height={1920} />
   <Still id="MC-m15" component={Cover4} defaultProps={{spec: s_m15}} width={1080} height={1920} />
-  <Composition id="M-m16" component={SeriesVideo4} defaultProps={{spec: s_m16}} durationInFrames={868} fps={25} width={1080} height={1920} />
+  <Composition id="M-m16" component={SeriesVideo4} defaultProps={{spec: s_m16}} durationInFrames={1014} fps={25} width={1080} height={1920} />
   <Still id="MC-m16" component={Cover4} defaultProps={{spec: s_m16}} width={1080} height={1920} />
-  <Composition id="M-m17" component={SeriesVideo4} defaultProps={{spec: s_m17}} durationInFrames={879} fps={25} width={1080} height={1920} />
+  <Composition id="M-m17" component={SeriesVideo4} defaultProps={{spec: s_m17}} durationInFrames={1034} fps={25} width={1080} height={1920} />
   <Still id="MC-m17" component={Cover4} defaultProps={{spec: s_m17}} width={1080} height={1920} />
-  <Composition id="M-m18" component={SeriesVideo4} defaultProps={{spec: s_m18}} durationInFrames={853} fps={25} width={1080} height={1920} />
+  <Composition id="M-m18" component={SeriesVideo4} defaultProps={{spec: s_m18}} durationInFrames={974} fps={25} width={1080} height={1920} />
   <Still id="MC-m18" component={Cover4} defaultProps={{spec: s_m18}} width={1080} height={1920} />
-  <Composition id="M-m19" component={SeriesVideo4} defaultProps={{spec: s_m19}} durationInFrames={894} fps={25} width={1080} height={1920} />
+  <Composition id="M-m19" component={SeriesVideo4} defaultProps={{spec: s_m19}} durationInFrames={1060} fps={25} width={1080} height={1920} />
   <Still id="MC-m19" component={Cover4} defaultProps={{spec: s_m19}} width={1080} height={1920} />
-  <Composition id="M-m20" component={SeriesVideo4} defaultProps={{spec: s_m20}} durationInFrames={978} fps={25} width={1080} height={1920} />
+  <Composition id="M-m20" component={SeriesVideo4} defaultProps={{spec: s_m20}} durationInFrames={1128} fps={25} width={1080} height={1920} />
   <Still id="MC-m20" component={Cover4} defaultProps={{spec: s_m20}} width={1080} height={1920} />
 </>);
